@@ -123,8 +123,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-28T03:16:37+00:00",
+      "checked_at": "2026-11-28T03:16:37+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -165,6 +165,16 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/5493-woodhaven-drive-east/lid-P00800000HDzXhrqDNasqE7xP3Y3hBh7sN7eB1AY"
+        },
+        {
+          "date": "2026-11-28T03:16:37+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/5493-woodhaven-drive-east/lid-P00800000HDzXhrqDNasqE7xP3Y3hBh7sN7eB1AY",
+          "status": "active",
+          "price": 15000,
+          "source_updated_display": "November 27, 2026, 12:26 PM",
+          "source_timezone": "not specified",
+          "note": "Active at15000. Current page has no full description; old trailer/no-sewer claims were not newly reverified."
         }
       ],
       "photo_history": [
@@ -213,7 +223,8 @@
       "image_url": "assets/listings/e6f75b7cc1787aabca3a.jpg",
       "image_source_url": "https://www.coldwellbanker.com/il/sublette/5493-woodhaven-drive-east/lid-P00800000HDzXhrqDNasqE7xP3Y3hBh7sN7eB1AY",
       "airport_straight_km": 119.4,
-      "inspection_order": 15
+      "inspection_order": 15,
+      "source_updated": "2026-11-27"
     },
     {
       "id": "il-woodhaven-12757927",
@@ -223,8 +234,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-28T03:16:37+00:00",
+      "checked_at": "2026-11-28T03:16:37+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -265,6 +276,16 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/15-172-woodhaven/lid-P00800000HHBhy2KZ9XCE2ic0nhtBFkvQWP9vx8S"
+        },
+        {
+          "date": "2026-11-28T03:16:37+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/15-172-woodhaven/lid-P00800000HHBhy2KZ9XCE2ic0nhtBFkvQWP9vx8S",
+          "status": "active",
+          "price": 15900,
+          "source_updated_display": "November 27, 2026, 12:25 PM",
+          "source_timezone": "not specified",
+          "note": "Active at15900. Current page has no full description; old utility claims retained with original provenance, not a fresh proof of a ready pad."
         }
       ],
       "photo_history": [
@@ -312,7 +333,8 @@
       "image_url": "assets/listings/16bfb496778ba71a5639.jpg",
       "image_source_url": "https://www.coldwellbanker.com/il/sublette/15-172-woodhaven/lid-P00800000HHBhy2KZ9XCE2ic0nhtBFkvQWP9vx8S",
       "airport_straight_km": 119.4,
-      "inspection_order": 13
+      "inspection_order": 13,
+      "source_updated": "2026-11-27"
     },
     {
       "id": "il-woodhaven-12148107",
@@ -322,8 +344,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-28T03:16:37+00:00",
+      "checked_at": "2026-11-28T03:16:37+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -364,6 +386,16 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/9-128-woodhaven-lakes/lid-P00800000GeZUcgnNblwltsDT4FhqEXUx1P3jWbB"
+        },
+        {
+          "date": "2026-11-28T03:16:37+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/9-128-woodhaven-lakes/lid-P00800000GeZUcgnNblwltsDT4FhqEXUx1P3jWbB",
+          "status": "active",
+          "price": 17000,
+          "source_updated_display": "November 27, 2026, 12:25 PM",
+          "source_timezone": "not specified",
+          "note": "Active at17000. Seller again describes level lot,8x8 shed and trailer removal before closing. Not a homestead. No garage/RV dimensions or personal-repair permission established."
         }
       ],
       "photo_history": [
@@ -411,7 +443,8 @@
       "image_url": "assets/listings/5b14e041e9010619fd30.jpg",
       "image_source_url": "https://www.coldwellbanker.com/il/sublette/9-128-woodhaven-lakes/lid-P00800000GeZUcgnNblwltsDT4FhqEXUx1P3jWbB",
       "airport_straight_km": 119.4,
-      "inspection_order": 9
+      "inspection_order": 9,
+      "source_updated": "2026-11-27"
     },
     {
       "id": "il-woodhaven-12633624",
@@ -1758,8 +1791,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-28T03:16:37+00:00",
+      "checked_at": "2026-11-28T03:16:37+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IN",
       "city": "Gary",
@@ -1800,6 +1833,16 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/in/gary/2443-delaware-st/lid-P00800000HIkGSTTC1W2tbUYFiE4WLsxHBn7QbDh"
+        },
+        {
+          "date": "2026-11-28T03:16:37+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/in/gary/2443-delaware-st/lid-P00800000HIkGSTTC1W2tbUYFiE4WLsxHBn7QbDh",
+          "status": "active",
+          "price": 5000,
+          "source_updated_display": "November 25, 2026, 03:50 PM",
+          "source_timezone": "not specified",
+          "note": "Active at5000, as-is restoration property; owner financing is an alternative, not evidence the headline is a down payment. No new garage/RV readiness claim."
         }
       ],
       "photo_history": [
@@ -1840,7 +1883,8 @@
       "image_url": "assets/listings/1195e6cdf5d642873f34.jpg",
       "image_source_url": "https://www.coldwellbanker.com/in/gary/2443-delaware-st/lid-P00800000HIkGSTTC1W2tbUYFiE4WLsxHBn7QbDh",
       "airport_straight_km": 64.6,
-      "inspection_order": 21
+      "inspection_order": 21,
+      "source_updated": "2026-11-25"
     },
     {
       "id": "in-gary-837118",
@@ -2422,6 +2466,6 @@
       "note_ru": "$19,900 было старой ценой 2014 года; готовый гараж не доступен за эту сумму."
     }
   ],
-  "updated_at": "2026-11-27T03:19:11+00:00",
-  "update_note_ru": "27 ноября: живыми страницами перепроверены Woodhaven15/101,830 и1137 Van Buren,2461 Delaware; цены и статусы прежние. Для Delaware уточнены восстановление и cash-only. Даты остальных объектов сохранены."
+  "updated_at": "2026-11-28T03:16:37+00:00",
+  "update_note_ru": "28 ноября живыми страницами перепроверены Woodhaven5/493,15/172,9-128 и2443Delaware. Цены/статусы прежние. Отсутствующие описания не обновляют старые факты о трейлере/коммуникациях; остальные даты сохранены."
 }

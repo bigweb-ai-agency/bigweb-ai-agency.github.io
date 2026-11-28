@@ -10,7 +10,7 @@
   },
   "candidates": [
     {
-      "checked_at": "2026-11-26T03:12:53+00:00",
+      "checked_at": "2026-11-28T03:16:37+00:00",
       "first_seen": "2026-11-23T00:54:33+00:00",
       "price": 20000,
       "currency": "USD",
@@ -92,7 +92,7 @@
         "https://www.coldwellbankerhomes.com/pa/dunbar/main-st/pid_68741041/",
         "https://www.trulia.com/home/main-st-dunbar-pa-15431-53274040"
       ],
-      "last_verified": "2026-11-26T03:12:53+00:00",
+      "last_verified": "2026-11-28T03:16:37+00:00",
       "status_basis": "live_public_page",
       "observations": [
         {
@@ -102,6 +102,15 @@
           "status": "active",
           "price": 20000,
           "note": "MLS1733004 Active20000, updated1Oct2026; seller directs GPS to417 MainStreet, garage next door.417 is a neighbour reference, not the parcel address. Dimensions/repair permission unknown."
+        },
+        {
+          "date": "2026-11-28T03:16:37+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbankerhomes.com/pa/dunbar/main-st/pid_68741041/",
+          "status": "active",
+          "price": 20000,
+          "source_updated": "2026-10-01",
+          "note": "Still Active20000, MLS1733004. Seller detached-garage/workshop claim unchanged.417MainStreet remains a neighbour reference; garage nextdoor. Exact parcel, door dimensions and repair permission remain unknown."
         }
       ],
       "directions_source_url": "https://www.coldwellbankerhomes.com/pa/dunbar/main-st/pid_68741041/",
@@ -305,5 +314,5 @@
     "Independent public Stessa robots/page200 supplied New Castle current price/status/coordinates and genuine photograph.",
     "All1125 national listing records, images and histories preserved; shortlist is separate and does not raise nightly budget."
   ],
-  "updated_at": "2026-11-27T03:19:11+00:00"
+  "updated_at": "2026-11-28T03:16:37+00:00"
 }

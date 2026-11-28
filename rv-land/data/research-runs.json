@@ -7881,7 +7881,266 @@
         "database": "1150 retained records,1149 photos,50 states,all20 originalIDs",
         "preservation": "All1150 nationalIDs,first_seen,price/photohistories unchanged; all23Midwest/2PA IDs,prices,statuses,photos and oldobservations retained; previousjournal entries unchanged; newdeferredWebP SHA256verified."
       }
+    },
+    {
+      "date": "2026-11-28T03:16:37+00:00",
+      "type": "scheduled_public_research",
+      "states": [
+        "IL",
+        "OH",
+        "DE",
+        "IN",
+        "PA"
+      ],
+      "added_ids": [],
+      "updated_ids": [
+        "il-woodhaven-12702743",
+        "il-woodhaven-12757927",
+        "il-woodhaven-12148107",
+        "in-gary-846722",
+        "pa-dunbar-main-1733004"
+      ],
+      "workflow_review": {
+        "run_id": 46089925842,
+        "created_at": "2026-11-28T00:49:21Z",
+        "conclusion": "success",
+        "collector_status": "partial",
+        "last_run": "2026-11-28T00:49:37+00:00",
+        "scanned_pages": 109,
+        "read_details": 21,
+        "added": 1,
+        "changed": 0,
+        "errors": 59,
+        "published_head": "22593da1c1e54532985639889de7f69683583aab",
+        "pages_run_id": 46090330544,
+        "pages_conclusion": "success",
+        "note": "Actual latest nightly and Pages completed successfully. Individual source404errors remain explicit; no fallback collector needed."
+      },
+      "scope": "IL/OH priority plus zero-countDE rotation; four Midwest and one PA live rechecks. Broader houses retained as leads without requiring proven RV fit.",
+      "findings": [
+        {
+          "url": "https://doyle-realty.com/listing/nysmls/12032556/Roseville/370-E-Maple-St/",
+          "basis": "live_public_page",
+          "finding": "Primary broker Active15000, updated27Nov,0.24acre with double-wide needingrepair. Workshop-space language is potential use, not legal permission. Rendered photo includes a garage-like structure, not confirmed included garage. Conflicting source/Google geocodes and robots stop map import; full dated lead retained."
+        },
+        {
+          "url": "https://doyle-realty.com/listing/nysmls/12036563/Kirkwood/125-Spruce-Street/",
+          "basis": "web_page_read_chrome_unconfirmed",
+          "finding": "Broker page read through web tool advertises15000,2bed/1bath fixer; direct Chrome navigation reached rate-limit1015. No fresh Chrome proof or preserved image claimed, no import."
+        },
+        {
+          "url": "https://www.redfin.com/OH/Toledo/719-Forsythe-St-43605/home/121275181",
+          "basis": "live_public_page",
+          "finding": "ForSale15000,MLS10015936; headline asking price separated from124/mo and3000down. HighestCashOffer wording recorded; no explicit auction terms read. This is a rehab house, garage/RV area unknown. Actual source photo observed but local preservation blocked by robots; original first-seen research date retained."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/delaware/search/under-10000",
+          "basis": "indexed_public_page",
+          "finding": "The low-price Delaware result mixes14 offers displayed in USD/month, including Delmar1000/mo,Newark800/mo andMillsboro7500/mo. Resultcount is not14 purchasable properties. Not imported."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/de/19901/p_2/",
+          "basis": "indexed_public_page",
+          "finding": "DEKT2051890 mobilehome15000 inDover is UnderContract; park/land purchase not established. No active owned-land candidate imported."
+        },
+        {
+          "url": "https://www.zillow.com/homedetails/34016-Alyssum-Cir-Lewes-DE-19958/443707541_zpid/",
+          "basis": "indexed_public_page",
+          "finding": "DE15000 was aJan2026soldamount and ownership isLandLease. Not a current cash purchase of owned land."
+        },
+        {
+          "url": "https://www.ohiorealestateauctions.com/property_details/wow_15_000_minimum_bid_online_auction_cute_country_cottage_2409",
+          "basis": "indexed_public_page",
+          "finding": "Canton cottage/garage15000 is an openingbid for a past22Nov2022auction, not fixed purchase price or current availability. Not imported."
+        },
+        {
+          "url": "https://www.exprealty.com/park-city-il-real-estate/770-westgate-dr",
+          "basis": "indexed_public_page",
+          "finding": "New15000 ParkCity listing12815082 is manufactured-in-park. Claimed garage/driveway does not establish purchase of underlying land; not imported."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/5493-woodhaven-drive-east/lid-P00800000HDzXhrqDNasqE7xP3Y3hBh7sN7eB1AY",
+          "basis": "live_public_page",
+          "finding": "Active at15000. Current page has no full description; old trailer/no-sewer claims were not newly reverified."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/15-172-woodhaven/lid-P00800000HHBhy2KZ9XCE2ic0nhtBFkvQWP9vx8S",
+          "basis": "live_public_page",
+          "finding": "Active at15900. Current page has no full description; old utility claims retained with original provenance, not a fresh proof of a ready pad."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/9-128-woodhaven-lakes/lid-P00800000GeZUcgnNblwltsDT4FhqEXUx1P3jWbB",
+          "basis": "live_public_page",
+          "finding": "Active at17000. Seller again describes level lot,8x8 shed and trailer removal before closing. Not a homestead. No garage/RV dimensions or personal-repair permission established."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/in/gary/2443-delaware-st/lid-P00800000HIkGSTTC1W2tbUYFiE4WLsxHBn7QbDh",
+          "basis": "live_public_page",
+          "finding": "Active at5000, as-is restoration property; owner financing is an alternative, not evidence the headline is a down payment. No new garage/RV readiness claim."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/pa/dunbar/main-st/pid_68741041/",
+          "basis": "live_public_page",
+          "finding": "Dunbar garage still Active20000; currentsource date1Oct retained.417MainStreet is the neighbourreference, not a newly confirmed parcel or driveway."
+        }
+      ],
+      "deferred_candidates": [
+        {
+          "id": "il-roseville-maple-12032556",
+          "first_seen": "2026-11-28T03:16:37+00:00",
+          "last_verified": "2026-11-28T03:16:37+00:00",
+          "title": "370 E Maple St, Roseville",
+          "city": "Roseville",
+          "state": "IL",
+          "county": "Warren",
+          "mls": "12032556",
+          "url": "https://doyle-realty.com/listing/nysmls/12032556/Roseville/370-E-Maple-St/",
+          "status": "active",
+          "status_basis": "live_public_page",
+          "source_updated": "2026-11-27",
+          "price": 15000,
+          "currency": "USD",
+          "price_basis": "advertised_cash_asking_price",
+          "known_fees": null,
+          "closing_costs_known": false,
+          "acres": 0.24,
+          "parcel_claim": "07-559-002-20",
+          "ownership_note": "Broker offers property with0.24-acre lot and double-wide needing repair. Older Realtor field says LandLeaseNo; deed and included improvements not independently confirmed. Not assumed a leased park pad.",
+          "building_condition": "Seller requires repairs and updates to double-wide; photo shows deteriorated structures. A garage-like opening is visible, but building ownership, dimensions and included garage are not verified.",
+          "existing_garage": null,
+          "rv_storage": "unknown",
+          "rv_occupancy": "unknown",
+          "personal_repair": "unknown",
+          "commercial_repair": "unknown",
+          "location": {
+            "lat": null,
+            "lon": null,
+            "reference": {
+              "lat": 40.7339374,
+              "lon": -90.6578161,
+              "kind": "address_geocode_not_parcel_verified",
+              "source": "https://www.google.com/maps/search/?api=1&query=370%20E%20Maple%20St%2C%20Roseville%2C%20IL%2061473"
+            },
+            "note_ru": "Google сопоставил полный адрес, но точка карты брокера примерно на1км западнее. Пока не установлен нужный parcel, точные координатыnull; на карту не добавлен."
+          },
+          "conflicting_listing_reference": {
+            "lat": 40.733981,
+            "lon": -90.669581,
+            "source": "https://doyle-realty.com/listing/nysmls/12032556/Roseville/370-E-Maple-St/",
+            "method": "Coordinates read from rendered PropertyLocationMap image path; no map-service key copied."
+          },
+          "photo_evidence": {
+            "remote_url": "https://listing-images.homejunction.com/nysmls/12032556/photo_1.jpg",
+            "source": "https://doyle-realty.com/listing/nysmls/12032556/Roseville/370-E-Maple-St/",
+            "observed_in_rendered_page": true,
+            "preserved_path": null,
+            "preservation_status": "deferred_robots_disallows_local_collector",
+            "robots_url": "https://listing-images.homejunction.com/robots.txt",
+            "note": "Robots permits named search/social bots but disallows wildcard. No user-agent impersonation, image request or substitute photo used."
+          },
+          "deferred_reason": "Resolve conflicting geocodes with official parcel record and obtain a photograph from a source allowing preservation. Unknown RV fit itself is not the reason to discard this real offer."
+        },
+        {
+          "id": "oh-toledo-forsythe-10015936",
+          "first_seen": "2026-11-25T03:20:21+00:00",
+          "last_verified": "2026-11-28T03:16:37+00:00",
+          "title": "719 Forsythe St, Toledo",
+          "city": "Toledo",
+          "state": "OH",
+          "county": "Lucas",
+          "mls": "10015936",
+          "parcel_claim": "0306551",
+          "url": "https://www.redfin.com/OH/Toledo/719-Forsythe-St-43605/home/121275181",
+          "status": "active",
+          "status_basis": "live_public_page",
+          "source_updated": "2026-11-16",
+          "price": 15000,
+          "currency": "USD",
+          "price_basis": "advertised_cash_asking_price",
+          "price_evidence_note": "Headline is home asking price, not mortgage124/mo or down payment3000. Seller says highest cash offer; accepted final price/closing costs unknown. No explicit auction opening-bid or auction end date read on this page.",
+          "known_fees": null,
+          "closing_costs_known": false,
+          "lot_sqft": 3200,
+          "building_sqft": 1996,
+          "bedrooms": 4,
+          "bathrooms": 1.5,
+          "existing_garage": null,
+          "building_condition": "Rehab project; listing photos show stripped/damaged interior. RV parking/garage not established.",
+          "rv_storage": "unknown",
+          "rv_occupancy": "unknown",
+          "personal_repair": "unknown",
+          "commercial_repair": "unknown",
+          "location": {
+            "lat": null,
+            "lon": null,
+            "reference": {
+              "lat": 41.6373756,
+              "lon": -83.5165593,
+              "kind": "address_geocode_not_parcel_verified",
+              "source": "https://www.google.com/maps/search/?api=1&query=719%20Forsythe%20St%2C%20Toledo%2C%20OH%2043605"
+            },
+            "note_ru": "Полный адрес сопоставлен Google; границы участка и RV-въезд не проверены."
+          },
+          "photo_evidence": {
+            "remote_url": "https://ssl.cdn-redfin.com/photo/282/bigphoto_hybrid/936/10015936_0.webp",
+            "source": "https://www.redfin.com/OH/Toledo/719-Forsythe-St-43605/home/121275181",
+            "observed_in_rendered_page": true,
+            "preserved_path": null,
+            "preservation_status": "deferred_robots_disallows_local_collector",
+            "robots_url": "https://ssl.cdn-redfin.com/robots.txt",
+            "note": "CDN permits named search/user agents but local collector falls under disallowed wildcard. No spoofed agent, image fetch or substitute used."
+          },
+          "deferred_reason": "Actual original-photo preservation unavailable for local collector under robots. Keep real home as dated lead; do not manufacture a photo-backed map record."
+        }
+      ],
+      "source_access": [
+        {
+          "url": "https://doyle-realty.com/listing/nysmls/12036563/Kirkwood/125-Spruce-Street/",
+          "result": "Chrome rate-limit1015. Stopped broker requests; no retry, alternate identity or bypass."
+        },
+        {
+          "url": "https://www.realtor.com/realestateandhomes-detail/370-E-Maple-St_Roseville_IL_61473_M70479-61089",
+          "result": "European access notice. Did not bypass; used independently public listing-broker page."
+        },
+        {
+          "url": "https://warrenil.devnetwedge.com/",
+          "result": "Chrome navigation timed out and retained oldpage. Web tool could read public search form but no parcel query completed; parcel match remains unknown."
+        },
+        {
+          "url": "https://warrenco-094.maps.arcgis.com/apps/webappviewer/index.html?id=ab19af089b1549f58ea5af6a35d73d81",
+          "result": "Official assessor links this map; web tool could not access. No invented coordinates."
+        },
+        {
+          "url": "https://listing-images.homejunction.com/robots.txt",
+          "result": "200; wildcardDisallow/,namedbotsallowed. Local collector did not request image."
+        },
+        {
+          "url": "https://ssl.cdn-redfin.com/robots.txt",
+          "result": "200; wildcardDisallow/,namedagentsallowed. No user-agent spoofing or image request."
+        }
+      ],
+      "collector_change_review": {
+        "id": "lc-27310",
+        "finding": "Only new automated row is2223OakwoodAve,Saginaw,MI5800; no existinggarage claim. No materially better readybase established."
+      },
+      "flight_review": {
+        "status": "not_due",
+        "last_updated": "2026-11-25",
+        "note": "Weekly detailedcomparison25Nov; flights and provider histories unchanged today."
+      },
+      "next_states": [
+        "MN",
+        "WI",
+        "CT"
+      ],
+      "rotation_reason": "Return toMN/WI priority afterIL/OH/DE, pluslow-countCT; rotate remainingmanualWoodhaven rechecks before14days. National collector separately attempts all50states.",
+      "preservation": "All1151 national records/IDs/first_seen/photos/history unchanged except derived state-analysis if needed. All23Midwest and2PA rows retained; five active rechecks append observations without changing prices/status/photo/coordinate histories. Old journal entries includingCamden kept. Newrealhouse leads retained withnullparcel coordinates and actualphotoURLs; no invented image or marker. RVvehicles,Sicily,flights,workflow,infrastructureunchanged.",
+      "validation": {
+        "focused_tests": "7 passed: availability and Midwest data tests",
+        "database": "1151 retained records,1150 photos,50 states,all20 originalIDs",
+        "preservation": "National listings.json exactly unchanged from nightly head; all23Midwest/2PA IDs,first_seen,prices,statuses,coordinates,photos,histories retained; previousjournalentries unchanged."
+      }
     }
   ],
-  "updated_at": "2026-11-27T03:19:11+00:00"
+  "updated_at": "2026-11-28T03:16:37+00:00"
 }
