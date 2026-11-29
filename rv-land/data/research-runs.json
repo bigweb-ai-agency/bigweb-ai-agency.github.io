@@ -8281,7 +8281,14 @@
         "national_validation": "1152records/1151photos/50states/all20originalIDs",
         "preservation": "All1151prior national IDs/first_seen/photos/price+status+photo histories preserved; Cloran only freshness+newobservation. All23Midwest/2PA IDs/facts/photos/history preserved; prior observations/journal prefix unchanged. Vehicle/flights/monitor/Sicily unchanged from49c8656.",
         "photo": "New source file SHA256verified; no transformations.",
-        "publication": "Pending exact-head Pages and live map/photo verification."
+        "publication": "Pending exact-head Pages and live map/photo verification.",
+        "first_public_check": {
+          "head": "9ccfd8aed2c7fc4b108079d9a25052e92deed0ac",
+          "public_data": "All five changedJSON artifacts equal local; vehicle/monitor/flights also equal preserved local.",
+          "photo": "New photoHTTP200/fullSHA256matches original; loaded in actualChrome dialog with25maptiles.",
+          "ui": "NewSlayton card14900/repairunknown/storagewarning/unknownfullcost shown. Lundy current29Nov date and preserved photo verified.",
+          "followup": "Data-only correction adds already verified MLS/tax display and clearer Russian notes; final-head check still required."
+        }
       }
     }
   ],
