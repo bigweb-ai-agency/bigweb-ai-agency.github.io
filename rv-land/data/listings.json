@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T00:49:37+00:00",
+  "updated_at": "2026-11-29T00:53:13+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -92682,8 +92682,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-19T01:07:27+00:00",
-      "last_seen": "2026-10-18T01:17:12Z",
-      "last_verified": "2026-10-18T01:17:12Z",
+      "last_seen": "2026-11-29T00:57:29Z",
+      "last_verified": "2026-11-29T00:57:29Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "restriction_risk",
       "commercial_repair": "unknown",
@@ -92710,7 +92710,7 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-17T13:24:18.000000Z",
+      "source_updated": "2026-10-21T00:00:05.000000Z",
       "source_published": "2025-06-25T23:50:32.000000Z",
       "image_url": "assets/listings/f048dd00a7439f3bbc01.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/110-acres-for-sale-in-meadview-arizona-21287",
@@ -92748,7 +92748,7 @@
       ],
       "status_history": [],
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2025/06/25/685c8c5dd10ab-1750895709.jpg",
-      "photo_preserved_at": "2026-10-18T01:12:05+00:00",
+      "photo_preserved_at": "2026-11-29T00:53:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/f048dd00a7439f3bbc01.jpg",
@@ -145237,9 +145237,9 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-19T00:49:41+00:00",
-      "last_seen": "2026-11-19T03:06:52Z",
-      "last_verified": "2026-11-19T03:06:52Z",
-      "photo_kind": "Исходное изображение из объявления: открытая земля и горы; границы и состояние подъезда не доказаны.",
+      "last_seen": "2026-11-29T00:55:41Z",
+      "last_verified": "2026-11-29T00:55:41Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [
@@ -145247,9 +145247,9 @@
       ],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27181",
-      "source_id": "27181",
+      "source_id": "27312",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312",
       "title": "39 N3528",
       "address": "39 N3528",
       "city": "Concho",
@@ -145257,9 +145257,9 @@
       "county": "Apache",
       "zip": "85924",
       "kind": "land",
-      "price": 8500.0,
-      "known_fees": 200.0,
-      "total_known": 8700.0,
+      "price": 7000.0,
+      "known_fees": 0.0,
+      "total_known": 7000.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 1.0,
       "lat": 34.335079,
@@ -145267,10 +145267,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-18T03:01:29.000000Z",
-      "source_published": "2026-11-18T02:57:03.000000Z",
-      "image_url": "assets/listings/6f44fae6616d31b85b7b.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181",
+      "source_updated": "2026-11-28T17:44:09.000000Z",
+      "source_published": "2026-11-28T17:39:03.000000Z",
+      "image_url": "assets/listings/6b324771bbbb18ce9db0.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312",
       "image_credit": "Seller / LandCentury",
       "parcel": "107-31-357",
       "zoning": "Agricultural",
@@ -145284,7 +145284,7 @@
         "mobile-home-and-rv-land",
         "vacant-land"
       ],
-      "garage_note": "Незастроенная земля; существующего гаража или мастерской в продаже не заявлено.",
+      "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
       "rv_occupancy": "unknown",
       "existing_garage": false,
@@ -145292,29 +145292,42 @@
       "electricity": "none",
       "water": "none",
       "sewer": "none",
-      "no_hoa": "unknown",
+      "no_hoa": "seller_claim",
       "road_access": "seller_claim",
       "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим.",
         "Оценить уклон, разворот и стоимость ровной площадки."
       ],
-      "evidence_quote": "Why This Property Stands Out: Camping and Van-Life Friendl y: Unlike many properties that require permanent structures and prohibit RVs, this land",
+      "evidence_quote": "Why This Property Stands Out: Camping and Van-Life Friendly: Unlike many properties that require permanent structures and prohibit RVs, this land offers",
       "price_history": [
         {
           "date": "2026-11-19T00:49:41+00:00",
           "price": 8500.0,
           "price_basis": "asking_cash",
           "source": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181"
+        },
+        {
+          "date": "2026-11-29T00:53:13+00:00",
+          "price": 7000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312"
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/18/6afd14cc88786-1794970828.jpg",
-      "photo_preserved_at": "2026-11-19T00:49:41+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/28/6b0b125f4c462-1795887711.jpg",
+      "photo_preserved_at": "2026-11-29T00:53:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/6f44fae6616d31b85b7b.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/18/6afd14cc88786-1794970828.jpg",
           "date": "2026-11-19T00:49:41+00:00"
+        },
+        {
+          "path": "assets/listings/6b324771bbbb18ce9db0.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/28/6b0b125f4c462-1795887711.jpg",
+          "date": "2026-11-29T00:53:13+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -145354,14 +145367,14 @@
       ],
       "msp_straight_km": 1824,
       "score_parts": {
-        "Цена /25": 16,
+        "Цена /25": 18,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 0,
         "Сезон /10": 6,
         "Дорога /10": 6
       },
-      "score": 28,
+      "score": 30,
       "verification_history": [
         {
           "date": "2026-11-19T03:12:59+00:00",
@@ -145372,8 +145385,10 @@
       ],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181"
-      ]
+        "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181",
+        "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312"
+      ],
+      "previous_price": 8500.0
     },
     {
       "price_currency": "USD",
