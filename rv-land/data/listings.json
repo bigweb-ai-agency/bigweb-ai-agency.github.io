@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-29T00:53:13+00:00",
+  "updated_at": "2026-11-29T03:19:39+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -77338,8 +77338,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:28+00:00",
-      "last_seen": "2026-11-07T03:17:09+00:00",
-      "last_verified": "2026-11-07T03:17:09+00:00",
+      "last_seen": "2026-11-29T03:19:39+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -77495,7 +77495,19 @@
       ],
       "source_published": "2026-10-28",
       "previous_price": 9400.0,
-      "source_property_id": "2290250"
+      "source_property_id": "2290250",
+      "observations": [
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbankerhomes.com/ct/windham/28-cloran-st/pid_74489591/",
+          "status": "active",
+          "price": 8500,
+          "source_updated_display": "2026-11-03",
+          "mls": "24217749",
+          "note": "Current relisting Active8500. Do not replay expired older MLS24164113 at8700. Same0.17acre Cloran/Alice corner; land improvements None, well/septic required. Storage/repair permission and prepared RV pad unknown."
+        }
+      ]
     },
     {
       "price_currency": "USD",
@@ -151390,6 +151402,172 @@
         "Дорога /10": 8
       },
       "score": 31
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-11-29T03:19:39+00:00",
+      "last_seen": "2026-11-29T03:19:39+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
+      "photo_kind": "Исходное фото фасада конкретного дома из объявления; гараж на нём не виден.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [
+        "Дом1910года,992sqft,3спальни,участок0.321acre; as-is, требуется восстановление. Это исследовательский кандидат, не готовая подтверждённая RV-база.",
+        "За пределами150км от Minnetonka/MSP. Не считать местным вариантом; путь от аэропорта ещё не измерен.",
+        "Городской сайт подключает опубликованный кодекс2021S-4 с законодательством только до19.02.2020. В прочитанных §95.06 и §152.03 есть условия внешнего хранения; их актуальность и применение к этому адресу требуют проверки."
+      ],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "mn-slayton-norwood-7091673",
+      "source_id": "7091673",
+      "source": "Manual public MLS research",
+      "url": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/",
+      "title": "2656 Norwood Ave — дом и отдельный гараж",
+      "address": "2656 Norwood Ave, Slayton, MN 56172",
+      "city": "Slayton",
+      "state": "MN",
+      "county": "Murray",
+      "kind": "house",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "price": 14900,
+      "known_fees": null,
+      "total_known": 14900,
+      "closing_costs_known": false,
+      "price_evidence": "Live listing asking14900; Terms Cash. Fees, title/closing, debts and restoration unknown; total_known is asking-price lower bound only.",
+      "source_updated": "2026-09-15",
+      "source_updated_note": "Date displayed on this live broker page; separate from29Nov verification. Another broker portal displays26Nov; not substituted as this page date.",
+      "acres": 0.321,
+      "lot_sqft": 13983,
+      "parcel": "291001870",
+      "parcel_evidence": "MLS claim, not independently checked against county deed/GIS.",
+      "lat": 43.9867514,
+      "lng": -95.7523412,
+      "coord_precision": "address_geocoded",
+      "coordinate_source": "https://www.google.com/maps/search/?api=1&query=2656%20Norwood%20Ave%2C%20Slayton%2C%20MN%2056172",
+      "coordinate_note": "Google Maps matched full address29Nov. Not a surveyed parcel/driveway pin.",
+      "existing_garage": true,
+      "garage_note": "MLS заявляет отдельный гараж на1машину. На сохранённом фото фасад дома; размеры и состояние гаража, высота ворот и RV-въезд неизвестны.",
+      "garage_size": null,
+      "garage_dimensions": null,
+      "door_height_m": null,
+      "door_width_m": null,
+      "building_sqft": 992,
+      "bedrooms": 3,
+      "year_built": 1910,
+      "building_condition": "as_is_renovation_needed",
+      "annual_tax_usd": 328,
+      "tax_year": 2026,
+      "zoning": "Residential-Single Family — seller/MLS claim; exact district not verified",
+      "electricity": "unknown",
+      "water": "on_site_claim",
+      "sewer": "on_site_claim",
+      "utility_note": "MLS: city water/sewer connected, gas forced-air heat; actual service condition uninspected.",
+      "road_access": "unknown",
+      "road_note": "MLS: paved city street. Driveway surface, RV turning and garage entry not verified.",
+      "no_hoa": "unknown",
+      "rv_storage": "restriction_risk",
+      "rv_occupancy": "unknown",
+      "rv_inside_fit": "unknown",
+      "rv_outside_fit": "unknown",
+      "verified_full_match": false,
+      "image_url": "assets/listings/5d4566ea4d6e9885caed.webp",
+      "image_source_url": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/",
+      "image_remote_url": "https://m1.cbhomes.com/p/62/7091673/5efdf5B34bcE43A/pdl23tp.webp",
+      "photo_preserved_at": "2026-11-29T03:16:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/5d4566ea4d6e9885caed.webp",
+          "source": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/",
+          "remote_url": "https://m1.cbhomes.com/p/62/7091673/5efdf5B34bcE43A/pdl23tp.webp",
+          "date": "2026-11-29T03:16:23+00:00",
+          "sha256": "5d4566ea4d6e9885caed00bc48508a99f811208fd2410dd44ae4715c620c5ed6",
+          "method": "Actual listing photo inspected in rendered Chrome; original image bytes preserved unchanged. CDN robots404 before fetch."
+        }
+      ],
+      "flags": [
+        "Въезд высокого RV в однoмашинный гараж не подтверждён; нужна высота/ширина ворот и внутренняя длина.",
+        "По опубликованному §95.06 наружные машины должны принадлежать проживающему на участке; передний/боковой двор — мощёная или гравийная площадка, до4машин на жильё. Для сезонной базы нерезидента есть риск.",
+        "По опубликованному §152.03 неходовые/нелицензированные машины снаружи свыше30дней подпадают под правила junk. Это не подтверждает право ремонта; новые поправки после2020года не проверены."
+      ],
+      "legal_source": "https://slayton.govoffice.com/ordinances",
+      "legal_review": {
+        "checked_at": "2026-11-29T03:19:39+00:00",
+        "jurisdiction": "City of Slayton, not general Murray County rule",
+        "official_entry": "https://slayton.govoffice.com/ordinances",
+        "code_overview": "https://codelibrary.amlegal.com/codes/slayton/latest/overview",
+        "published_legislation_through": "2020-02-19",
+        "source_urls": [
+          "https://codelibrary.amlegal.com/codes/slayton/latest/slayton_mn/0-0-0-6403",
+          "https://codelibrary.amlegal.com/codes/slayton/latest/slayton_mn/0-0-0-3309"
+        ],
+        "basis": "City website embeds publisher code. Both sections read live in Chrome29Nov; overview checked with web tool. Current amendments/parcel-specific zoning/repair authority not established."
+      },
+      "observations": [
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/",
+          "status": "active",
+          "price": 14900,
+          "source_updated_display": "2026-09-15",
+          "note": "Cash asking price, not mortgage or deposit. Detached one-car garage claim. Actual facade photograph inspected; no garage dimensions/condition or title certificate verified."
+        }
+      ],
+      "price_history": [
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "price": 14900,
+          "price_basis": "asking_cash",
+          "source": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/"
+        }
+      ],
+      "status_history": [],
+      "region": "Средний Запад",
+      "screening_issue": null,
+      "climate_note": "Сохранена прежняя подборка. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MSP",
+          "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+          "straight_km": 224,
+          "drive_km_estimate": 280,
+          "drive_hours_estimate": 3.7,
+          "flight_min_eur": 1096,
+          "flight_origin": "VNO",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ORD",
+          "name": "Chicago O'Hare International Airport",
+          "straight_km": 676,
+          "drive_km_estimate": 845,
+          "drive_hours_estimate": 11.3,
+          "flight_min_eur": 384,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "STL",
+          "name": "St. Louis Lambert International Airport",
+          "straight_km": 735,
+          "drive_km_estimate": 919,
+          "drive_hours_estimate": 12.3,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 224,
+      "score_parts": {
+        "Цена /25": 5,
+        "Помещение /25": 22,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 6,
+        "Сезон /10": 2,
+        "Дорога /10": 6
+      },
+      "score": 41
     }
   ]
 }

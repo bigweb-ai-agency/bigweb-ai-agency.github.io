@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-23T02:36:07+00:00",
+  "checked_at": "2026-11-29T03:19:39+00:00",
   "scope_ru": "Расширенный поиск до $20,000: дома с гаражами и без, гаражи/мастерские, существующие RV-площадки; вокруг Minnetonka, MSP и ORD. Готовность и разрешения оцениваются отдельно, без исключения реальных домов только из-за неизвестного RV-fit.",
   "freshness_days": 14,
   "full_matches_confirmed": 0,
@@ -561,8 +561,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
+      "checked_at": "2026-11-29T03:19:39+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -603,6 +603,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/8-36-woodhaven/lid-P00800000GzfZ4XYrGlJd86aFR9mG81SwwegOmes"
+        },
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/8-36-woodhaven/lid-P00800000GzfZ4XYrGlJd86aFR9mG81SwwegOmes",
+          "status": "active",
+          "price": 18500,
+          "source_updated_display": "2026-11-28,12:12PM; timezone unspecified",
+          "note": "Active18500. Seller again states sewered lot, deck and shed, bring own RV, annual assessments, not homestead. Shed is not an RV garage; access/fit/personal repair remain unknown."
         }
       ],
       "photo_history": [
@@ -660,8 +669,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
+      "checked_at": "2026-11-29T03:19:39+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -702,6 +711,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/16-46-woodhaven/lid-P00800000H94rJQmlLOUrJrxL0POHzcMpITqCXLq"
+        },
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/16-46-woodhaven/lid-P00800000H94rJQmlLOUrJrxL0POHzcMpITqCXLq",
+          "status": "active",
+          "price": 18900,
+          "source_updated_display": "2026-11-28,12:12PM; timezone unspecified",
+          "note": "Active18900. Seller again states cul-de-sac lot, deck and shed, bring own RV, annual assessments, not homestead. No new garage dimensions or permission claim."
         }
       ],
       "photo_history": [
@@ -973,8 +991,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
+      "checked_at": "2026-11-29T03:19:39+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -1015,6 +1033,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/1751-woodhaven-lk/lid-P00800000HAcfIwC6CzO1r3nsozkWm6Y3ejSriVE"
+        },
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/1751-woodhaven-lk/lid-P00800000HAcfIwC6CzO1r3nsozkWm6Y3ejSriVE",
+          "status": "active",
+          "price": 19500,
+          "source_updated_display": "2026-11-28,12:12PM; timezone unspecified",
+          "note": "Active19500. Seller again states flat sewered lot and two storage sheds; association fees and no homestead. Vehicle entry, dimensions and personal repair unknown."
         }
       ],
       "photo_history": [
@@ -2201,8 +2228,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-25T03:17:14+00:00",
-      "checked_at": "2026-11-25T03:17:14+00:00",
+      "last_verified": "2026-11-29T03:19:39+00:00",
+      "checked_at": "2026-11-29T03:19:39+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Streator",
@@ -2251,6 +2278,15 @@
           "status": "active",
           "price": 19900,
           "note": "For sale; MLS12806426; two-car garage claim unchanged."
+        },
+        {
+          "date": "2026-11-29T03:19:39+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbankerhomes.com/il/streator/507-lundy-st/pid_74707392/",
+          "status": "active",
+          "price": 19900,
+          "source_updated_display": "2026-11-17",
+          "note": "Active19900; REO/as-is house, detached owned two-car garage in MLS. Old2021 sale is historical, not present SOLD. Existing photo/parcel retained; garage condition and RV fit unknown."
         }
       ],
       "photo_history": [
@@ -2466,6 +2502,6 @@
       "note_ru": "$19,900 было старой ценой 2014 года; готовый гараж не доступен за эту сумму."
     }
   ],
-  "updated_at": "2026-11-28T03:16:37+00:00",
-  "update_note_ru": "28 ноября живыми страницами перепроверены Woodhaven5/493,15/172,9-128 и2443Delaware. Цены/статусы прежние. Отсутствующие описания не обновляют старые факты о трейлере/коммуникациях; остальные даты сохранены."
+  "updated_at": "2026-11-29T03:19:39+00:00",
+  "update_note_ru": "29 ноября: живая повторная проверка только8/36,16/46,17-51 Woodhaven и507Lundy. Цены, статусы, исходные фото и координаты прежние. Даты других карточек сохранены."
 }

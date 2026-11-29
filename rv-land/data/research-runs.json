@@ -8140,7 +8140,150 @@
         "database": "1151 retained records,1150 photos,50 states,all20 originalIDs",
         "preservation": "National listings.json exactly unchanged from nightly head; all23Midwest/2PA IDs,first_seen,prices,statuses,coordinates,photos,histories retained; previousjournalentries unchanged."
       }
+    },
+    {
+      "date": "2026-11-29T03:19:39+00:00",
+      "type": "manual_public_research",
+      "states": [
+        "MN",
+        "WI",
+        "CT",
+        "IL"
+      ],
+      "added_ids": [
+        "mn-slayton-norwood-7091673"
+      ],
+      "updated_ids": [
+        "ls-5154444",
+        "il-woodhaven-12489437",
+        "il-woodhaven-12613833",
+        "il-woodhaven-12642653",
+        "il-streator-12806426"
+      ],
+      "workflow_review": {
+        "run_id": 46208515456,
+        "created_at": "2026-11-29T00:52:55Z",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "278679f7d4766cc85d1ae1549fb90a73fbdd71a6",
+        "published_sha": "49c8656c9510a687f60b48eaf2ed173a3ada98fa",
+        "pages_run_id": 46208890326,
+        "pages_conclusion": "success",
+        "monitor_status": "partial",
+        "new": 0,
+        "changes": 1,
+        "details": 21,
+        "source_errors": 59,
+        "fallback_collection_required": false
+      },
+      "scope": "Property only. MN/WI/CT rotation, MN existing homes/garages and CT low-count state. Manual regional ceiling20000; national ceiling3000-15000 unchanged. Preserve vehicle/Sicily and all prior history. Publish the carried28Nov real-estate update after preserving29Nov collector and28Nov vehicle changes.",
+      "findings": [
+        {
+          "url": "https://www.coldwellbankerhomes.com/mn/slayton/2656-norwood-ave/pid_72006133/",
+          "basis": "live_public_page",
+          "finding": "Added actual Slayton house14900cash with0.321acre lot and MLS detached one-car garage. First photo preserved; address geocoded. Outside150km focus. As-is restoration, small/unsized garage, uncertain driveway and resident-owner storage restriction mean not a confirmed RV-ready base."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/ct/windham/28-cloran-st/pid_74489591/",
+          "basis": "live_public_page",
+          "finding": "Existing Cloran ID refreshed at8500Active under newerMLS24217749. Old expiredMLS24164113 at8700 is a previous listing; do not close or reprice this relisting from an older broker snapshot. No improvements/well/septic required; storage/repair unknown."
+        },
+        {
+          "url": "https://www.exprealty.com/circle-pines-mn-real-estate/3666-92nd-ave-ne",
+          "basis": "indexed_public_page",
+          "finding": "Circle Pines15000 explicitly lot rent. Not purchase of underlying land; no imported owned-land record."
+        },
+        {
+          "url": "https://www.auction.com/details/6997-highway-21-embarrass-mn-2213665",
+          "basis": "indexed_public_page",
+          "finding": "Low-price Embarrass house requires auction/redemption review; indexed auction page ComingSoon/openingbid1/occupied.16800 elsewhere is not confirmed fixed total. Deferred, no cash-price import."
+        },
+        {
+          "url": "https://www.shorewest.com/WI/Iowa/Dodgeville/1490-Bennett-Road-Dodgeville-WI-53533/2035037-SCWMLS",
+          "basis": "indexed_public_page_only",
+          "finding": "1490Bennett contractor bay has14ft door but is for lease;18000 is not building purchase. Tenants pay utilities. Chrome security verification stopped; no challenge solved."
+        },
+        {
+          "url": "https://city.milwaukee.gov/DCD/CityRealEstate/CityRealEstateE-Newsletter/May2019",
+          "basis": "official_city_archive",
+          "finding": "Old3720-24WVliet20000municipal flyer is stale. OfficialMay2019newsletter states property purchased for bakery/deli. Do not import as current cheap workshop."
+        },
+        {
+          "url": "https://www.colliers.com/en/properties/%C2%B14-acre-site-for-sale/usa-1700-great-meadow-rd-windsor-ct-06095-usa/usa1126595",
+          "basis": "live_public_page",
+          "finding": "1700GreatMeadow/Windsor15000 brochure survives in search. Current primary broker page explicitly PropertyNotFound/no longer available. No active import; no claim of completed sale."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/8-36-woodhaven/lid-P00800000GzfZ4XYrGlJd86aFR9mG81SwwegOmes",
+          "basis": "live_public_page",
+          "finding": "Active18500. Seller again states sewered lot, deck and shed, bring own RV, annual assessments, not homestead. Shed is not an RV garage; access/fit/personal repair remain unknown."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/16-46-woodhaven/lid-P00800000H94rJQmlLOUrJrxL0POHzcMpITqCXLq",
+          "basis": "live_public_page",
+          "finding": "Active18900. Seller again states cul-de-sac lot, deck and shed, bring own RV, annual assessments, not homestead. No new garage dimensions or permission claim."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/1751-woodhaven-lk/lid-P00800000HAcfIwC6CzO1r3nsozkWm6Y3ejSriVE",
+          "basis": "live_public_page",
+          "finding": "Active19500. Seller again states flat sewered lot and two storage sheds; association fees and no homestead. Vehicle entry, dimensions and personal repair unknown."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/il/streator/507-lundy-st/pid_74707392/",
+          "basis": "live_public_page",
+          "finding": "Active19900; REO/as-is house, detached owned two-car garage in MLS. Old2021 sale is historical, not present SOLD. Existing photo/parcel retained; garage condition and RV fit unknown."
+        }
+      ],
+      "official_rules_review": {
+        "checked_at": "2026-11-29T03:19:39+00:00",
+        "jurisdiction": "City of Slayton, not general Murray County rule",
+        "official_entry": "https://slayton.govoffice.com/ordinances",
+        "code_overview": "https://codelibrary.amlegal.com/codes/slayton/latest/overview",
+        "published_legislation_through": "2020-02-19",
+        "source_urls": [
+          "https://codelibrary.amlegal.com/codes/slayton/latest/slayton_mn/0-0-0-6403",
+          "https://codelibrary.amlegal.com/codes/slayton/latest/slayton_mn/0-0-0-3309"
+        ],
+        "basis": "City website embeds publisher code. Both sections read live in Chrome29Nov; overview checked with web tool. Current amendments/parcel-specific zoning/repair authority not established."
+      },
+      "source_access": [
+        {
+          "url": "https://www.shorewest.com/WI/Iowa/Dodgeville/1490-Bennett-Road-Dodgeville-WI-53533/2035037-SCWMLS",
+          "result": "Chrome security verification; stopped without solving/bypass. No listing status inferred from block."
+        },
+        {
+          "url": "https://m1.cbhomes.com/robots.txt",
+          "result": "404. Actual observed image URL then fetched normally; originalbytes/hash retained. No agent spoofing."
+        }
+      ],
+      "collector_change_review": {
+        "id": "lc-27181",
+        "new_source_id": "27312",
+        "price_from": 8500,
+        "price_to": 7000,
+        "identity": "Same stored parcel107-31-357,ApacheAZ,1acre and coordinates; treated by collector as repost. OriginalID/first_seen/price/photo history retained. Not a workshop."
+      },
+      "flight_review": {
+        "status": "not_due",
+        "last_checked": "2026-11-25T03:19:21+00:00",
+        "next_due": "2026-12-02",
+        "changed": false
+      },
+      "next_states": [
+        "IL",
+        "IN",
+        "RI"
+      ],
+      "rotation_reason": "Return toChicago houses and RhodeIsland low-photo count after MN/WI/CT; national workflow coversall50.",
+      "preservation": "Carry28Nov manual research without rewriting its dates. All preexistingIDs,first_seen,photos/history,nightly facts and separatevehicle/Sicily files preserved.",
+      "validation": {
+        "focused_tests": "7passed:midwest+availability",
+        "national_validation": "1152records/1151photos/50states/all20originalIDs",
+        "preservation": "All1151prior national IDs/first_seen/photos/price+status+photo histories preserved; Cloran only freshness+newobservation. All23Midwest/2PA IDs/facts/photos/history preserved; prior observations/journal prefix unchanged. Vehicle/flights/monitor/Sicily unchanged from49c8656.",
+        "photo": "New source file SHA256verified; no transformations.",
+        "publication": "Pending exact-head Pages and live map/photo verification."
+      }
     }
   ],
-  "updated_at": "2026-11-28T03:16:37+00:00"
+  "updated_at": "2026-11-29T03:19:39+00:00"
 }
