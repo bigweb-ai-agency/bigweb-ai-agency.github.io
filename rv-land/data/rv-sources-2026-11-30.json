@@ -1,0 +1,383 @@
+{
+  "checked_on": "2026-11-30",
+  "completed_at": "2026-11-30T03:29:08+00:00",
+  "scope": "Self-propelled Class A/B/C and conversion bases up to USD30000. About150km ORD/MSP; farther offers separate. No outreach or purchase.",
+  "recheck_counts": {
+    "unverified_access": 7,
+    "active": 13,
+    "removed": 7
+  },
+  "sources": [
+    {
+      "source": "Craigslist",
+      "urls": [
+        "https://www.craigslist.org/search/area/chicago?cat=rva&max_price=30000",
+        "https://www.craigslist.org/search/area/minneapolis?cat=rva&max_price=30000",
+        "https://www.craigslist.org/search/area/milwaukee?cat=rva&max_price=30000"
+      ],
+      "result": "27 prior exact URLs attempted, including 22 Craigslist. Existing active cash prices unchanged; Landau repost explicitly deleted. Four additional exact Craigslist pages read: new Dodge, conversion-base International, Florida promotion excluded, shuttle price conflict persists. Error404 on already removed old posts does not establish a new sale status."
+    },
+    {
+      "source": "Hilltop",
+      "result": "HTTP robots403, stopped direct fetch. Initial Greyhawk browser visit showed automatic verification, then normal page loaded without challenge interaction. Three exact live stock pages read in Chrome: prices, VIN and specs unchanged, no unit pending tag."
+    },
+    {
+      "source": "Autotrader / Jim Potts",
+      "result": "Two exact live pages read in Chrome, prices/VIN unchanged. HTTP403 retained separately. Ad banners remain rejected and these RVs remain text leads."
+    },
+    {
+      "source": "US RV Connection",
+      "url": "https://www.usrvconnection.org/rvs/for-sale/minnesota/minneapolis",
+      "result": "Additional public local board used to discover Airstream; indexed available/good claims not used for availability/condition when primary source differs."
+    },
+    {
+      "source": "Campers Inn / Airstream of Minnesota",
+      "url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+      "result": "Exact live primary stock117966A loaded normally in Chrome after automatic verification, no challenge interaction. Its own header visibly Sale Pending; not a related listing tag. Captured full no-finance price29645 vs conditional27645, VIN and132005 miles. Cached131000 miles not reused. Two unit-specific images retained, record pending excluded from map. Length0 from other portal rejected as unknown."
+    },
+    {
+      "source": "Lazydays",
+      "url": "https://www.lazydays.com/rvs/monticello-%28airstream%29-mn/class-a/used/2000/airstream-land-yacht-117966a",
+      "result": "Same stock/model/price found in web search, treated as duplicate/secondary discovery; not a separate RV and cached Available not promoted over primary Sale Pending."
+    },
+    {
+      "source": "RVUSA / RV Trader / RVT",
+      "result": "Public web opens: RVUSA403; RVTrader/RVT inaccessible. No bypass or active offers asserted from failed sources."
+    },
+    {
+      "source": "Facebook public regional group",
+      "url": "https://www.facebook.com/groups/rvfactoryconnect6/",
+      "result": "Public fetch throttled. No join/profile switch/outreach or challenge bypass. Previous Marketplace limitation remains historical, no fresh authenticated verification claimed."
+    },
+    {
+      "source": "Pleasureland",
+      "url": "https://www.pleasurelandrv.com/new-and-used-motorhomes-for-sale-near-eagan-mn",
+      "result": "Public web cache read for discovery only; older crawl date and unit details not promoted to fresh active offers."
+    },
+    {
+      "source": "Cruise America lead851820 / Monaco location hold",
+      "result": "Not reverified November30; original checks retained. Not fresh current-map candidates."
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "rv-cl-7988623641",
+      "url": "https://www.craigslist.org/view/d/wheaton-1999-dodge-road-trek-190/ifaWE3oyXcciUoCnUU2Ect",
+      "attempted_at": "2026-11-30T03:24:03+00:00",
+      "prior_price": 15000,
+      "http_status": 404,
+      "final_url": "https://www.craigslist.org/view/d/wheaton-1999-dodge-road-trek-190/ifaWE3oyXcciUoCnUU2Ect",
+      "heading": null,
+      "outcome": "unverified_access",
+      "reason": "craigslist | Page Not Found CL Page Not Found There is nothing here No web page for this address 404 Error _____________\n( return to )\n( craigslist )\n"
+    },
+    {
+      "id": "rv-cl-8004142590",
+      "url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m",
+      "attempted_at": "2026-11-30T03:24:03+00:00",
+      "prior_price": 9400,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m",
+      "heading": "Motorhome 2000 Four Winds Class C Fun Mover-31C Toy Hauler - Ford E-450 V10 - $9,400 (Maple Grove)",
+      "source_data_hash": "b0893b1ddef0757261c3334809cfdc85a15facff4ca1a793657247ec22980ef7",
+      "outcome": "active",
+      "price": 9400
+    },
+    {
+      "id": "rv-cl-7994079612",
+      "url": "https://www.craigslist.org/view/d/minneapolis-1997-volkswagen-winnebago/6uaNdpow2ZPUJpawSinZYS",
+      "attempted_at": "2026-11-30T03:24:03+00:00",
+      "prior_price": 9900,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/minneapolis-1997-volkswagen-winnebago/6uaNdpow2ZPUJpawSinZYS",
+      "heading": "hennepin co rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has been deleted"
+    },
+    {
+      "id": "rv-cl-7993107705",
+      "url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw",
+      "attempted_at": "2026-11-30T03:24:04+00:00",
+      "prior_price": 18000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw",
+      "heading": "2005 Minnie winnie WF329B Class C - $18,000 (Nerstrand)",
+      "source_data_hash": "2f9b82ebaaff9d55b5ac4d3e30c71536ff8f90c039df028b48d6f006c09d3fd3",
+      "outcome": "active",
+      "price": 18000
+    },
+    {
+      "id": "rv-cl-7990357434",
+      "url": "https://www.craigslist.org/view/d/chanhassen-2015-thor-motor-coach-four/k3Vwswv4H5yy6pVp6FNrjF",
+      "attempted_at": "2026-11-30T03:24:04+00:00",
+      "prior_price": 28500,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/chanhassen-2015-thor-motor-coach-four/k3Vwswv4H5yy6pVp6FNrjF",
+      "heading": "hennepin co rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has expired"
+    },
+    {
+      "id": "rv-cl-8002328817",
+      "url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8",
+      "attempted_at": "2026-11-30T03:24:04+00:00",
+      "prior_price": 10000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8",
+      "heading": "2002 gulf stream conquest. Trade considered - $10,000 (Medinah)",
+      "source_data_hash": "c22c23c947474dd785c5aa0bf19301e689c1eb8c0ae8581cc6191278b5d18206",
+      "outcome": "active",
+      "price": 10000
+    },
+    {
+      "id": "rv-cl-7992996069",
+      "url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm",
+      "attempted_at": "2026-11-30T03:24:05+00:00",
+      "prior_price": 10000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm",
+      "heading": "2001 GMC Savana 3500 Thomas Minotour Bus RV Conversion - $10,000 (Wilmette)",
+      "source_data_hash": "0eeb89bab4e53a8286a202090a9e868f62d94a6adce5199c9394007f3f6f77ef",
+      "outcome": "active",
+      "price": 10000
+    },
+    {
+      "id": "rv-cl-7991810379",
+      "url": "https://www.craigslist.org/view/d/valparaiso-1993-coachmen-class/o45Tdcavq5WtQG2R1RHqgN",
+      "attempted_at": "2026-11-30T03:24:05+00:00",
+      "prior_price": 10400,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/valparaiso-1993-coachmen-class/o45Tdcavq5WtQG2R1RHqgN",
+      "heading": "northwest indiana rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has been deleted"
+    },
+    {
+      "id": "rv-cl-8003886861",
+      "url": "https://www.craigslist.org/view/d/chicago-one-owner-forest-river/ramDYrAvV3V6FKqEur1BAd",
+      "attempted_at": "2026-11-30T03:24:05+00:00",
+      "prior_price": 24500,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/chicago-one-owner-forest-river/ramDYrAvV3V6FKqEur1BAd",
+      "heading": "city of chicago rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has been deleted"
+    },
+    {
+      "id": "rv-cl-8003442336",
+      "url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA",
+      "attempted_at": "2026-11-30T03:24:06+00:00",
+      "prior_price": 9000,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA",
+      "heading": "milwaukee rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has been deleted"
+    },
+    {
+      "id": "rv-cl-7995302238",
+      "url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa",
+      "attempted_at": "2026-11-30T03:24:06+00:00",
+      "prior_price": 10000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa",
+      "heading": "02 Minnie Winnie - $10,000 (New Hope)",
+      "source_data_hash": "7108f9ce57d95c909f938b07a78bbbfe5ee061c27f073c9e860d8200911bc395",
+      "outcome": "active",
+      "price": 10000
+    },
+    {
+      "id": "rv-cl-7990675557",
+      "url": "https://www.craigslist.org/view/d/rogers-2008-forest-river-georgetown/jE6PnrA4m3geuZ2V1ntHeP",
+      "attempted_at": "2026-11-30T03:24:06+00:00",
+      "prior_price": 15795,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/rogers-2008-forest-river-georgetown/jE6PnrA4m3geuZ2V1ntHeP",
+      "heading": "carv/sher/wri rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has expired"
+    },
+    {
+      "id": "rv-cl-7989998031",
+      "url": "https://www.craigslist.org/view/d/pine-city-1991-ford-350-econoline/mrF3eKG8sb3D6knnFuHRpb",
+      "attempted_at": "2026-11-30T03:24:07+00:00",
+      "prior_price": 4500,
+      "http_status": 410,
+      "final_url": "https://www.craigslist.org/view/d/pine-city-1991-ford-350-econoline/mrF3eKG8sb3D6knnFuHRpb",
+      "heading": "anok/chis/isa rvs - by owner - craigslist",
+      "outcome": "removed",
+      "evidence": "This posting has expired"
+    },
+    {
+      "id": "rv-cl-7999586706",
+      "url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B",
+      "attempted_at": "2026-11-30T03:24:07+00:00",
+      "prior_price": 17500,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B",
+      "heading": "1986 toyota cormorant rv 18000 miles - $17,500 (Brookfield)",
+      "source_data_hash": "095cf21e5061fa9ba37989aa83cc5a55794959c7e4f87d1973844822011540af",
+      "outcome": "active",
+      "price": 17500
+    },
+    {
+      "id": "rv-cl-8004787788",
+      "url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf",
+      "attempted_at": "2026-11-30T03:24:07+00:00",
+      "prior_price": 8000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf",
+      "heading": "Chevrolet Skoolie RV - $8,000 (Kenosha, Milwaukee)",
+      "source_data_hash": "e816ef335a8d3536f8d9d04b0994a5af9a201eec17ec942b81868ce99d03f072",
+      "outcome": "active",
+      "price": 8000
+    },
+    {
+      "id": "rv-cl-7988581980",
+      "url": "https://www.craigslist.org/view/d/madison-2000-dodge-explorer-3500-runs/7pp5F8R71spyyT6iKdNNuf",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 26000,
+      "http_status": 404,
+      "final_url": "https://www.craigslist.org/view/d/madison-2000-dodge-explorer-3500-runs/7pp5F8R71spyyT6iKdNNuf",
+      "heading": null,
+      "outcome": "unverified_access",
+      "reason": "craigslist | Page Not Found CL Page Not Found There is nothing here No web page for this address 404 Error _____________\n( return to )\n( craigslist )\n"
+    },
+    {
+      "id": "rv-hilltop-19792aa",
+      "url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 24995,
+      "outcome": "unverified_access",
+      "reason": "robots unavailable or disallowed"
+    },
+    {
+      "id": "rv-hilltop-20065b",
+      "url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 24995,
+      "outcome": "unverified_access",
+      "reason": "robots unavailable or disallowed"
+    },
+    {
+      "id": "rv-hilltop-20420aa",
+      "url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 19995,
+      "outcome": "unverified_access",
+      "reason": "robots unavailable or disallowed"
+    },
+    {
+      "id": "rv-autotrader-300691350",
+      "url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 19995,
+      "http_status": 403,
+      "final_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
+      "heading": "Access Denied",
+      "outcome": "unverified_access",
+      "reason": "Access Denied"
+    },
+    {
+      "id": "rv-cl-8005320378",
+      "url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX",
+      "attempted_at": "2026-11-30T03:24:08+00:00",
+      "prior_price": 21500,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX",
+      "heading": "2003 Winnebago Adventurer 33’ - $21,500 (Orland Park)",
+      "source_data_hash": "d3cd9038a492fb48014cd757b53c9165d52379dfc7b572373409af7203a7d132",
+      "outcome": "active",
+      "price": 21500
+    },
+    {
+      "id": "rv-cl-8005589337",
+      "url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae",
+      "attempted_at": "2026-11-30T03:24:09+00:00",
+      "prior_price": 16000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae",
+      "heading": "1999 Itasca - $16,000 (Farmington)",
+      "source_data_hash": "05f5c36a2ed1ffd86d0dcfc3f3fb87e504b1ac8502b0634f5b5003ad27153115",
+      "outcome": "active",
+      "price": 16000
+    },
+    {
+      "id": "rv-cl-7997166969",
+      "url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp",
+      "attempted_at": "2026-11-30T03:24:09+00:00",
+      "prior_price": 1650,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp",
+      "heading": "1993 PaceArrow 34 ft 454 - $1,650 (Clinton)",
+      "source_data_hash": "e5e7238be6644c3b9887f4d4cc1b0c0b0fd0de498af2f745dcb1c76f6459a3ef",
+      "outcome": "active",
+      "price": 1650
+    },
+    {
+      "id": "rv-autotrader-300691349",
+      "url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
+      "attempted_at": "2026-11-30T03:24:09+00:00",
+      "prior_price": 8995,
+      "http_status": 403,
+      "final_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
+      "heading": "Access Denied",
+      "outcome": "unverified_access",
+      "reason": "Access Denied"
+    },
+    {
+      "id": "rv-cl-8007173316",
+      "url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z",
+      "attempted_at": "2026-11-30T03:24:10+00:00",
+      "prior_price": 9800,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z",
+      "heading": "95 Road Trek - $9,800",
+      "source_data_hash": "fe77715ba1ee35ea9a8990cae79f6b3635876f68a449e74ab08df02aaffc6237",
+      "outcome": "active",
+      "price": 9800
+    },
+    {
+      "id": "rv-cl-8003405556",
+      "url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69",
+      "attempted_at": "2026-11-30T03:24:10+00:00",
+      "prior_price": 22500,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69",
+      "heading": "2016 Ford E450 VAN/ BUS - $22,500 (WEST CHICAGO, IL)",
+      "source_data_hash": "a0c66ed9b4a9d2b4ab7e0658dcbbc61e1963701631e2a56b12161a9bfe4cf0ff",
+      "outcome": "active",
+      "price": 22500
+    },
+    {
+      "id": "rv-cl-7997998257",
+      "url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s",
+      "attempted_at": "2026-11-30T03:24:10+00:00",
+      "prior_price": 10000,
+      "http_status": 200,
+      "final_url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s",
+      "heading": "1975 Barth RV - $10,000",
+      "source_data_hash": "16c3416009269597ae439920d6a64d2af3c4e19fbeece6c79f5b91f615c0ebc7",
+      "outcome": "active",
+      "price": 10000
+    }
+  ],
+  "chrome_verified_ids": [
+    "rv-hilltop-19792aa",
+    "rv-hilltop-20065b",
+    "rv-hilltop-20420aa",
+    "rv-autotrader-300691349",
+    "rv-autotrader-300691350"
+  ],
+  "new_active_ids": [
+    "rv-cl-8008152093",
+    "rv-cl-7996874754"
+  ],
+  "new_pending_ids": [
+    "rv-campersinn-117966a"
+  ],
+  "new_removed_ids": [
+    "rv-cl-8003442336"
+  ],
+  "limitations": "Availability means live public sale page, not seller confirmation. All original identities, first_seen and history retained. Unknowns remain null; no price/length inference or dealer finance discount presented as cash price."
+}

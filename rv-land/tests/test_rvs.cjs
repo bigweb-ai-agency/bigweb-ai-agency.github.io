@@ -86,3 +86,17 @@ test('November28 keeps price/location conflicts out and does not turn conversion
  const roadtrek=data.listings.find(r=>r.source_id==='8007173316');assert.equal(roadtrek.class,'B');assert.equal(roadtrek.price,9800);
  for(const id of ['rv-cl-7990357434','rv-cl-7991810379','rv-cl-7990675557','rv-cl-7989998031'])assert.equal(rv.current(data.listings.find(r=>r.id===id),now),false);
 });
+test('November30 obeys primary pending status and no-finance price, preserving Landau removal and unknown specs',()=>{
+ const yacht=data.listings.find(r=>r.id==='rv-campersinn-117966a');
+ assert.equal(yacht.status,'pending');assert.equal(rv.current(yacht,now),false);
+ assert.equal(yacht.price,29645);assert.equal(yacht.conditional_finance_price,27645);assert.equal(yacht.mileage.value,132005);
+ assert.equal(yacht.length,null);assert.equal(yacht.title_status,null);assert.equal(yacht.source_data.unit_header_tag,'Sale Pending');
+ assert.equal(data.listings.filter(r=>r.vin==='4UZ6XJCA4XCF31094').length,1);
+ const van=data.listings.find(r=>r.id==='rv-cl-8008152093');assert.equal(rv.current(van,now),true);assert.equal(van.price,17500);assert.equal(van.fuel,null);assert.equal(van.engine,null);
+ const landau=data.listings.find(r=>r.id==='rv-cl-8003442336');assert.equal(rv.current(landau,now),false);assert.equal(landau.status,'removed');assert.ok(landau.listing_history.some(x=>x.source_id==='8005259997'&&x.status==='removed'));
+});
+test('Included dealer fees never borrow a different dealer amount or turn unknown into zero',()=>{
+ const hilltop=data.listings.find(r=>r.id==='rv-hilltop-19792aa');assert.match(rv.feeLabel(hilltop),/\$350/);
+ const yacht=data.listings.find(r=>r.id==='rv-campersinn-117966a');assert.doesNotMatch(rv.feeLabel(yacht),/\$350|\$0/);assert.match(rv.feeLabel(yacht),/сборы включены/);
+ assert.match(rv.feeLabel({fee_included:null}),/неизвестны/);
+});

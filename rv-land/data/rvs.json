@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T03:25:59+00:00",
+  "updated_at": "2026-11-30T03:29:08+00:00",
   "budget_usd": 30000,
   "radius_km": 150,
   "distance_method": "Haversine straight-line distance to ORD/MSP, not driving distance; map points approximate.",
@@ -185,7 +185,7 @@
           "source_data_hash": "7751f270d1e3c6c7569097ce1f34ca0e2ba668583e11d4cd05d50898dd3f7d18"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:51+00:00",
+      "last_attempt": "2026-11-30T03:24:03+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:34+00:00",
@@ -199,6 +199,13 @@
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has expired",
+          "url": "https://www.craigslist.org/view/d/wheaton-1999-dodge-road-trek-190/ifaWE3oyXcciUoCnUU2Ect"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:03+00:00",
+          "outcome": "unverified_access",
+          "http_status": 404,
+          "reason": "craigslist | Page Not Found CL Page Not Found There is nothing here No web page for this address 404 Error _____________\n( return to )\n( craigslist )\n",
           "url": "https://www.craigslist.org/view/d/wheaton-1999-dodge-road-trek-190/ifaWE3oyXcciUoCnUU2Ect"
         }
       ]
@@ -255,10 +262,10 @@
         "published_metadata": "post id: 8004142590 posted: 2026-11-21 00:49 updated: 2026-11-21 01:03 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "2d6b65817edc4618133e7235c01c5eb3bcac04a8ad692a49ab10512b63cc2470",
+      "source_data_hash": "b0893b1ddef0757261c3334809cfdc85a15facff4ca1a793657247ec22980ef7",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:51+00:00",
-      "last_checked": "2026-11-28T03:20:51+00:00",
+      "last_seen": "2026-11-30T03:24:03+00:00",
+      "last_checked": "2026-11-30T03:24:03+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -354,6 +361,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m",
           "source_data_hash": "2d6b65817edc4618133e7235c01c5eb3bcac04a8ad692a49ab10512b63cc2470"
+        },
+        {
+          "at": "2026-11-30T03:24:03+00:00",
+          "price": 9400,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m",
+          "source_data_hash": "b0893b1ddef0757261c3334809cfdc85a15facff4ca1a793657247ec22980ef7"
         }
       ],
       "source_history": [
@@ -406,9 +421,27 @@
           },
           "source_data_hash": "2d6b65817edc4618133e7235c01c5eb3bcac04a8ad692a49ab10512b63cc2470",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:03+00:00",
+          "source_url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m",
+          "source_id": "8004142590",
+          "source_data": {
+            "heading": "Motorhome 2000 Four Winds Class C Fun Mover-31C Toy Hauler - Ford E-450 V10 - $9,400 (Maple Grove)",
+            "attributes": "2000\nFour Winds\nVIN:\n1FDXE45S9YHA92767\ncondition:\ngood\ncylinders:\n10 cylinders\ndrive:\nrwd\nfuel:\ngas\nlength (feet):\n31\nodometer:\n270,000\npaint color:\nwhite\nrv type:\nclass C\ntitle status:\nclean\ntransmission:\nautomatic\ndelivery available",
+            "map_attributes": {
+              "data-latitude": "45.111200",
+              "data-longitude": "-93.499700",
+              "data-accuracy": "99"
+            },
+            "published_metadata": "post id: 8004142590 posted: 2026-11-21 00:49 updated: 2026-11-21 01:03 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "b0893b1ddef0757261c3334809cfdc85a15facff4ca1a793657247ec22980ef7",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:51+00:00",
+      "last_attempt": "2026-11-30T03:24:03+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:34+00:00",
@@ -424,6 +457,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:51+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:03+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/maple-grove-motorhome-2000-four-winds/xaQDUXys16f3ZbmMVELC7m"
@@ -485,7 +524,7 @@
       "source_data_hash": "2bb2ed6767064aca9098cc2efb9e7c173ddd9527bc9f84f0c66d02a55b15f717",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-23T03:11:49+00:00",
-      "last_checked": "2026-11-28T03:20:51+00:00",
+      "last_checked": "2026-11-30T03:24:03+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -583,6 +622,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/minneapolis-1997-volkswagen-winnebago/6uaNdpow2ZPUJpawSinZYS",
           "evidence": "This posting has been deleted"
+        },
+        {
+          "at": "2026-11-30T03:24:03+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/minneapolis-1997-volkswagen-winnebago/6uaNdpow2ZPUJpawSinZYS",
+          "evidence": "This posting has been deleted"
         }
       ],
       "source_history": [
@@ -601,7 +646,7 @@
           "source_data_hash": "2bb2ed6767064aca9098cc2efb9e7c173ddd9527bc9f84f0c66d02a55b15f717"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:51+00:00",
+      "last_attempt": "2026-11-30T03:24:03+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:34+00:00",
@@ -612,6 +657,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:51+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has been deleted",
+          "url": "https://www.craigslist.org/view/d/minneapolis-1997-volkswagen-winnebago/6uaNdpow2ZPUJpawSinZYS"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:03+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has been deleted",
@@ -671,10 +723,10 @@
         "published_metadata": "post id: 7993107705 posted: 2026-10-31 14:27 updated: 2026-11-21 11:26 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "75f99e499d7b9fc0cc0a77443fc7e90ac467cf36920aab3b88e5a3a28bd72ae6",
+      "source_data_hash": "2f9b82ebaaff9d55b5ac4d3e30c71536ff8f90c039df028b48d6f006c09d3fd3",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:52+00:00",
-      "last_checked": "2026-11-28T03:20:52+00:00",
+      "last_seen": "2026-11-30T03:24:04+00:00",
+      "last_checked": "2026-11-30T03:24:04+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -770,6 +822,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw",
           "source_data_hash": "75f99e499d7b9fc0cc0a77443fc7e90ac467cf36920aab3b88e5a3a28bd72ae6"
+        },
+        {
+          "at": "2026-11-30T03:24:04+00:00",
+          "price": 18000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw",
+          "source_data_hash": "2f9b82ebaaff9d55b5ac4d3e30c71536ff8f90c039df028b48d6f006c09d3fd3"
         }
       ],
       "source_history": [
@@ -822,9 +882,27 @@
           },
           "source_data_hash": "75f99e499d7b9fc0cc0a77443fc7e90ac467cf36920aab3b88e5a3a28bd72ae6",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:04+00:00",
+          "source_url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw",
+          "source_id": "7993107705",
+          "source_data": {
+            "heading": "2005 Minnie winnie WF329B Class C - $18,000 (Nerstrand)",
+            "attributes": "2005\nford e-450\ncondition:\nexcellent\ncylinders:\n10 cylinders\nfuel:\ngas\nlength (feet):\n31\nodometer:\n23,500\npaint color:\nwhite\nrv type:\nclass C\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "44.353800",
+              "data-longitude": "-93.085500",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 7993107705 posted: 2026-10-31 14:27 updated: 2026-11-21 11:26 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "2f9b82ebaaff9d55b5ac4d3e30c71536ff8f90c039df028b48d6f006c09d3fd3",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:52+00:00",
+      "last_attempt": "2026-11-30T03:24:04+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:35+00:00",
@@ -840,6 +918,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:52+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:04+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/nerstrand-2005-minnie-winnie-wf329b/qxWhRYeKHZ7E2Z4VeLNxvw"
@@ -902,7 +986,7 @@
       "source_data_hash": "4b4349ec7177f83b1b03030531e5f76618a28a94354057ced8a0815e5d34c1ca",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-26T03:27:35+00:00",
-      "last_checked": "2026-11-28T03:20:52+00:00",
+      "last_checked": "2026-11-30T03:24:04+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -1002,6 +1086,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/chanhassen-2015-thor-motor-coach-four/k3Vwswv4H5yy6pVp6FNrjF",
           "evidence": "This posting has expired"
+        },
+        {
+          "at": "2026-11-30T03:24:04+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/chanhassen-2015-thor-motor-coach-four/k3Vwswv4H5yy6pVp6FNrjF",
+          "evidence": "This posting has expired"
         }
       ],
       "source_history": [
@@ -1038,7 +1128,7 @@
           "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:52+00:00",
+      "last_attempt": "2026-11-30T03:24:04+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:35+00:00",
@@ -1054,6 +1144,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:52+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has expired",
+          "url": "https://www.craigslist.org/view/d/chanhassen-2015-thor-motor-coach-four/k3Vwswv4H5yy6pVp6FNrjF"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:04+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has expired",
@@ -1114,10 +1211,10 @@
         "published_metadata": "post id: 8002328817 posted: 2026-11-17 16:13 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "be6e22d32262bc67615feed8e4861df07690115404e18938d4eed71cfba7ff4a",
+      "source_data_hash": "c22c23c947474dd785c5aa0bf19301e689c1eb8c0ae8581cc6191278b5d18206",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:52+00:00",
-      "last_checked": "2026-11-28T03:20:52+00:00",
+      "last_seen": "2026-11-30T03:24:04+00:00",
+      "last_checked": "2026-11-30T03:24:04+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -1213,6 +1310,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8",
           "source_data_hash": "be6e22d32262bc67615feed8e4861df07690115404e18938d4eed71cfba7ff4a"
+        },
+        {
+          "at": "2026-11-30T03:24:04+00:00",
+          "price": 10000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8",
+          "source_data_hash": "c22c23c947474dd785c5aa0bf19301e689c1eb8c0ae8581cc6191278b5d18206"
         }
       ],
       "source_history": [
@@ -1265,9 +1370,27 @@
           },
           "source_data_hash": "be6e22d32262bc67615feed8e4861df07690115404e18938d4eed71cfba7ff4a",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:04+00:00",
+          "source_url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8",
+          "source_id": "8002328817",
+          "source_data": {
+            "heading": "2002 gulf stream conquest. Trade considered - $10,000 (Medinah)",
+            "attributes": "2002\ngulf stream conquest\ncondition:\nlike new\ncylinders:\n10 cylinders\ndrive:\nrwd\nfuel:\ngas\nlength (feet):\n29\nodometer:\n54,000\npaint color:\nwhite\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "41.973000",
+              "data-longitude": "-88.056000",
+              "data-accuracy": "99"
+            },
+            "published_metadata": "post id: 8002328817 posted: 2026-11-17 16:13 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "c22c23c947474dd785c5aa0bf19301e689c1eb8c0ae8581cc6191278b5d18206",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:52+00:00",
+      "last_attempt": "2026-11-30T03:24:04+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:35+00:00",
@@ -1283,6 +1406,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:52+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:04+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/medinah-2002-gulf-stream-conquest-trade/ejs6SsrbzAefrATjkK3hq8"
@@ -1342,10 +1471,10 @@
         "published_metadata": "post id: 7992996069 posted: 2026-10-31 11:32 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "37dfa8673595a54bfa3ac558768fd3c1c8bc6618ab7835e9f4d64ded788fb6ef",
+      "source_data_hash": "0eeb89bab4e53a8286a202090a9e868f62d94a6adce5199c9394007f3f6f77ef",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:52+00:00",
-      "last_checked": "2026-11-28T03:20:52+00:00",
+      "last_seen": "2026-11-30T03:24:05+00:00",
+      "last_checked": "2026-11-30T03:24:05+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -1441,6 +1570,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm",
           "source_data_hash": "37dfa8673595a54bfa3ac558768fd3c1c8bc6618ab7835e9f4d64ded788fb6ef"
+        },
+        {
+          "at": "2026-11-30T03:24:05+00:00",
+          "price": 10000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm",
+          "source_data_hash": "0eeb89bab4e53a8286a202090a9e868f62d94a6adce5199c9394007f3f6f77ef"
         }
       ],
       "source_history": [
@@ -1493,9 +1630,27 @@
           },
           "source_data_hash": "37dfa8673595a54bfa3ac558768fd3c1c8bc6618ab7835e9f4d64ded788fb6ef",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:05+00:00",
+          "source_url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm",
+          "source_id": "7992996069",
+          "source_data": {
+            "heading": "2001 GMC Savana 3500 Thomas Minotour Bus RV Conversion - $10,000 (Wilmette)",
+            "attributes": "2001\nGMC Savana 3500\ncondition:\nfair\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ngas\nlength (feet):\n19\nodometer:\n165,500\npaint color:\ncustom\nrv type:\nother\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "42.076500",
+              "data-longitude": "-87.724600",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 7992996069 posted: 2026-10-31 11:32 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "0eeb89bab4e53a8286a202090a9e868f62d94a6adce5199c9394007f3f6f77ef",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:52+00:00",
+      "last_attempt": "2026-11-30T03:24:05+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:36+00:00",
@@ -1511,6 +1666,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:52+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:05+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/wilmette-2001-gmc-savana-3500-thomas/b52hfydRsXZFHrukVPKUwm"
@@ -1573,7 +1734,7 @@
       "source_data_hash": "3eec3324f9d26e06eafda581aaf94f1ca270f10d3b6fdc61734a233089db2c06",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-26T03:27:36+00:00",
-      "last_checked": "2026-11-28T03:20:52+00:00",
+      "last_checked": "2026-11-30T03:24:05+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -1673,6 +1834,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/valparaiso-1993-coachmen-class/o45Tdcavq5WtQG2R1RHqgN",
           "evidence": "This posting has been deleted"
+        },
+        {
+          "at": "2026-11-30T03:24:05+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/valparaiso-1993-coachmen-class/o45Tdcavq5WtQG2R1RHqgN",
+          "evidence": "This posting has been deleted"
         }
       ],
       "source_history": [
@@ -1709,7 +1876,7 @@
           "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:52+00:00",
+      "last_attempt": "2026-11-30T03:24:05+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:36+00:00",
@@ -1725,6 +1892,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:52+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has been deleted",
+          "url": "https://www.craigslist.org/view/d/valparaiso-1993-coachmen-class/o45Tdcavq5WtQG2R1RHqgN"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:05+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has been deleted",
@@ -1787,7 +1961,7 @@
       "source_data_hash": "01368489e5722e7b0e0faa3cec973eeb834eab810cd7b2f2bb41b1e19ac5bd29",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-23T03:11:49+00:00",
-      "last_checked": "2026-11-28T03:20:53+00:00",
+      "last_checked": "2026-11-30T03:24:05+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -1885,6 +2059,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/chicago-one-owner-forest-river/ramDYrAvV3V6FKqEur1BAd",
           "evidence": "This posting has been deleted"
+        },
+        {
+          "at": "2026-11-30T03:24:05+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/chicago-one-owner-forest-river/ramDYrAvV3V6FKqEur1BAd",
+          "evidence": "This posting has been deleted"
         }
       ],
       "source_history": [
@@ -1903,7 +2083,7 @@
           "source_data_hash": "01368489e5722e7b0e0faa3cec973eeb834eab810cd7b2f2bb41b1e19ac5bd29"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:53+00:00",
+      "last_attempt": "2026-11-30T03:24:05+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:36+00:00",
@@ -1914,6 +2094,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:53+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has been deleted",
+          "url": "https://www.craigslist.org/view/d/chicago-one-owner-forest-river/ramDYrAvV3V6FKqEur1BAd"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:05+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has been deleted",
@@ -1976,9 +2163,9 @@
       "source_data_hash": "c3c060adc4b000f162df64ed0bbc5caa42c90530345e431c031ff9f434456e2f",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-28T03:20:53+00:00",
-      "last_checked": "2026-11-28T03:20:53+00:00",
+      "last_checked": "2026-11-30T03:24:06+00:00",
       "verification": "live_public_page",
-      "status": "active",
+      "status": "removed",
       "currency": "USD",
       "self_propelled": true,
       "leaks": null,
@@ -2067,6 +2254,12 @@
           "status": "active",
           "evidence": "Same vehicle reposted under a new Craigslist post; matching two photo URLs and vehicle facts.",
           "source_url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA"
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "status": "removed",
+          "evidence": "This posting has been deleted",
+          "source_url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA"
         }
       ],
       "observations": [
@@ -2097,6 +2290,12 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA",
           "source_data_hash": "c3c060adc4b000f162df64ed0bbc5caa42c90530345e431c031ff9f434456e2f"
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA",
+          "evidence": "This posting has been deleted"
         }
       ],
       "source_history": [
@@ -2150,7 +2349,7 @@
           "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:53+00:00",
+      "last_attempt": "2026-11-30T03:24:06+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:37+00:00",
@@ -2170,6 +2369,13 @@
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:06+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has been deleted",
+          "url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA"
         }
       ],
       "listing_history": [
@@ -2187,6 +2393,13 @@
           "first_seen": "2026-11-26T03:33:23+00:00",
           "status": "active",
           "dedup_evidence": "Both public photo URLs match; same model/year/place, mileage fields and description."
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "source_id": "8005259997",
+          "url": "https://www.craigslist.org/view/d/franklin-2005-georgie-boy-landau/vvC8eV7ER3WL6ececKECwA",
+          "status": "removed",
+          "evidence": "This posting has been deleted; previous identities, price and photos retained."
         }
       ],
       "source_ids": [
@@ -2244,10 +2457,10 @@
         "published_metadata": "post id: 7995302238 posted: 2026-11-04 14:55 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "4f3c4e2a570ee3ed1afcb4c90dd0f1fcb857d0ad1489069c36d38d0dacd0a166",
+      "source_data_hash": "7108f9ce57d95c909f938b07a78bbbfe5ee061c27f073c9e860d8200911bc395",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:53+00:00",
-      "last_checked": "2026-11-28T03:20:53+00:00",
+      "last_seen": "2026-11-30T03:24:06+00:00",
+      "last_checked": "2026-11-30T03:24:06+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -2343,6 +2556,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa",
           "source_data_hash": "4f3c4e2a570ee3ed1afcb4c90dd0f1fcb857d0ad1489069c36d38d0dacd0a166"
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "price": 10000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa",
+          "source_data_hash": "7108f9ce57d95c909f938b07a78bbbfe5ee061c27f073c9e860d8200911bc395"
         }
       ],
       "source_history": [
@@ -2395,9 +2616,27 @@
           },
           "source_data_hash": "4f3c4e2a570ee3ed1afcb4c90dd0f1fcb857d0ad1489069c36d38d0dacd0a166",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "source_url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa",
+          "source_id": "7995302238",
+          "source_data": {
+            "heading": "02 Minnie Winnie - $10,000 (New Hope)",
+            "attributes": "2002\nwinnebago minnie winnie\ncondition:\ngood\ncylinders:\n8 cylinders\nfuel:\ngas\nlength (feet):\n23\nrv type:\nclass C\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "45.063200",
+              "data-longitude": "-93.381100",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 7995302238 posted: 2026-11-04 14:55 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "7108f9ce57d95c909f938b07a78bbbfe5ee061c27f073c9e860d8200911bc395",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:53+00:00",
+      "last_attempt": "2026-11-30T03:24:06+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:38+00:00",
@@ -2413,6 +2652,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:53+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:06+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/minneapolis-02-minnie-winnie/nFfkTco8wpKvbYyScw4GNa"
@@ -2475,7 +2720,7 @@
       "source_data_hash": "f2ab27b3830ed7012da10e5236d7b933b36dedd21ec503eee407f624ea50f01e",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-26T03:27:38+00:00",
-      "last_checked": "2026-11-28T03:20:53+00:00",
+      "last_checked": "2026-11-30T03:24:06+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -2575,6 +2820,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/rogers-2008-forest-river-georgetown/jE6PnrA4m3geuZ2V1ntHeP",
           "evidence": "This posting has expired"
+        },
+        {
+          "at": "2026-11-30T03:24:06+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/rogers-2008-forest-river-georgetown/jE6PnrA4m3geuZ2V1ntHeP",
+          "evidence": "This posting has expired"
         }
       ],
       "source_history": [
@@ -2611,7 +2862,7 @@
           "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:53+00:00",
+      "last_attempt": "2026-11-30T03:24:06+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:38+00:00",
@@ -2627,6 +2878,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:53+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has expired",
+          "url": "https://www.craigslist.org/view/d/rogers-2008-forest-river-georgetown/jE6PnrA4m3geuZ2V1ntHeP"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:06+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has expired",
@@ -2690,7 +2948,7 @@
       "source_data_hash": "71869fc5c0ce3b49059246ebc3d2833075e3d08a415ea1a0d5976d3e9d8f9060",
       "first_seen": "2026-11-23T03:11:49+00:00",
       "last_seen": "2026-11-26T03:27:38+00:00",
-      "last_checked": "2026-11-28T03:20:54+00:00",
+      "last_checked": "2026-11-30T03:24:07+00:00",
       "verification": "live_public_page",
       "status": "removed",
       "currency": "USD",
@@ -2790,6 +3048,12 @@
           "status": "removed",
           "source_url": "https://www.craigslist.org/view/d/pine-city-1991-ford-350-econoline/mrF3eKG8sb3D6knnFuHRpb",
           "evidence": "This posting has expired"
+        },
+        {
+          "at": "2026-11-30T03:24:07+00:00",
+          "status": "removed",
+          "source_url": "https://www.craigslist.org/view/d/pine-city-1991-ford-350-econoline/mrF3eKG8sb3D6knnFuHRpb",
+          "evidence": "This posting has expired"
         }
       ],
       "source_history": [
@@ -2826,7 +3090,7 @@
           "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:54+00:00",
+      "last_attempt": "2026-11-30T03:24:07+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:38+00:00",
@@ -2842,6 +3106,13 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:54+00:00",
+          "outcome": "removed",
+          "http_status": 410,
+          "evidence": "This posting has expired",
+          "url": "https://www.craigslist.org/view/d/pine-city-1991-ford-350-econoline/mrF3eKG8sb3D6knnFuHRpb"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:07+00:00",
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has expired",
@@ -2902,10 +3173,10 @@
         "published_metadata": "post id: 7999586706 posted: 2026-11-12 13:30 updated: 2026-11-12 13:30 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "480fdb9158b8b19772f0c89703ca7dd3f1827ebb63b80cdcc1f6afa94e64ede4",
+      "source_data_hash": "095cf21e5061fa9ba37989aa83cc5a55794959c7e4f87d1973844822011540af",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:54+00:00",
-      "last_checked": "2026-11-28T03:20:54+00:00",
+      "last_seen": "2026-11-30T03:24:07+00:00",
+      "last_checked": "2026-11-30T03:24:07+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -3001,6 +3272,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B",
           "source_data_hash": "480fdb9158b8b19772f0c89703ca7dd3f1827ebb63b80cdcc1f6afa94e64ede4"
+        },
+        {
+          "at": "2026-11-30T03:24:07+00:00",
+          "price": 17500,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B",
+          "source_data_hash": "095cf21e5061fa9ba37989aa83cc5a55794959c7e4f87d1973844822011540af"
         }
       ],
       "source_history": [
@@ -3053,9 +3332,27 @@
           },
           "source_data_hash": "480fdb9158b8b19772f0c89703ca7dd3f1827ebb63b80cdcc1f6afa94e64ede4",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:07+00:00",
+          "source_url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B",
+          "source_id": "7999586706",
+          "source_data": {
+            "heading": "1986 toyota cormorant rv 18000 miles - $17,500 (Brookfield)",
+            "attributes": "1987\ntoyota\ncondition:\nlike new\ncylinders:\n4 cylinders\ndrive:\nrwd\nlength (feet):\n21\nodometer:\n18,000\nrv type:\nclass B\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "43.066800",
+              "data-longitude": "-88.146900",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 7999586706 posted: 2026-11-12 13:30 updated: 2026-11-12 13:30 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "095cf21e5061fa9ba37989aa83cc5a55794959c7e4f87d1973844822011540af",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:54+00:00",
+      "last_attempt": "2026-11-30T03:24:07+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:39+00:00",
@@ -3071,6 +3368,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:54+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:07+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/brookfield-1986-toyota-cormorant-rv/4ociUeqZY4suvhrthHCh1B"
@@ -3127,10 +3430,10 @@
         "published_metadata": "post id: 8004787788 posted: 2026-11-22 11:33 updated: 2026-11-22 11:33 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "240231b7cfdad74caeeaa6e3bbe58f0e58b4ad9a65fd80c43e272fdf307b8146",
+      "source_data_hash": "e816ef335a8d3536f8d9d04b0994a5af9a201eec17ec942b81868ce99d03f072",
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:20:54+00:00",
-      "last_checked": "2026-11-28T03:20:54+00:00",
+      "last_seen": "2026-11-30T03:24:07+00:00",
+      "last_checked": "2026-11-30T03:24:07+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -3226,6 +3529,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf",
           "source_data_hash": "240231b7cfdad74caeeaa6e3bbe58f0e58b4ad9a65fd80c43e272fdf307b8146"
+        },
+        {
+          "at": "2026-11-30T03:24:07+00:00",
+          "price": 8000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf",
+          "source_data_hash": "e816ef335a8d3536f8d9d04b0994a5af9a201eec17ec942b81868ce99d03f072"
         }
       ],
       "source_history": [
@@ -3278,9 +3589,27 @@
           },
           "source_data_hash": "240231b7cfdad74caeeaa6e3bbe58f0e58b4ad9a65fd80c43e272fdf307b8146",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:07+00:00",
+          "source_url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf",
+          "source_id": "8004787788",
+          "source_data": {
+            "heading": "Chevrolet Skoolie RV - $8,000 (Kenosha, Milwaukee)",
+            "attributes": "chevrolet\nrv type:\nclass A",
+            "map_attributes": {
+              "data-latitude": "42.605200",
+              "data-longitude": "-87.829900",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 8004787788 posted: 2026-11-22 11:33 updated: 2026-11-22 11:33 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "e816ef335a8d3536f8d9d04b0994a5af9a201eec17ec942b81868ce99d03f072",
+          "method": "public_http_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:54+00:00",
+      "last_attempt": "2026-11-30T03:24:07+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:39+00:00",
@@ -3296,6 +3625,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:54+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:07+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/kenosha-chevrolet-skoolie-rv/xsJNAimf5r4CF7uRnSeqAf"
@@ -3473,7 +3808,7 @@
           "source_data_hash": "d884e8e3931f467a92870d6c6b85745715e58b498a64551cb00ef57c5ed41e93"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:39+00:00",
@@ -3487,6 +3822,13 @@
           "outcome": "removed",
           "http_status": 410,
           "evidence": "This posting has expired",
+          "url": "https://www.craigslist.org/view/d/madison-2000-dodge-explorer-3500-runs/7pp5F8R71spyyT6iKdNNuf"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
+          "outcome": "unverified_access",
+          "http_status": 404,
+          "reason": "craigslist | Page Not Found CL Page Not Found There is nothing here No web page for this address 404 Error _____________\n( return to )\n( craigslist )\n",
           "url": "https://www.craigslist.org/view/d/madison-2000-dodge-explorer-3500-runs/7pp5F8R71spyyT6iKdNNuf"
         }
       ]
@@ -3531,13 +3873,13 @@
         "source_url": "https://en.wikipedia.org/wiki/Fridley,_Minnesota"
       },
       "source_data": {
-        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-28; no challenge interaction.",
+        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
         "stock_id": "19792aa",
         "photo_unit_binding": "19792aa"
       },
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:25:59+00:00",
-      "last_checked": "2026-11-28T03:25:59+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -3625,6 +3967,14 @@
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16",
           "source_data_hash": null
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 24995,
+          "status": "active",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16",
+          "source_data_hash": null
         }
       ],
       "source_history": [
@@ -3660,9 +4010,21 @@
           },
           "source_data_hash": null,
           "method": "chrome_visible_page"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16",
+          "source_id": "19792aa",
+          "source_data": {
+            "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
+            "stock_id": "19792aa",
+            "photo_unit_binding": "19792aa"
+          },
+          "source_data_hash": null,
+          "method": "chrome_visible_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:40+00:00",
@@ -3684,6 +4046,18 @@
         },
         {
           "at": "2026-11-28T03:25:59+00:00",
+          "outcome": "active_page",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
+          "outcome": "unverified_access",
+          "reason": "robots unavailable or disallowed",
+          "url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
           "outcome": "active_page",
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-2011-jayco-greyhawk-31fk-3728708-16"
@@ -3731,13 +4105,13 @@
         "source_url": "https://en.wikipedia.org/wiki/Fridley,_Minnesota"
       },
       "source_data": {
-        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-28; no challenge interaction.",
+        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
         "stock_id": "20065b",
         "photo_unit_binding": "20065b"
       },
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:25:59+00:00",
-      "last_checked": "2026-11-28T03:25:59+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -3812,6 +4186,14 @@
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10",
           "source_data_hash": null
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 24995,
+          "status": "active",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10",
+          "source_data_hash": null
         }
       ],
       "source_history": [
@@ -3847,9 +4229,21 @@
           },
           "source_data_hash": null,
           "method": "chrome_visible_page"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10",
+          "source_id": "20065b",
+          "source_data": {
+            "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
+            "stock_id": "20065b",
+            "photo_unit_binding": "20065b"
+          },
+          "source_data_hash": null,
+          "method": "chrome_visible_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:40+00:00",
@@ -3871,6 +4265,18 @@
         },
         {
           "at": "2026-11-28T03:25:59+00:00",
+          "outcome": "active_page",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
+          "outcome": "unverified_access",
+          "reason": "robots unavailable or disallowed",
+          "url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
           "outcome": "active_page",
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-2003-winnebago-journey-dl-34hd-3792178-10"
@@ -3918,13 +4324,13 @@
         "source_url": "https://en.wikipedia.org/wiki/Fridley,_Minnesota"
       },
       "source_data": {
-        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-28; no challenge interaction.",
+        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
         "stock_id": "20420aa",
         "photo_unit_binding": "20420aa"
       },
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:25:59+00:00",
-      "last_checked": "2026-11-28T03:25:59+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
       "verification": "live_public_page",
       "status": "active",
       "currency": "USD",
@@ -3999,6 +4405,14 @@
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16",
           "source_data_hash": null
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 19995,
+          "status": "active",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16",
+          "source_data_hash": null
         }
       ],
       "source_history": [
@@ -4034,9 +4448,21 @@
           },
           "source_data_hash": null,
           "method": "chrome_visible_page"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16",
+          "source_id": "20420aa",
+          "source_data": {
+            "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
+            "stock_id": "20420aa",
+            "photo_unit_binding": "20420aa"
+          },
+          "source_data_hash": null,
+          "method": "chrome_visible_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:40+00:00",
@@ -4058,6 +4484,18 @@
         },
         {
           "at": "2026-11-28T03:25:59+00:00",
+          "outcome": "active_page",
+          "method": "chrome_visible_page",
+          "source_url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
+          "outcome": "unverified_access",
+          "reason": "robots unavailable or disallowed",
+          "url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
           "outcome": "active_page",
           "method": "chrome_visible_page",
           "source_url": "https://www.hilltopcamper.com/product/used-1999-trail-wagons-chinook-concourse-3796483-16"
@@ -4103,12 +4541,12 @@
       },
       "source_data": {
         "stock_id": "P1643",
-        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-28; no challenge interaction.",
+        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
         "dealer_website": "https://www.jimpotts.com/"
       },
       "first_seen": "2026-11-23T03:11:49+00:00",
-      "last_seen": "2026-11-28T03:25:59+00:00",
-      "last_checked": "2026-11-28T03:25:59+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
       "verification": "live_public_page",
       "status": "review_hold",
       "currency": "USD",
@@ -4178,6 +4616,14 @@
           "method": "chrome_visible_page",
           "source_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
           "source_data_hash": null
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 19995,
+          "status": "review_hold",
+          "method": "chrome_visible_page",
+          "source_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
+          "source_data_hash": null
         }
       ],
       "source_history": [
@@ -4213,9 +4659,21 @@
           },
           "source_data_hash": null,
           "method": "chrome_visible_page"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
+          "source_id": "300691350",
+          "source_data": {
+            "stock_id": "P1643",
+            "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
+            "dealer_website": "https://www.jimpotts.com/"
+          },
+          "source_data_hash": null,
+          "method": "chrome_visible_page"
         }
       ],
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "access_history": [
         {
           "attempted_at": "2026-11-26T03:27:40+00:00",
@@ -4239,6 +4697,19 @@
         },
         {
           "at": "2026-11-28T03:25:59+00:00",
+          "outcome": "active_page",
+          "method": "chrome_visible_page",
+          "source_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
+          "outcome": "unverified_access",
+          "http_status": 403,
+          "reason": "Access Denied",
+          "url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
           "outcome": "active_page",
           "method": "chrome_visible_page",
           "source_url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350"
@@ -4349,6 +4820,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX",
           "source_data_hash": "10750f891c61ccf8530949f401a16de5770a91e63c52135b1349e454be4e9768"
+        },
+        {
+          "at": "2026-11-30T03:24:08+00:00",
+          "price": 21500,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX",
+          "source_data_hash": "d3cd9038a492fb48014cd757b53c9165d52379dfc7b572373409af7203a7d132"
         }
       ],
       "source_history": [
@@ -4386,6 +4865,24 @@
           },
           "source_data_hash": "10750f891c61ccf8530949f401a16de5770a91e63c52135b1349e454be4e9768",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:08+00:00",
+          "source_url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX",
+          "source_id": "8005320378",
+          "source_data": {
+            "heading": "2003 Winnebago Adventurer 33’ - $21,500 (Orland Park)",
+            "attributes": "2003\nwinnebago adventurer\ncondition:\ngood\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ngas\nlength (feet):\n33\nodometer:\n61,500\npaint color:\ncustom\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "41.637300",
+              "data-longitude": "-87.858400",
+              "data-accuracy": "99"
+            },
+            "published_metadata": "post id: 8005320378 posted: 2026-11-23 12:26 updated: 2026-11-23 12:26 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "d3cd9038a492fb48014cd757b53c9165d52379dfc7b572373409af7203a7d132",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -4409,9 +4906,9 @@
         "published_metadata": "post id: 8005320378 posted: 2026-11-23 12:26 updated: 2026-11-23 12:26 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "last_checked": "2026-11-28T03:20:55+00:00",
-      "last_seen": "2026-11-28T03:20:55+00:00",
-      "last_attempt": "2026-11-28T03:20:55+00:00",
+      "last_checked": "2026-11-30T03:24:08+00:00",
+      "last_seen": "2026-11-30T03:24:08+00:00",
+      "last_attempt": "2026-11-30T03:24:08+00:00",
       "verification": "live_public_page",
       "verification_method": "public_http_page",
       "access_history": [
@@ -4423,6 +4920,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:55+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:08+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/orland-park-2003-winnebago-adventurer-33/qb1fdv1P8mwvyUEZTimgmX"
@@ -4460,7 +4963,7 @@
       },
       "nearest_airport": "ORD",
       "local": true,
-      "source_data_hash": "10750f891c61ccf8530949f401a16de5770a91e63c52135b1349e454be4e9768"
+      "source_data_hash": "d3cd9038a492fb48014cd757b53c9165d52379dfc7b572373409af7203a7d132"
     },
     {
       "id": "rv-cl-8005589337",
@@ -4554,6 +5057,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae",
           "source_data_hash": "f5010c2bcfb20b436ac8e19acf2043c74acb6d59d0faa76829cdffcdeab63fa6"
+        },
+        {
+          "at": "2026-11-30T03:24:09+00:00",
+          "price": 16000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae",
+          "source_data_hash": "05f5c36a2ed1ffd86d0dcfc3f3fb87e504b1ac8502b0634f5b5003ad27153115"
         }
       ],
       "source_history": [
@@ -4591,6 +5102,24 @@
           },
           "source_data_hash": "f5010c2bcfb20b436ac8e19acf2043c74acb6d59d0faa76829cdffcdeab63fa6",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:09+00:00",
+          "source_url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae",
+          "source_id": "8005589337",
+          "source_data": {
+            "heading": "1999 Itasca - $16,000 (Farmington)",
+            "attributes": "1999\nford e-350\ncondition:\ngood\ncylinders:\n10 cylinders\nlength (feet):\n35\npaint color:\ngreen\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "44.653200",
+              "data-longitude": "-93.168700",
+              "data-accuracy": "99"
+            },
+            "published_metadata": "post id: 8005589337 posted: 2026-11-23 20:43 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "05f5c36a2ed1ffd86d0dcfc3f3fb87e504b1ac8502b0634f5b5003ad27153115",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -4614,9 +5143,9 @@
         "published_metadata": "post id: 8005589337 posted: 2026-11-23 20:43 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "last_checked": "2026-11-28T03:20:56+00:00",
-      "last_seen": "2026-11-28T03:20:56+00:00",
-      "last_attempt": "2026-11-28T03:20:56+00:00",
+      "last_checked": "2026-11-30T03:24:09+00:00",
+      "last_seen": "2026-11-30T03:24:09+00:00",
+      "last_attempt": "2026-11-30T03:24:09+00:00",
       "verification": "live_public_page",
       "verification_method": "public_http_page",
       "access_history": [
@@ -4628,6 +5157,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:56+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:09+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/farmington-1999-itasca/5xiMtDNYmTZEvwPjrJm8ae"
@@ -4665,7 +5200,7 @@
       },
       "nearest_airport": "MSP",
       "local": true,
-      "source_data_hash": "f5010c2bcfb20b436ac8e19acf2043c74acb6d59d0faa76829cdffcdeab63fa6"
+      "source_data_hash": "05f5c36a2ed1ffd86d0dcfc3f3fb87e504b1ac8502b0634f5b5003ad27153115"
     },
     {
       "id": "rv-cl-7997166969",
@@ -4759,6 +5294,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp",
           "source_data_hash": "70f4de09da86c7e9be27de23a2d3de34d011a560eaffc44b134b285d56f9049b"
+        },
+        {
+          "at": "2026-11-30T03:24:09+00:00",
+          "price": 1650,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp",
+          "source_data_hash": "e5e7238be6644c3b9887f4d4cc1b0c0b0fd0de498af2f745dcb1c76f6459a3ef"
         }
       ],
       "source_history": [
@@ -4796,6 +5339,24 @@
           },
           "source_data_hash": "70f4de09da86c7e9be27de23a2d3de34d011a560eaffc44b134b285d56f9049b",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:09+00:00",
+          "source_url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp",
+          "source_id": "7997166969",
+          "source_data": {
+            "heading": "1993 PaceArrow 34 ft 454 - $1,650 (Clinton)",
+            "attributes": "fleetwood pace arrow\nodometer:\n70,000\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "41.827912",
+              "data-longitude": "-90.202340",
+              "data-accuracy": "5"
+            },
+            "published_metadata": "post id: 7997166969 posted: 2026-11-08 00:35 updated: 2026-11-08 00:35 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "e5e7238be6644c3b9887f4d4cc1b0c0b0fd0de498af2f745dcb1c76f6459a3ef",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -4819,9 +5380,9 @@
         "published_metadata": "post id: 7997166969 posted: 2026-11-08 00:35 updated: 2026-11-08 00:35 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "last_checked": "2026-11-28T03:20:56+00:00",
-      "last_seen": "2026-11-28T03:20:56+00:00",
-      "last_attempt": "2026-11-28T03:20:56+00:00",
+      "last_checked": "2026-11-30T03:24:09+00:00",
+      "last_seen": "2026-11-30T03:24:09+00:00",
+      "last_attempt": "2026-11-30T03:24:09+00:00",
       "verification": "live_public_page",
       "verification_method": "public_http_page",
       "access_history": [
@@ -4833,6 +5394,12 @@
         },
         {
           "attempted_at": "2026-11-28T03:20:56+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:09+00:00",
           "outcome": "active",
           "http_status": 200,
           "url": "https://www.craigslist.org/view/d/clinton-1993-pacearrow-34-ft-454/2zwEpKhPbupMBKR5ycpEnp"
@@ -4870,7 +5437,7 @@
       },
       "nearest_airport": "ORD",
       "local": false,
-      "source_data_hash": "70f4de09da86c7e9be27de23a2d3de34d011a560eaffc44b134b285d56f9049b"
+      "source_data_hash": "e5e7238be6644c3b9887f4d4cc1b0c0b0fd0de498af2f745dcb1c76f6459a3ef"
     },
     {
       "id": "rv-autotrader-300691349",
@@ -4941,6 +5508,14 @@
           "method": "chrome_visible_page",
           "source_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
           "source_data_hash": null
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 8995,
+          "status": "review_hold",
+          "method": "chrome_visible_page",
+          "source_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
+          "source_data_hash": null
         }
       ],
       "photo_history": [
@@ -4985,6 +5560,20 @@
           },
           "source_data_hash": null,
           "method": "chrome_visible_page"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
+          "source_id": "300691349",
+          "source_data": {
+            "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
+            "stock_id": "P1541",
+            "vin": "4S7UT9J1XPC010837",
+            "mileage": "N/A",
+            "asking_price_usd": 8995
+          },
+          "source_data_hash": null,
+          "method": "chrome_visible_page"
         }
       ],
       "location": {
@@ -4998,7 +5587,7 @@
         "source_url": "https://en.wikipedia.org/wiki/Woodstock,_Illinois"
       },
       "source_data": {
-        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-28; no challenge interaction.",
+        "method": "Exact live detail page, price and VIN read in normal connected Chrome 2026-11-30; no challenge interaction.",
         "stock_id": "P1541",
         "vin": "4S7UT9J1XPC010837",
         "mileage": "N/A",
@@ -5010,9 +5599,9 @@
       },
       "nearest_airport": "ORD",
       "local": true,
-      "last_checked": "2026-11-28T03:25:59+00:00",
-      "last_seen": "2026-11-28T03:25:59+00:00",
-      "last_attempt": "2026-11-28T03:20:56+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_attempt": "2026-11-30T03:24:09+00:00",
       "verification": "live_public_page",
       "verification_method": "chrome_visible_page",
       "access_history": [
@@ -5031,6 +5620,19 @@
         },
         {
           "at": "2026-11-28T03:25:59+00:00",
+          "outcome": "active_page",
+          "method": "chrome_visible_page",
+          "source_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349"
+        },
+        {
+          "attempted_at": "2026-11-30T03:24:09+00:00",
+          "outcome": "unverified_access",
+          "http_status": 403,
+          "reason": "Access Denied",
+          "url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349"
+        },
+        {
+          "at": "2026-11-30T03:29:08+00:00",
           "outcome": "active_page",
           "method": "chrome_visible_page",
           "source_url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349"
@@ -5155,6 +5757,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z",
           "source_data_hash": "7b9bc8cd7d31a0a58c0b1f3392cd238247e525fa4f3c9425607927ecdda2e4c6"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "price": 9800,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z",
+          "source_data_hash": "fe77715ba1ee35ea9a8990cae79f6b3635876f68a449e74ab08df02aaffc6237"
         }
       ],
       "source_history": [
@@ -5175,6 +5785,24 @@
           },
           "source_data_hash": "7b9bc8cd7d31a0a58c0b1f3392cd238247e525fa4f3c9425607927ecdda2e4c6",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "source_url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z",
+          "source_id": "8007173316",
+          "source_data": {
+            "heading": "95 Road Trek - $9,800",
+            "attributes": "1995\nroadtrek 190 popular\ncondition:\nexcellent\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ngas\nodometer:\n207,000\npaint color:\nwhite\nrv type:\nclass B\ntitle status:\nclean\ntransmission:\nautomatic\ndelivery available",
+            "map_attributes": {
+              "data-latitude": "44.991200",
+              "data-longitude": "-93.581800",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 8007173316 posted: 2026-11-27 11:58 updated: 2026-11-27 11:58 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "fe77715ba1ee35ea9a8990cae79f6b3635876f68a449e74ab08df02aaffc6237",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -5190,25 +5818,34 @@
       "source_data": {
         "heading": "95 Road Trek - $9,800",
         "attributes": "1995\nroadtrek 190 popular\ncondition:\nexcellent\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ngas\nodometer:\n207,000\npaint color:\nwhite\nrv type:\nclass B\ntitle status:\nclean\ntransmission:\nautomatic\ndelivery available",
-        "published_metadata": "post id: 8007173316 posted: 2026-11-27 11:58 updated: 2026-11-27 11:58 ♥ best of [ ? ]",
         "map_attributes": {
           "data-latitude": "44.991200",
           "data-longitude": "-93.581800",
           "data-accuracy": "22"
         },
+        "published_metadata": "post id: 8007173316 posted: 2026-11-27 11:58 updated: 2026-11-27 11:58 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "7b9bc8cd7d31a0a58c0b1f3392cd238247e525fa4f3c9425607927ecdda2e4c6",
+      "source_data_hash": "fe77715ba1ee35ea9a8990cae79f6b3635876f68a449e74ab08df02aaffc6237",
       "distances_km": {
         "ORD": 567.2,
         "MSP": 30.7
       },
       "nearest_airport": "MSP",
       "local": true,
-      "last_checked": "2026-11-28T03:22:19+00:00",
-      "last_seen": "2026-11-28T03:22:19+00:00",
+      "last_checked": "2026-11-30T03:24:10+00:00",
+      "last_seen": "2026-11-30T03:24:10+00:00",
       "verification": "live_public_page",
-      "verification_method": "public_http_page"
+      "verification_method": "public_http_page",
+      "last_attempt": "2026-11-30T03:24:10+00:00",
+      "access_history": [
+        {
+          "attempted_at": "2026-11-30T03:24:10+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/long-lake-95-road-trek/tKYswdrWFM5duWUijiYt3Z"
+        }
+      ]
     },
     {
       "id": "rv-cl-8003405556",
@@ -5316,6 +5953,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69",
           "source_data_hash": "b539dbf24e108eefa7207525133291cb3f5b8e67a772c36d87a913d92555116c"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "price": 22500,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69",
+          "source_data_hash": "a0c66ed9b4a9d2b4ab7e0658dcbbc61e1963701631e2a56b12161a9bfe4cf0ff"
         }
       ],
       "source_history": [
@@ -5336,6 +5981,24 @@
           },
           "source_data_hash": "b539dbf24e108eefa7207525133291cb3f5b8e67a772c36d87a913d92555116c",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "source_url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69",
+          "source_id": "8003405556",
+          "source_data": {
+            "heading": "2016 Ford E450 VAN/ BUS - $22,500 (WEST CHICAGO, IL)",
+            "attributes": "2016\nFORD E450\ncondition:\nexcellent\ncylinders:\n10 cylinders\ndrive:\nrwd\nfuel:\ngas\nodometer:\n96,200\npaint color:\nwhite\nrv type:\nclass C\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "41.888600",
+              "data-longitude": "-88.202200",
+              "data-accuracy": "22"
+            },
+            "published_metadata": "post id: 8003405556 posted: 2026-11-19 15:19 updated: 2026-11-19 15:19 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "a0c66ed9b4a9d2b4ab7e0658dcbbc61e1963701631e2a56b12161a9bfe4cf0ff",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -5351,25 +6014,34 @@
       "source_data": {
         "heading": "2016 Ford E450 VAN/ BUS - $22,500 (WEST CHICAGO, IL)",
         "attributes": "2016\nFORD E450\ncondition:\nexcellent\ncylinders:\n10 cylinders\ndrive:\nrwd\nfuel:\ngas\nodometer:\n96,200\npaint color:\nwhite\nrv type:\nclass C\ntitle status:\nclean\ntransmission:\nautomatic",
-        "published_metadata": "post id: 8003405556 posted: 2026-11-19 15:19 updated: 2026-11-19 15:19 ♥ best of [ ? ]",
         "map_attributes": {
           "data-latitude": "41.888600",
           "data-longitude": "-88.202200",
           "data-accuracy": "22"
         },
+        "published_metadata": "post id: 8003405556 posted: 2026-11-19 15:19 updated: 2026-11-19 15:19 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "b539dbf24e108eefa7207525133291cb3f5b8e67a772c36d87a913d92555116c",
+      "source_data_hash": "a0c66ed9b4a9d2b4ab7e0658dcbbc61e1963701631e2a56b12161a9bfe4cf0ff",
       "distances_km": {
         "ORD": 26.6,
         "MSP": 524.8
       },
       "nearest_airport": "ORD",
       "local": true,
-      "last_checked": "2026-11-28T03:22:21+00:00",
-      "last_seen": "2026-11-28T03:22:21+00:00",
+      "last_checked": "2026-11-30T03:24:10+00:00",
+      "last_seen": "2026-11-30T03:24:10+00:00",
       "verification": "live_public_page",
-      "verification_method": "public_http_page"
+      "verification_method": "public_http_page",
+      "last_attempt": "2026-11-30T03:24:10+00:00",
+      "access_history": [
+        {
+          "attempted_at": "2026-11-30T03:24:10+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/west-chicago-2016-ford-e450-van-bus/1hnEYgcQCyvVmLFZFd5u69"
+        }
+      ]
     },
     {
       "id": "rv-cl-7997998257",
@@ -5477,6 +6149,14 @@
           "method": "public_http_page",
           "source_url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s",
           "source_data_hash": "a5a700883b846b320c2a0da8d288bf7901793ef71ae65fa4ead2f753bea8285a"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "price": 10000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s",
+          "source_data_hash": "16c3416009269597ae439920d6a64d2af3c4e19fbeece6c79f5b91f615c0ebc7"
         }
       ],
       "source_history": [
@@ -5497,6 +6177,24 @@
           },
           "source_data_hash": "a5a700883b846b320c2a0da8d288bf7901793ef71ae65fa4ead2f753bea8285a",
           "method": "public_http_page"
+        },
+        {
+          "at": "2026-11-30T03:24:10+00:00",
+          "source_url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s",
+          "source_id": "7997998257",
+          "source_data": {
+            "heading": "1975 Barth RV - $10,000",
+            "attributes": "1975\nBarth 454 gas\ncondition:\ngood\ncylinders:\n8 cylinders\nlength (feet):\n29\nodometer:\n70,000\npaint color:\nyellow\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
+            "map_attributes": {
+              "data-latitude": "47.460871",
+              "data-longitude": "-95.370083",
+              "data-accuracy": "5"
+            },
+            "published_metadata": "post id: 7997998257 posted: 2026-11-09 15:29 ♥ best of [ ? ]",
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "16c3416009269597ae439920d6a64d2af3c4e19fbeece6c79f5b91f615c0ebc7",
+          "method": "public_http_page"
         }
       ],
       "location": {
@@ -5512,25 +6210,535 @@
       "source_data": {
         "heading": "1975 Barth RV - $10,000",
         "attributes": "1975\nBarth 454 gas\ncondition:\ngood\ncylinders:\n8 cylinders\nlength (feet):\n29\nodometer:\n70,000\npaint color:\nyellow\nrv type:\nclass A\ntitle status:\nclean\ntransmission:\nautomatic",
-        "published_metadata": "post id: 7997998257 posted: 2026-11-09 15:29 ♥ best of [ ? ]",
         "map_attributes": {
           "data-latitude": "47.460871",
           "data-longitude": "-95.370083",
           "data-accuracy": "5"
         },
+        "published_metadata": "post id: 7997998257 posted: 2026-11-09 15:29 ♥ best of [ ? ]",
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "a5a700883b846b320c2a0da8d288bf7901793ef71ae65fa4ead2f753bea8285a",
+      "source_data_hash": "16c3416009269597ae439920d6a64d2af3c4e19fbeece6c79f5b91f615c0ebc7",
       "distances_km": {
         "ORD": 847.5,
         "MSP": 330.7
       },
       "nearest_airport": "MSP",
       "local": false,
-      "last_checked": "2026-11-28T03:22:20+00:00",
-      "last_seen": "2026-11-28T03:22:20+00:00",
+      "last_checked": "2026-11-30T03:24:10+00:00",
+      "last_seen": "2026-11-30T03:24:10+00:00",
+      "verification": "live_public_page",
+      "verification_method": "public_http_page",
+      "last_attempt": "2026-11-30T03:24:10+00:00",
+      "access_history": [
+        {
+          "attempted_at": "2026-11-30T03:24:10+00:00",
+          "outcome": "active",
+          "http_status": 200,
+          "url": "https://www.craigslist.org/view/d/bagley-1975-barth-rv/wdHR16838dnevLK83jvA2s"
+        }
+      ]
+    },
+    {
+      "id": "rv-cl-8008152093",
+      "source": "Craigslist",
+      "source_id": "8008152093",
+      "url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+      "seller_type": "private",
+      "seller_name": null,
+      "year": 2001,
+      "make": "Dodge / Leisure Travel",
+      "model": "3500 Leisure Van",
+      "class": "B",
+      "price": 17500,
+      "price_type": "asking_cash_price",
+      "mandatory_dealer_fee": null,
+      "fee_included": null,
+      "tax_title_registration": null,
+      "currency": "USD",
+      "self_propelled": true,
+      "mileage": {
+        "value": 87000,
+        "unit": "mi"
+      },
+      "length": null,
+      "height": null,
+      "engine": null,
+      "fuel": null,
+      "slides": null,
+      "vin": null,
+      "title_status": "clean",
+      "title_evidence": "Seller field only; documents not inspected.",
+      "leaks": null,
+      "condition": "seller_good",
+      "condition_claim": "excellent",
+      "notes_ru": "Заявлены один владелец, 87 000 миль, сервисные записи, новые шины и работающие генератор, душ/туалет, кухня, отопление и кондиционер. Точное исполнение, двигатель, топливо и размеры не опубликованы. История протечек и технический осмотр неизвестны.",
+      "first_seen": "2026-11-30T03:25:28+00:00",
+      "price_history": [
+        {
+          "at": "2026-11-30T03:25:28+00:00",
+          "price": 17500,
+          "source_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD"
+        }
+      ],
+      "status": "active",
+      "status_history": [
+        {
+          "at": "2026-11-30T03:25:28+00:00",
+          "status": "active",
+          "evidence": "Live exact listing page, full asking price and original RV images."
+        }
+      ],
+      "photos": [
+        {
+          "path": "assets/rvs/606bc84227a960f3458929aea7eb2c4b2d978b14dccf384484cb3e31007f1c46.jpg",
+          "source_url": "https://images.craigslist.org/00h0h_jAT4JV6ziFx_0dq0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "sha256": "606bc84227a960f3458929aea7eb2c4b2d978b14dccf384484cb3e31007f1c46",
+          "bytes": 9056,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:28+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/bb5666f770f38bad2a8028033b20189040beceaae17efa26bfe8e0a9fd104862.jpg",
+          "source_url": "https://images.craigslist.org/00c0c_lDAVDAXeJQb_0dq0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "sha256": "bb5666f770f38bad2a8028033b20189040beceaae17efa26bfe8e0a9fd104862",
+          "bytes": 8868,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:28+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "photo_history": [
+        {
+          "path": "assets/rvs/606bc84227a960f3458929aea7eb2c4b2d978b14dccf384484cb3e31007f1c46.jpg",
+          "source_url": "https://images.craigslist.org/00h0h_jAT4JV6ziFx_0dq0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "sha256": "606bc84227a960f3458929aea7eb2c4b2d978b14dccf384484cb3e31007f1c46",
+          "bytes": 9056,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:28+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/bb5666f770f38bad2a8028033b20189040beceaae17efa26bfe8e0a9fd104862.jpg",
+          "source_url": "https://images.craigslist.org/00c0c_lDAVDAXeJQb_0dq0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "sha256": "bb5666f770f38bad2a8028033b20189040beceaae17efa26bfe8e0a9fd104862",
+          "bytes": 8868,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:28+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-11-30T03:25:28+00:00",
+          "price": 17500,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "source_data_hash": "877728d0ad45ba2362e9335e810281a4c015ce9ad0ca6e97bb0c59a699d2d6a2"
+        }
+      ],
+      "source_history": [
+        {
+          "at": "2026-11-30T03:25:28+00:00",
+          "source_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD",
+          "source_id": "8008152093",
+          "source_data": {
+            "heading": "2001 Dodge 3500 Class B Leisure Van - $17,500",
+            "attributes": "dodge ram 3500\ncondition:\nexcellent\nodometer:\n87,000\nrv type:\nclass B\ntitle status:\nclean",
+            "published_metadata": "post id: 8008152093 posted: 2026-11-29 13:13 updated: 2026-11-29 20:10 ♥ best of [ ? ]",
+            "map_attributes": {
+              "data-latitude": "41.714300",
+              "data-longitude": "-87.751600",
+              "data-accuracy": "22"
+            },
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "877728d0ad45ba2362e9335e810281a4c015ce9ad0ca6e97bb0c59a699d2d6a2",
+          "method": "public_http_page"
+        }
+      ],
+      "location": {
+        "name": "Oak Lawn, IL",
+        "coordinates": [
+          41.7143,
+          -87.7516
+        ],
+        "address": null,
+        "accuracy": "seller_map_approximate",
+        "source_url": "https://www.craigslist.org/view/d/oak-lawn-2001-dodge-3500-class-leisure/wbgWCmBW4Ea7BigqSbTFeD"
+      },
+      "source_data": {
+        "heading": "2001 Dodge 3500 Class B Leisure Van - $17,500",
+        "attributes": "dodge ram 3500\ncondition:\nexcellent\nodometer:\n87,000\nrv type:\nclass B\ntitle status:\nclean",
+        "published_metadata": "post id: 8008152093 posted: 2026-11-29 13:13 updated: 2026-11-29 20:10 ♥ best of [ ? ]",
+        "map_attributes": {
+          "data-latitude": "41.714300",
+          "data-longitude": "-87.751600",
+          "data-accuracy": "22"
+        },
+        "observation_method": "public HTTP page, robots allowed"
+      },
+      "source_data_hash": "877728d0ad45ba2362e9335e810281a4c015ce9ad0ca6e97bb0c59a699d2d6a2",
+      "distances_km": {
+        "ORD": 32.0,
+        "MSP": 565.7
+      },
+      "nearest_airport": "ORD",
+      "local": true,
+      "last_checked": "2026-11-30T03:25:28+00:00",
+      "last_seen": "2026-11-30T03:25:28+00:00",
       "verification": "live_public_page",
       "verification_method": "public_http_page"
+    },
+    {
+      "id": "rv-cl-7996874754",
+      "source": "Craigslist",
+      "source_id": "7996874754",
+      "url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+      "seller_type": "private",
+      "seller_name": null,
+      "year": 2005,
+      "make": "International",
+      "model": "CE200 — основа под conversion",
+      "class": "conversion",
+      "price": 8000,
+      "price_type": "asking_cash_price",
+      "mandatory_dealer_fee": null,
+      "fee_included": null,
+      "tax_title_registration": null,
+      "currency": "USD",
+      "self_propelled": true,
+      "mileage": {
+        "value": 169000,
+        "unit": "mi"
+      },
+      "length": null,
+      "height": null,
+      "engine": "V8; точная модель неизвестна",
+      "fuel": "diesel",
+      "slides": null,
+      "vin": null,
+      "title_status": "clean",
+      "title_evidence": "Seller field only; documents not inspected.",
+      "leaks": null,
+      "condition": "repair_disclosed",
+      "condition_claim": "fair",
+      "notes_ru": "Школьный автобус под переделку: по продавцу зарегистрирован как RV, сиденья сняты, большая часть окон закрыта металлом, пол утеплён. Остальной теплоизоляции и законченного жилого салона нет. Заявлены ходовое состояние и 169 000 миль. Размеры, история протечек и документы не проверены.",
+      "first_seen": "2026-11-30T03:25:29+00:00",
+      "price_history": [
+        {
+          "at": "2026-11-30T03:25:29+00:00",
+          "price": 8000,
+          "source_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y"
+        }
+      ],
+      "status": "active",
+      "status_history": [
+        {
+          "at": "2026-11-30T03:25:29+00:00",
+          "status": "active",
+          "evidence": "Live exact listing page, full asking price and original RV images."
+        }
+      ],
+      "photos": [
+        {
+          "path": "assets/rvs/73e12e4f6306caf3773954d8edc757ebce71dec0609e636d44af8cd6afc2869f.jpg",
+          "source_url": "https://images.craigslist.org/00i0i_8qh5LWAmPob_1320AA_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "sha256": "73e12e4f6306caf3773954d8edc757ebce71dec0609e636d44af8cd6afc2869f",
+          "bytes": 45533,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:29+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/5d2d60d749a06577a5ae45598bde1f125f9d276fffeb021cfc402c65fd948764.jpg",
+          "source_url": "https://images.craigslist.org/00z0z_4ZBrwB8JctC_0CI0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "sha256": "5d2d60d749a06577a5ae45598bde1f125f9d276fffeb021cfc402c65fd948764",
+          "bytes": 36782,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:29+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "photo_history": [
+        {
+          "path": "assets/rvs/73e12e4f6306caf3773954d8edc757ebce71dec0609e636d44af8cd6afc2869f.jpg",
+          "source_url": "https://images.craigslist.org/00i0i_8qh5LWAmPob_1320AA_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "sha256": "73e12e4f6306caf3773954d8edc757ebce71dec0609e636d44af8cd6afc2869f",
+          "bytes": 45533,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:29+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/5d2d60d749a06577a5ae45598bde1f125f9d276fffeb021cfc402c65fd948764.jpg",
+          "source_url": "https://images.craigslist.org/00z0z_4ZBrwB8JctC_0CI0t2_600x450.jpg",
+          "listing_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "sha256": "5d2d60d749a06577a5ae45598bde1f125f9d276fffeb021cfc402c65fd948764",
+          "bytes": 36782,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:25:29+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-11-30T03:25:29+00:00",
+          "price": 8000,
+          "status": "active",
+          "method": "public_http_page",
+          "source_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "source_data_hash": "7dd1f6cc71d6c646a53c00454172bcd0c652acb6157a6e74756e42b66a60e8af"
+        }
+      ],
+      "source_history": [
+        {
+          "at": "2026-11-30T03:25:29+00:00",
+          "source_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y",
+          "source_id": "7996874754",
+          "source_data": {
+            "heading": "School Bus - $8,000 (Red Wing)",
+            "attributes": "2005\nce200 international school bus\ncondition:\nfair\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ndiesel\nodometer:\n169,000\npaint color:\nwhite\nrv type:\nother\ntitle status:\nclean\ntransmission:\nautomatic",
+            "published_metadata": "post id: 7996874754 posted: 2026-11-07 12:16 updated: 2026-11-07 12:16 ♥ best of [ ? ]",
+            "map_attributes": {
+              "data-latitude": "44.552800",
+              "data-longitude": "-92.548600",
+              "data-accuracy": "22"
+            },
+            "observation_method": "public HTTP page, robots allowed"
+          },
+          "source_data_hash": "7dd1f6cc71d6c646a53c00454172bcd0c652acb6157a6e74756e42b66a60e8af",
+          "method": "public_http_page"
+        }
+      ],
+      "location": {
+        "name": "Red Wing, MN",
+        "coordinates": [
+          44.5528,
+          -92.5486
+        ],
+        "address": null,
+        "accuracy": "seller_map_approximate",
+        "source_url": "https://www.craigslist.org/view/d/red-wing-school-bus/kczDP4Q4UkU5T9skuxah9Y"
+      },
+      "source_data": {
+        "heading": "School Bus - $8,000 (Red Wing)",
+        "attributes": "2005\nce200 international school bus\ncondition:\nfair\ncylinders:\n8 cylinders\ndrive:\nrwd\nfuel:\ndiesel\nodometer:\n169,000\npaint color:\nwhite\nrv type:\nother\ntitle status:\nclean\ntransmission:\nautomatic",
+        "published_metadata": "post id: 7996874754 posted: 2026-11-07 12:16 updated: 2026-11-07 12:16 ♥ best of [ ? ]",
+        "map_attributes": {
+          "data-latitude": "44.552800",
+          "data-longitude": "-92.548600",
+          "data-accuracy": "22"
+        },
+        "observation_method": "public HTTP page, robots allowed"
+      },
+      "source_data_hash": "7dd1f6cc71d6c646a53c00454172bcd0c652acb6157a6e74756e42b66a60e8af",
+      "distances_km": {
+        "ORD": 472.4,
+        "MSP": 64.8
+      },
+      "nearest_airport": "MSP",
+      "local": true,
+      "last_checked": "2026-11-30T03:25:29+00:00",
+      "last_seen": "2026-11-30T03:25:29+00:00",
+      "verification": "live_public_page",
+      "verification_method": "public_http_page"
+    },
+    {
+      "id": "rv-campersinn-117966a",
+      "source": "Campers Inn / Airstream of Minnesota",
+      "source_id": "117966A",
+      "url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+      "seller_type": "dealer",
+      "seller_name": "Airstream of Minnesota / Campers Inn",
+      "year": 2000,
+      "make": "Airstream",
+      "model": "Land Yacht 390 XL",
+      "class": "A",
+      "price": 29645,
+      "price_type": "asking_cash_price",
+      "mandatory_dealer_fee": null,
+      "fee_included": true,
+      "included_fees": [
+        "freight",
+        "doc fee"
+      ],
+      "conditional_finance_price": 27645,
+      "tax_title_registration": null,
+      "currency": "USD",
+      "self_propelled": true,
+      "mileage": {
+        "value": 132005,
+        "unit": "mi"
+      },
+      "length": null,
+      "height": null,
+      "engine": null,
+      "fuel": "diesel",
+      "slides": null,
+      "vin": "4UZ6XJCA4XCF31094",
+      "title_status": null,
+      "leaks": null,
+      "condition": "unknown",
+      "condition_claim": "used; detailed condition not disclosed",
+      "notes_ru": "Sale Pending на живой странице — в текущую выдачу не включён. Цена без скидки за кредит $29 645, freight и doc fee включены; $27 645 только с approved financing. В живой таблице 132 005 миль, в старом поисковом снимке 131 000. Нулевую длину из стороннего сайта не приняли за размер. Состояние, title, протечки и размеры неизвестны.",
+      "first_seen": "2026-11-30T03:29:08+00:00",
+      "last_seen": "2026-11-30T03:29:08+00:00",
+      "last_checked": "2026-11-30T03:29:08+00:00",
+      "verification": "live_public_page",
+      "verification_method": "chrome_visible_page",
+      "status": "pending",
+      "sale_status": "pending",
+      "map_eligible": false,
+      "price_history": [
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "price": 29645,
+          "source_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "price_basis": "No-Finance Incentive Price; freight/doc included"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "status": "pending",
+          "evidence": "Visible Sale Pending image in this unit header, same DOM ancestor as stock117966A; Chrome screenshot confirms."
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "status": "pending",
+          "price": 29645,
+          "source_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "method": "chrome_visible_page"
+        }
+      ],
+      "photos": [
+        {
+          "path": "assets/rvs/1e793b2cd959b2c065657a760d70e93817cdaa1245f7b7c1d80e5a757aef5301.jpg",
+          "source_url": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/campersinn/unit_photo/imgh_800x600-wm_campersinn_com-m1119202618045417/unit_photo_202611190604541724961866.jpg",
+          "listing_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "sha256": "1e793b2cd959b2c065657a760d70e93817cdaa1245f7b7c1d80e5a757aef5301",
+          "bytes": 79442,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:29:08+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/52caa9c96deee4ff3457778489e6aba18a06f0a842fd2608cf010c8740d780b4.jpg",
+          "source_url": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/campersinn/unit_photo/imgh_800x600-wm_campersinn_com-m1119202618045411/unit_photo_20261119060454110170483.jpg",
+          "listing_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "sha256": "52caa9c96deee4ff3457778489e6aba18a06f0a842fd2608cf010c8740d780b4",
+          "bytes": 65515,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:29:08+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "photo_history": [
+        {
+          "path": "assets/rvs/1e793b2cd959b2c065657a760d70e93817cdaa1245f7b7c1d80e5a757aef5301.jpg",
+          "source_url": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/campersinn/unit_photo/imgh_800x600-wm_campersinn_com-m1119202618045417/unit_photo_202611190604541724961866.jpg",
+          "listing_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "sha256": "1e793b2cd959b2c065657a760d70e93817cdaa1245f7b7c1d80e5a757aef5301",
+          "bytes": 79442,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:29:08+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        },
+        {
+          "path": "assets/rvs/52caa9c96deee4ff3457778489e6aba18a06f0a842fd2608cf010c8740d780b4.jpg",
+          "source_url": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/campersinn/unit_photo/imgh_800x600-wm_campersinn_com-m1119202618045411/unit_photo_20261119060454110170483.jpg",
+          "listing_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "sha256": "52caa9c96deee4ff3457778489e6aba18a06f0a842fd2608cf010c8740d780b4",
+          "bytes": 65515,
+          "mime": "image/jpeg",
+          "first_seen": "2026-11-30T03:29:08+00:00",
+          "retrieved_at": "2026-11-30T03:29:08+00:00",
+          "unaltered": true
+        }
+      ],
+      "source_history": [
+        {
+          "at": "2026-11-30T03:29:08+00:00",
+          "source_url": "https://www.campersinn.com/product/used-2000-airstream-land-yacht-390-xl-3826262-10",
+          "source_data": {
+            "stock_id": "117966A",
+            "heading": "Used 2000 Airstream Land Yacht 390 XL",
+            "price_without_financing": 29645,
+            "conditional_finance_price": 27645,
+            "included_fees": [
+              "freight",
+              "doc fee"
+            ],
+            "mileage": 132005,
+            "mileage_unit": "mi",
+            "vin": "4UZ6XJCA4XCF31094",
+            "unit_header_tag": "Sale Pending",
+            "status_tag_src": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/interactrv/unit_tag/tag_54.png?modified=0428202519374618",
+            "stock_photo_disclaimer": true,
+            "method": "Visible exact stock page in connected Chrome on November30"
+          },
+          "method": "chrome_visible_page"
+        }
+      ],
+      "location": {
+        "name": "Ramsey, MN",
+        "coordinates": [
+          45.2320595,
+          -93.4605008
+        ],
+        "address": null,
+        "accuracy": "city_reference",
+        "source_url": "https://nominatim.openstreetmap.org/search?city=Ramsey&state=Minnesota&country=USA&format=json&limit=1"
+      },
+      "source_data": {
+        "stock_id": "117966A",
+        "heading": "Used 2000 Airstream Land Yacht 390 XL",
+        "price_without_financing": 29645,
+        "conditional_finance_price": 27645,
+        "included_fees": [
+          "freight",
+          "doc fee"
+        ],
+        "mileage": 132005,
+        "mileage_unit": "mi",
+        "vin": "4UZ6XJCA4XCF31094",
+        "unit_header_tag": "Sale Pending",
+        "status_tag_src": "https://marvel-b1-cdn.bc0a.com/f00000000259540/assets-cdn.interactcp.com/interactrv/unit_tag/tag_54.png?modified=0428202519374618",
+        "stock_photo_disclaimer": true,
+        "method": "Visible exact stock page in connected Chrome on November30"
+      },
+      "secondary_sources": [
+        "https://www.lazydays.com/rvs/monticello-%28airstream%29-mn/class-a/used/2000/airstream-land-yacht-117966a"
+      ],
+      "distances_km": {
+        "ORD": 575.1,
+        "MSP": 42.9
+      },
+      "nearest_airport": "MSP",
+      "local": true
     }
   ],
   "excluded": [
@@ -5557,6 +6765,13 @@
       "checked_at": "2026-11-28T03:22:20+00:00",
       "reason_ru": "Текст указывает Kissimmee, Florida, несмотря на категорию Chicago; сам продавец не гарантирует, что фото показывают данный экземпляр. Не местный кандидат.",
       "source_data_hash": "a60e743bc61b5ffe48403482a08e8e9ec8944e61dd39b91b3385b1d8bcda75ef"
+    },
+    {
+      "source_url": "https://www.craigslist.org/view/d/milwaukee-ft-rv-scratch-dent-special/ndXFkVFh68q7b6yvsCh88G",
+      "source_id": "8005706883",
+      "checked_at": "2026-11-30T03:25:28+00:00",
+      "reason_ru": "Категория Milwaukee, но фактическая площадка Kissimmee, Florida по тексту; не местный вариант.",
+      "source_data_hash": "30643bcdbd574ad5f5b62ae68c9274f1b8b6a596fbb16a909cbb8982948f4863"
     }
   ],
   "deduplication": {
@@ -5602,7 +6817,7 @@
       "id": "rv-lead-300691350",
       "vehicle_id": "rv-autotrader-300691350",
       "url": "https://rvs.autotrader.com/rvs/2002/winnebago/sightseer/300691350",
-      "checked_at": "2026-11-28T03:25:59+00:00",
+      "checked_at": "2026-11-30T03:29:08+00:00",
       "source": "RVs on Autotrader",
       "year": 2002,
       "model": "Winnebago Sightseer",
@@ -5618,7 +6833,7 @@
       "id": "rv-lead-300691349",
       "vehicle_id": "rv-autotrader-300691349",
       "url": "https://rvs.autotrader.com/rvs/1993/winnebago/vectra/300691349",
-      "checked_at": "2026-11-28T03:25:59+00:00",
+      "checked_at": "2026-11-30T03:29:08+00:00",
       "source": "RVs on Autotrader",
       "year": 1993,
       "model": "Winnebago Vectra",
@@ -5636,7 +6851,7 @@
       "source_id": "8005818609",
       "url": "https://www.craigslist.org/view/d/saint-paul-2016-shuttle-bus-conversion/oNAUEycgS1M84M4vEK6FmR",
       "first_seen": "2026-11-28T03:22:19+00:00",
-      "checked_at": "2026-11-28T03:22:19+00:00",
+      "checked_at": "2026-11-30T03:25:29+00:00",
       "map_eligible": false,
       "status": "review_hold",
       "sale_status": "active",
@@ -5662,7 +6877,7 @@
         },
         "observation_method": "public HTTP page, robots allowed"
       },
-      "source_data_hash": "a47a0fe61ec42560eefb1b5d2168e0c4711b114ee684ea4142e75817fdf19819",
+      "source_data_hash": "4d09bebe8391c30934549f44d4266258270c344a6a84ff3df4e59a7f17859209",
       "photo_history": [
         {
           "path": "assets/rvs/7ee0dd302723cdc7574523d4f418108aa2770e5216c393fd47e22878530c6b58.jpg",
@@ -5692,6 +6907,15 @@
           "at": "2026-11-28T03:22:19+00:00",
           "status": "review_hold",
           "reason": "В заголовке $4 500, в тексте $45 000. Полная цена не установлена, попадание в бюджет неизвестно. Незавершённая переделка: нет накопительных баков, водонагреватель и часть санузла не установлены. В полях hybrid, в тексте Flex fuel — топливо требует уточнения."
+        },
+        {
+          "at": "2026-11-30T03:25:29+00:00",
+          "status": "review_hold",
+          "advertised_prices_usd": [
+            4500,
+            45000
+          ],
+          "reason": "Price discrepancy unchanged on current exact page."
         }
       ],
       "advertised_prices_usd": [
@@ -5773,28 +6997,27 @@
     }
   ],
   "last_run": {
-    "date": "2026-11-28",
-    "previous_records": 24,
+    "date": "2026-11-30",
+    "previous_records": 27,
     "new_vehicles": 3,
+    "new_mapped_vehicles": 2,
     "new_vehicle_ids": [
-      "rv-cl-8007173316",
-      "rv-cl-8003405556",
-      "rv-cl-7997998257"
+      "rv-cl-8008152093",
+      "rv-cl-7996874754",
+      "rv-campersinn-117966a"
     ],
-    "new_leads": 2,
+    "new_pending_ids": [
+      "rv-campersinn-117966a"
+    ],
     "closed_vehicle_ids": [
-      "rv-cl-7990357434",
-      "rv-cl-7991810379",
-      "rv-cl-7990675557",
-      "rv-cl-7989998031"
+      "rv-cl-8003442336"
     ],
-    "photo_map_count": 17,
-    "photo_map_local_count": 15,
-    "new_mapped_vehicles": 3,
+    "photo_map_count": 18,
+    "photo_map_local_count": 16,
     "separate_leads": 5,
-    "source_report": "data/rv-sources-2026-11-28.json",
-    "preserved_original_photos": 44,
-    "saved_image_files": 54,
+    "source_report": "data/rv-sources-2026-11-30.json",
+    "preserved_original_photos": 54,
+    "saved_image_files": 60,
     "rejected_advertising_images": 2
   },
   "run_history": [
@@ -5820,6 +7043,31 @@
       "saved_image_files": 44,
       "rejected_advertising_images": 2,
       "active_page_count": 20
+    },
+    {
+      "date": "2026-11-28",
+      "previous_records": 24,
+      "new_vehicles": 3,
+      "new_vehicle_ids": [
+        "rv-cl-8007173316",
+        "rv-cl-8003405556",
+        "rv-cl-7997998257"
+      ],
+      "new_leads": 2,
+      "closed_vehicle_ids": [
+        "rv-cl-7990357434",
+        "rv-cl-7991810379",
+        "rv-cl-7990675557",
+        "rv-cl-7989998031"
+      ],
+      "photo_map_count": 17,
+      "photo_map_local_count": 15,
+      "new_mapped_vehicles": 3,
+      "separate_leads": 5,
+      "source_report": "data/rv-sources-2026-11-28.json",
+      "preserved_original_photos": 44,
+      "saved_image_files": 54,
+      "rejected_advertising_images": 2
     }
   ]
 }

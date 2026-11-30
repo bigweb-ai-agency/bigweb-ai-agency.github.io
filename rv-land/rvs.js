@@ -8,6 +8,7 @@
   const className=c=>({A:'Class A',B:'Class B · по объявлению',C:'Class C',conversion:'Автобус / conversion',unknown:'Класс неизвестен / конфликт'}[c]||UNKNOWN);
   const fuelName=f=>({gas:'бензин',diesel:'дизель'}[f]||f||UNKNOWN);
   const dateLabel=iso=>new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Vilnius'}).format(new Date(iso));
+  const feeLabel=r=>r.fee_included?(Number.isFinite(r.mandatory_dealer_fee)?`Включая ${money(r.mandatory_dealer_fee)} doc fee; налог/title/регистрация отдельно`:'Указанные дилером сборы включены; налог/title/регистрация отдельно'):'Цена автомобиля; дополнительные сборы и налоги неизвестны';
   function distance(r,airport){return airport?r.distances_km[airport]:Math.min(...Object.values(r.distances_km));}
   function current(r,now=Date.now()){
     const age=now-Date.parse(r.last_checked);
@@ -27,7 +28,7 @@
     eligible.sort((a,b)=>sorter(a,b)||a.id.localeCompare(b.id));
     return {local:eligible.filter(r=>distance(r,f.airport)<=Math.min(max,150)),far:f.distant===false?[]:eligible.filter(r=>distance(r,f.airport)>150&&(f.distance==='all'||f.distant!==false))};
   }
-  const api={current,matches,partition,distance,title,dateLabel};
+  const api={current,matches,partition,distance,title,dateLabel,feeLabel};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   if(!root.document)return;
   const $=id=>document.getElementById(id);let data,map,markers;
@@ -35,7 +36,7 @@
   const photoHTML=(r,p,i)=>`<img src="${escape(p.path)}" alt="${escape(title(r))}: фотография ${i+1} из объявления"><p class="photo-note"><a href="${escape(p.source_url)}" target="_blank" rel="noopener">Источник фотографии ${i+1} ↗</a> · Исходные байты сохранены без обработки.</p>`;
   function card(r,airport){
     const dist=distance(r,airport),gate=airport||r.nearest_airport;
-    return `<article class="card" id="${escape(r.id)}"><button class="rv-photo" data-detail="${escape(r.id)}" aria-label="Открыть фото: ${escape(title(r))}"><img loading="lazy" src="${escape(r.photos[0].path)}" alt="${escape(title(r))} — фото из объявления"></button><div class="card-body"><span class="tag">${escape(className(r.class))}</span><span class="tag">${r.seller_type==='dealer'?'Дилер':'Частник'}</span><h3>${escape(title(r))}</h3><div class="price">${money(r.price)}<span>${r.fee_included?'Включая $350 doc fee; налог/title/регистрация отдельно':'Цена автомобиля; дополнительные сборы и налоги неизвестны'}</span></div><p>${escape(r.location.name)} · <b>≈${dist.toFixed(0)} км от ${gate}</b><br><small>Приблизительный ориентир, не адрес стоянки</small></p>${facts(r)}<p class="risk"><b>${escape(conditionNames[r.condition])}.</b> ${escape(r.notes_ru)}</p><div class="links"><button class="details" data-detail="${escape(r.id)}">Фото и подробности</button><a href="${escape(r.url)}" target="_blank" rel="noopener">Оригинал ↗</a></div><small>${escape(r.source)} · проверено ${escape(r.last_checked.slice(0,10))}<br>Title: ${r.title_status?escape(r.title_status)+' · по продавцу':UNKNOWN} · Протечки: ${r.leaks===null?'история неизвестна':escape(r.leaks)}</small></div></article>`;
+    return `<article class="card" id="${escape(r.id)}"><button class="rv-photo" data-detail="${escape(r.id)}" aria-label="Открыть фото: ${escape(title(r))}"><img loading="lazy" src="${escape(r.photos[0].path)}" alt="${escape(title(r))} — фото из объявления"></button><div class="card-body"><span class="tag">${escape(className(r.class))}</span><span class="tag">${r.seller_type==='dealer'?'Дилер':'Частник'}</span><h3>${escape(title(r))}</h3><div class="price">${money(r.price)}<span>${escape(feeLabel(r))}</span></div><p>${escape(r.location.name)} · <b>≈${dist.toFixed(0)} км от ${gate}</b><br><small>Приблизительный ориентир, не адрес стоянки</small></p>${facts(r)}<p class="risk"><b>${escape(conditionNames[r.condition])}.</b> ${escape(r.notes_ru)}</p><div class="links"><button class="details" data-detail="${escape(r.id)}">Фото и подробности</button><a href="${escape(r.url)}" target="_blank" rel="noopener">Оригинал ↗</a></div><small>${escape(r.source)} · проверено ${escape(r.last_checked.slice(0,10))}<br>Title: ${r.title_status?escape(r.title_status)+' · по продавцу':UNKNOWN} · Протечки: ${r.leaks===null?'история неизвестна':escape(r.leaks)}</small></div></article>`;
   }
   function showDetail(id){
     const r=data.listings.find(x=>x.id===id);if(!r)return;
