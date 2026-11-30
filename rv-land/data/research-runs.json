@@ -8290,7 +8290,138 @@
           "followup": "Data-only correction adds already verified MLS/tax display and clearer Russian notes; final-head check still required."
         }
       }
+    },
+    {
+      "date": "2026-11-30T03:16:07+00:00",
+      "type": "manual_public_research",
+      "states": [
+        "IL",
+        "IN",
+        "RI",
+        "PA"
+      ],
+      "added_ids": [
+        "in-gary-846465"
+      ],
+      "updated_ids": [
+        "il-woodhaven-12642724",
+        "il-woodhaven-12754116",
+        "il-woodhaven-12776344",
+        "il-woodhaven-12272330",
+        "in-gary-848616",
+        "pa-newcastle-ray-1783220"
+      ],
+      "workflow_review": {
+        "run_id": 46331647731,
+        "created_at": "2026-11-30T00:54:14Z",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "8aa6663bdca51006713614b05b2872894214973c",
+        "published_sha": "273ae5a85832bae96545a46406d18c1dde6e84a2",
+        "pages_run_id": 46332159638,
+        "pages_conclusion": "success",
+        "monitor_status": "partial",
+        "new": 16,
+        "changes": 0,
+        "details": 30,
+        "source_errors": 60,
+        "fallback_required": false
+      },
+      "scope": "Property-onlyIL/IN/RIrotation with6existingmanualchecks, plus publicbrokers/Redfin/LandSearch andQuincyarchive investigation. Regionalceiling20000/national3000-15000 unchanged.",
+      "findings": [
+        {
+          "url": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+          "basis": "live_public_page",
+          "finding": "Added actual19950cash single-family house inGary within150kmORD. Genuine facadephoto and fullGoogleaddress preserved; garageunknown, severevisible exterior damage, restoration and costs unverified. Older500sale2022 not currentprice. Not RVready."
+        },
+        {
+          "url": "https://www.redfin.com/IN/Gary/3858-Virginia-St-46409/home/133080889",
+          "basis": "live_public_page",
+          "finding": "Searchsnapshot advertised15000. Currentpage explicitly SOLDNOV17,2026 at10000. No active import; no existingmasterrecord affected."
+        },
+        {
+          "url": "https://www.atproperties.com/12698963/4009-6th-street-rock-island-illinois-61201-nei",
+          "basis": "live_public_page",
+          "finding": "Oversized2.5cargaragewithbad-house19900searchhit. CurrentprimarypageClosed/sold17000, sourceupdated20Nov. Not an available garagebase."
+        },
+        {
+          "url": "https://shills.happelrealtors.com/listings/1132-adams-st/",
+          "basis": "live_broker_page_conflicting_with_newer_history",
+          "finding": "Brokerpage saysActive19900/MLS201055/2cargarage-workshop but tax2020 and no listingupdate date. Independent indexedZillow identifies sameMLS removed2022 and soldJul2025. No current2026relisting established; do not import staleActiveasfresh."
+        },
+        {
+          "url": "https://www.zillow.com/homedetails/1132-Adams-St-Quincy-IL-62301/91316947_zpid/",
+          "basis": "indexed_public_page",
+          "finding": "1132Adams history: price19900Jan2022, sameMLS201055 removedFeb/Jun2022, sold10000Jul2025. Used to flagstaleness of brokerpage; not a live2026status refresh. No owner/sellercontactdata retained."
+        },
+        {
+          "url": "https://www.landsearch.com/properties/rhode-island/search/under-15000",
+          "basis": "live_public_page",
+          "finding": "Catalog7RhodeIslandresults are monthlyrentals, including commerciallandAtwood2500/mo; none is whole-property purchase. Nearbystate results andpendingStafford notRIbudgetworkshops."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/837-woodhaven-lk/lid-P00800000HAcfKMesEx9sj4Fcr7Cht0FQ5iRWqci",
+          "basis": "live_public_page",
+          "finding": "Active19900. Seller again states sewered lot nearSunsetLake, fees/nohomestead. Prepared pad/shed/garage not newly claimed."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/29-313-woodhaven/lid-P00800000HGzgAH8EwnI48EY3lTRyU01hUhQOFkw",
+          "basis": "live_public_page",
+          "finding": "Active19900. Livepage has no physicaldescription. Prior utility facts retained but not newly reverified."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/991-woodhaven-drive-east/lid-P00800000HIHyb6dRPmJsy4uUL0i2XHMGDRdIRqL",
+          "basis": "live_public_page",
+          "finding": "Active19999. Livepage has no physicaldescription. Previous indexed trailer-removal claim is not a fresh live finding."
+        },
+        {
+          "url": "https://www.coldwellbanker.com/il/sublette/4-152-woodhaven-lakes/lid-P00800000GlxQqIaR0jx8av3iUW22AQ4M8X8QMsi",
+          "basis": "live_public_page",
+          "finding": "Active20000. Seweredlot includes1998ForestRiver trailer/addition/shed; furnace/AC notworking, fridgeneedsreplacement. Associationfees/nohomestead; space forsecondRVunknown."
+        },
+        {
+          "url": "https://www.coldwellbankerhomes.com/in/gary/3949-monroe-st/pid_74857827/",
+          "basis": "live_public_page",
+          "finding": "Active12000cash/other; complete rehab/as-is, noheating, parkingNone. Prior taxconflict/photos/locator preserved, no RV readiness inferred."
+        },
+        {
+          "url": "https://www.stessa.com/investment-properties/607-s-ray-st-new-castle-pa-16101/details/2uptdXdTbTyi",
+          "basis": "live_public_page",
+          "finding": "NewCastleActive20000;3cargarageclaim unchanged. No confirmed highRVfit/repairauthority."
+        }
+      ],
+      "source_access": [
+        {
+          "url": "https://library.municode.com/in/gary/codes/code_of_ordinances?nodeId=PTIILADEOR_CH123ZO_ARTIIIZODI",
+          "result": "Webtool403, stopped; no alternate-fetch bypass. Parcelzoning/storage/personalrepair remainunknown. Unverifieddraft/feeproposal not treatedaspermission."
+        },
+        {
+          "url": "https://m1.cbhomes.com/robots.txt",
+          "result": "CDNrobots404 beforeactualimagefetch; originalobservedURL downloadedwithoutidentityspoof/alteration."
+        }
+      ],
+      "flight_review": {
+        "status": "not_due",
+        "last_checked": "2026-11-25T03:19:21+00:00",
+        "next_due": "2026-12-02",
+        "changed": false
+      },
+      "next_states": [
+        "MN",
+        "WI",
+        "MA"
+      ],
+      "rotation_reason": "ReturnMSP/WisconsinplusMassachusettslowphotocount afterIL/IN/RI. Automaticcollector scans50states.",
+      "preservation": "All1168nationalrecords untouched; original23Midwest/2PA IDs,first_seen,photos/history preserved. Only6livechecksdated30Nov, new747separateID. Vehicle/Sicily/flights/workflow unchanged.",
+      "validation": {
+        "focused_tests": "7passed:midwest+availability",
+        "national_validator": "1168retained/1167photos/50states/all20originalIDs",
+        "manual": "24historical/23current;9currenthouses+14Woodhaven. New747photoSHA256verified.",
+        "preservation": "All1168nationalfacts unchanged;23priorMidwest+2PA IDs/first_seen/prices/statuses/coords/photos/histories retained, observationsappendonly.79priorjournalentries unchanged. Alloldtrackedassets andvehicle/Sicily/flights/monitor/workflow unchanged.",
+        "analysis": "make_analysis50states;39with10+historicalphotocandidates;nostatequota invented.",
+        "publication_checks_required": "ExactcommitPages success, publicJSON/photohash and connectedChrome newcard/regioncount/oldphotos."
+      }
     }
   ],
-  "updated_at": "2026-11-29T03:19:39+00:00"
+  "updated_at": "2026-11-30T03:16:07+00:00"
 }

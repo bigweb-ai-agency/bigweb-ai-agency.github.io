@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T03:19:39+00:00",
+  "checked_at": "2026-11-30T03:16:07+00:00",
   "scope_ru": "Расширенный поиск до $20,000: дома с гаражами и без, гаражи/мастерские, существующие RV-площадки; вокруг Minnetonka, MSP и ORD. Готовность и разрешения оцениваются отдельно, без исключения реальных домов только из-за неизвестного RV-fit.",
   "freshness_days": 14,
   "full_matches_confirmed": 0,
@@ -1099,8 +1099,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -1141,6 +1141,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/837-woodhaven-lk/lid-P00800000HAcfKMesEx9sj4Fcr7Cht0FQ5iRWqci"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/837-woodhaven-lk/lid-P00800000HAcfKMesEx9sj4Fcr7Cht0FQ5iRWqci",
+          "status": "active",
+          "price": 19900,
+          "source_updated_display": "2026-11-29,12:55PM; timezone unspecified",
+          "note": "Active19900. Seller again states sewered lot nearSunsetLake, fees/nohomestead. Prepared pad/shed/garage not newly claimed."
         }
       ],
       "photo_history": [
@@ -1198,8 +1207,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -1240,6 +1249,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/29-313-woodhaven/lid-P00800000HGzgAH8EwnI48EY3lTRyU01hUhQOFkw"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/29-313-woodhaven/lid-P00800000HGzgAH8EwnI48EY3lTRyU01hUhQOFkw",
+          "status": "active",
+          "price": 19900,
+          "source_updated_display": "2026-11-29,12:54PM; timezone unspecified",
+          "note": "Active19900. Livepage has no physicaldescription. Prior utility facts retained but not newly reverified."
         }
       ],
       "photo_history": [
@@ -1297,8 +1315,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -1339,6 +1357,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/991-woodhaven-drive-east/lid-P00800000HIHyb6dRPmJsy4uUL0i2XHMGDRdIRqL"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/991-woodhaven-drive-east/lid-P00800000HIHyb6dRPmJsy4uUL0i2XHMGDRdIRqL",
+          "status": "active",
+          "price": 19999,
+          "source_updated_display": "2026-11-29,12:54PM; timezone unspecified",
+          "note": "Active19999. Livepage has no physicaldescription. Previous indexed trailer-removal claim is not a fresh live finding."
         }
       ],
       "photo_history": [
@@ -1398,8 +1425,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-23T02:36:07+00:00",
-      "checked_at": "2026-11-23T02:36:07+00:00",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
       "first_seen": "2026-11-23T02:36:07+00:00",
       "state": "IL",
       "city": "Sublette / Woodhaven",
@@ -1440,6 +1467,15 @@
           "date": "2026-11-23T02:36:07+00:00",
           "method": "Connected Chrome rendered public listing page",
           "url": "https://www.coldwellbanker.com/il/sublette/4-152-woodhaven-lakes/lid-P00800000GlxQqIaR0jx8av3iUW22AQ4M8X8QMsi"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbanker.com/il/sublette/4-152-woodhaven-lakes/lid-P00800000GlxQqIaR0jx8av3iUW22AQ4M8X8QMsi",
+          "status": "active",
+          "price": 20000,
+          "source_updated_display": "2026-11-29,12:54PM; timezone unspecified",
+          "note": "Active20000. Seweredlot includes1998ForestRiver trailer/addition/shed; furnace/AC notworking, fridgeneedsreplacement. Associationfees/nohomestead; space forsecondRVunknown."
         }
       ],
       "photo_history": [
@@ -2338,8 +2374,8 @@
       "price_basis": "advertised_cash_asking_price",
       "status": "active",
       "status_basis": "live_public_page",
-      "last_verified": "2026-11-25T03:17:14+00:00",
-      "checked_at": "2026-11-25T03:17:14+00:00",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
       "first_seen": "2026-11-25T03:17:14+00:00",
       "state": "IN",
       "city": "Gary",
@@ -2430,6 +2466,15 @@
           "price": 12000,
           "status": "active",
           "mls": "848616"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page",
+          "url": "https://www.coldwellbankerhomes.com/in/gary/3949-monroe-st/pid_74857827/",
+          "status": "active",
+          "price": 12000,
+          "source_updated_display": "2026-11-21",
+          "note": "Active12000cash/other; complete rehab/as-is, noheating, parkingNone. Prior taxconflict/photos/locator preserved, no RV readiness inferred."
         }
       ],
       "photo_history": [
@@ -2442,6 +2487,123 @@
           "method": "Original rendered listing photograph; unchanged WebP bytes, image magic verified; CDN robots404."
         }
       ]
+    },
+    {
+      "id": "in-gary-846465",
+      "title": "747 Van Buren St",
+      "price": 19950,
+      "currency": "USD",
+      "price_basis": "advertised_cash_asking_price",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "last_verified": "2026-11-30T03:16:07+00:00",
+      "checked_at": "2026-11-30T03:16:07+00:00",
+      "first_seen": "2026-11-30T03:16:07+00:00",
+      "source_updated": "2026-10-07",
+      "state": "IN",
+      "city": "Gary",
+      "county": "Lake",
+      "category": "house_only",
+      "summary_ru": "Дом 1906 года, 1,652 sqft, 4 спальни, участок 0.138 акра. По MLS — продажа за cash, доступ из переулка и мощёная парковка/улица. На фото видны серьёзные повреждения крыльца, основания и крыши. Нужен капитальный ремонт. Гараж и свободное место для высокого 7-метрового RV неизвестны; готовая база не подтверждена.",
+      "url": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+      "mls": "846465",
+      "kind": "house",
+      "existing_garage": null,
+      "parcel": "450804452009000004",
+      "lot_sqft": 6011,
+      "acres": 0.138,
+      "ownership": "single_family_sale_claim",
+      "building_condition": "major_restoration_required",
+      "bedrooms": 4,
+      "building_sqft_claim": 1652,
+      "year_built": 1906,
+      "closing_costs_known": false,
+      "known_fees": null,
+      "rv_inside_fit": "unknown",
+      "rv_outside_fit": "unknown",
+      "rv_outside_storage_permission": "unknown",
+      "personal_repair_permission": "unknown",
+      "occupancy_permission": "unknown",
+      "commercial_repair_permission": "unknown",
+      "verified_full_match": false,
+      "rv_storage": "unknown",
+      "annual_dues_usd": null,
+      "annual_tax_usd": null,
+      "tax_year": 2024,
+      "garage_dimensions": null,
+      "door_height_m": null,
+      "door_width_m": null,
+      "price_evidence_note": "Live asking19950 and TermsCash, not3990mortgage downpayment or500sale2022. Fees/debts/closing/restoration unknown; final budget may exceed20000.",
+      "parking_claim": "Alley Access, Paved, On Street; no measured RV pad/garage claim.",
+      "tax_observations": [
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "source": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+          "tax_year": 2024,
+          "annual_tax_usd": 356,
+          "basis": "listing_claim"
+        },
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "source": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+          "tax_year": 2024,
+          "annual_tax_usd": 271,
+          "basis": "portal_public_tax_history_conflicting"
+        }
+      ],
+      "location": {
+        "lat": 41.5973212,
+        "lon": -87.3456059,
+        "coordinate_source": "https://www.google.com/maps/search/?api=1&query=747%20Van%20Buren%20St%2C%20Gary%2C%20IN%2046402",
+        "reference": null,
+        "note_ru": "Google Maps сопоставил полный адрес 747 Van Buren St. Это точка адреса, не подтверждение границ parcel, состояния двора и въезда RV."
+      },
+      "airport_code": "ORD",
+      "airport_reference": {
+        "lat": 41.9742,
+        "lon": -87.9073
+      },
+      "image_url": "assets/listings/4897fc9edc5621d46874.webp",
+      "image_source_url": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+      "image_remote_url": "https://m1.cbhomes.com/p/255/846465/1dB5cA250ff6412/pdl23tp.webp",
+      "inspection_order": 23,
+      "price_history": [
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "price": 19950,
+          "source": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/"
+        }
+      ],
+      "status_history": [
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "status": "active",
+          "source": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/"
+        }
+      ],
+      "observations": [
+        {
+          "date": "2026-11-30T03:16:07+00:00",
+          "method": "Connected Chrome rendered public listing page and source photograph",
+          "url": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+          "price": 19950,
+          "status": "active",
+          "mls": "846465",
+          "source_updated_display": "2026-10-07",
+          "note": "Cash price live, not old500sale. Actual photo depicts damaged house; garage/padfit unknown. Tax356headline versus271history left unresolved."
+        }
+      ],
+      "photo_history": [
+        {
+          "path": "assets/listings/4897fc9edc5621d46874.webp",
+          "source": "https://www.coldwellbankerhomes.com/in/gary/747-van-buren-st/pid_74140074/",
+          "remote_url": "https://m1.cbhomes.com/p/255/846465/1dB5cA250ff6412/pdl23tp.webp",
+          "date": "2026-11-30T03:13:14+00:00",
+          "sha256": "4897fc9edc5621d4687400b7b78bbfafe90f7d28247104a48b4061c1eb47b35c",
+          "method": "Original listing photograph inspected in Chrome; unchangedWebPbytes/magicverified; CDNrobots404 beforefetch."
+        }
+      ],
+      "airport_straight_km": 62.6
     }
   ],
   "official_sources": [
@@ -2502,6 +2664,6 @@
       "note_ru": "$19,900 было старой ценой 2014 года; готовый гараж не доступен за эту сумму."
     }
   ],
-  "updated_at": "2026-11-29T03:19:39+00:00",
-  "update_note_ru": "29 ноября: живая повторная проверка только8/36,16/46,17-51 Woodhaven и507Lundy. Цены, статусы, исходные фото и координаты прежние. Даты других карточек сохранены."
+  "updated_at": "2026-11-30T03:16:07+00:00",
+  "update_note_ru": "30 ноября: добавлен 747 Van Buren, Gary за $19,950 с исходным фото и точкой адреса. Повторно прочитаны 8-37, 29/313, 9/91, 4-152 Woodhaven и 3949 Monroe. Другие даты, цены, статусы, ориентиры и история сохранены."
 }
