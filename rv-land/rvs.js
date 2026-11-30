@@ -72,7 +72,7 @@
         Object.entries(data.airports).forEach(([name,coords])=>{L.circle(coords,{radius:150000,color:name==='ORD'?'#7849a7':'#125e50',fillOpacity:.025,weight:1}).bindTooltip(name+' · 150 км').addTo(map);L.marker(coords).bindTooltip(name+' · аэропорт').addTo(map);});
         map.on('zoomend',()=>{$('rv-map').dataset.zoom=String(map.getZoom());});
       }else $('rv-map').innerHTML='<p class="map-error">Картографическая библиотека не загрузилась. Все фото, карточки и фильтры доступны ниже.</p>';
-      $('filters').addEventListener('input',render);$('filters').addEventListener('change',render);$('filters').addEventListener('submit',e=>e.preventDefault());$('filters').addEventListener('reset',()=>setTimeout(render,0));
+      $('filters').addEventListener('input',render);$('filters').addEventListener('change',e=>{if(e.target.tagName!=='INPUT')render();});$('filters').addEventListener('submit',e=>e.preventDefault());$('filters').addEventListener('reset',()=>setTimeout(render,0));
       document.addEventListener('click',e=>{const button=e.target.closest('[data-detail]');if(button)showDetail(button.dataset.detail);});
       $('rv-detail').querySelector('.close').addEventListener('click',()=>$('rv-detail').close());
       render();if(location.hash.startsWith('#rv-'))showDetail(decodeURIComponent(location.hash.slice(1)));
