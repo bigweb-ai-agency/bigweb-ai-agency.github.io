@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T01:08:58+00:00",
+  "updated_at": "2026-12-02T01:05:23+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -18949,8 +18949,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-18T01:17:15Z",
-      "last_verified": "2026-10-18T01:17:15Z",
+      "last_seen": "2026-12-02T01:10:00Z",
+      "last_verified": "2026-12-02T01:10:00Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -18967,9 +18967,9 @@
       "county": "St. Clair",
       "zip": "62204",
       "kind": "land",
-      "price": 4499.0,
+      "price": 2999.0,
       "known_fees": 100.0,
-      "total_known": 4599.0,
+      "total_known": 3099.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 0.21,
       "lat": 38.6347,
@@ -18977,7 +18977,7 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-17T18:32:27.000000Z",
+      "source_updated": "2026-11-23T20:27:34.000000Z",
       "source_published": "2026-05-08T05:47:38.000000Z",
       "image_url": "assets/listings/993b5dd3a18bbfbed2e2.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/illinois/021-acres-for-sale-in-east-saint-louis-illinois-24735",
@@ -19008,6 +19008,12 @@
           "date": "2026-09-13T22:25:02+00:00",
           "price": 4499.0,
           "source": "https://www.landcentury.com/land-for-sale/illinois/021-acres-for-sale-in-east-saint-louis-illinois-24735"
+        },
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 2999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/illinois/021-acres-for-sale-in-east-saint-louis-illinois-24735"
         }
       ],
       "status_history": [],
@@ -19016,7 +19022,7 @@
         "https://www.landcentury.com/land-for-sale/illinois/021-acres-for-sale-in-east-saint-louis-illinois-24735"
       ],
       "region": "Средний Запад",
-      "screening_issue": null,
+      "screening_issue": "outside_cash_budget",
       "climate_note": "Полезный рынок небольших зданий, гаражей и городских лотов. Климатическая оценка региона, не замер на участке.",
       "gateways": [
         {
@@ -19052,16 +19058,16 @@
       ],
       "msp_straight_km": 742,
       "score_parts": {
-        "Цена /25": 22,
+        "Цена /25": 25,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 2,
         "Сезон /10": 4,
         "Дорога /10": 10
       },
-      "score": 38,
+      "score": 41,
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/08/69fd796fd3c12-1778219375.jpg",
-      "photo_preserved_at": "2026-10-18T01:12:05+00:00",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
       "photo_history": [
         {
           "path": "assets/listings/993b5dd3a18bbfbed2e2.jpg",
@@ -19069,7 +19075,8 @@
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/08/69fd796fd3c12-1778219375.jpg",
           "date": "2026-09-13T23:05:59+00:00"
         }
-      ]
+      ],
+      "previous_price": 4499.0
     },
     {
       "price_currency": "USD",
@@ -150170,17 +150177,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-26T00:50:31+00:00",
-      "last_seen": "2026-12-01T01:11:28Z",
-      "last_verified": "2026-12-01T01:11:28Z",
+      "last_seen": "2026-12-02T01:08:00Z",
+      "last_verified": "2026-12-02T01:08:00Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27286",
-      "source_id": "27385",
+      "source_id": "27403",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27385",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27403",
       "title": "64 N7908",
       "address": "64 N7908",
       "city": "Holbrook",
@@ -150198,10 +150205,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-30T15:18:43.000000Z",
-      "source_published": "2026-11-30T15:11:40.000000Z",
+      "source_updated": "2026-12-02T00:35:11.000000Z",
+      "source_published": "2026-12-02T00:28:14.000000Z",
       "image_url": "assets/listings/f03071eabc7756e323d2.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27385",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27403",
       "image_credit": "Seller / LandCentury",
       "parcel": "211-35-304",
       "zoning": "Agricultural",
@@ -150240,8 +150247,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/30/6b0d92b8a7401-1796051640.jpg",
-      "photo_preserved_at": "2026-12-01T01:08:58+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/02/6b0f66d73791a-1796171479.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
       "photo_history": [
         {
           "path": "assets/listings/264bfac920f4e39b3556.jpg",
@@ -150305,7 +150312,8 @@
       "previous_price": 4000.0,
       "alternate_urls": [
         "https://www.landcentury.com/land-for-sale/arizona/1-04-acres-for-sale-in-holbrook-arizona-27286",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27385"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27385",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27403"
       ]
     },
     {
@@ -154022,6 +154030,887 @@
         "Дорога /10": 5
       },
       "score": 25
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:01Z",
+      "last_verified": "2026-12-02T01:08:01Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27399",
+      "source_id": "27399",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27399",
+      "title": "17943 10th Terrace",
+      "address": "17943 10th Terrace",
+      "city": "Live Oak",
+      "state": "FL",
+      "county": "Suwannee",
+      "zip": "32060",
+      "kind": "land",
+      "price": 14499.0,
+      "known_fees": 0.0,
+      "total_known": 14499.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.26,
+      "lat": 30.43125,
+      "lng": -83.12175,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-01T19:32:33.000000Z",
+      "source_published": "2026-12-01T19:29:41.000000Z",
+      "image_url": "assets/listings/924b5b29cd09fb372a08.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27399",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "04-01S-12E-09477-190200",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "Electricity available, septic and well required",
+      "taxes_note": "100",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "available",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [],
+      "evidence_quote": "One of the key highlights is that RV use is allowed, giving you immediate usability.",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 14499.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27399"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f2053c4d5d-1796153427.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/924b5b29cd09fb372a08.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27399",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f2053c4d5d-1796153427.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 283,
+          "drive_km_estimate": 354,
+          "drive_hours_estimate": 4.7,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 377,
+          "drive_km_estimate": 471,
+          "drive_hours_estimate": 6.3,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "CLT",
+          "name": "Charlotte Douglas International Airport",
+          "straight_km": 569,
+          "drive_km_estimate": 712,
+          "drive_hours_estimate": 9.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1833,
+      "score_parts": {
+        "Цена /25": 6,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 7,
+        "Дорога /10": 5
+      },
+      "score": 19
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:03Z",
+      "last_verified": "2026-12-02T01:08:03Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27398",
+      "source_id": "27398",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27398",
+      "title": "9th St and Ute Ave",
+      "address": "9th St and Ute Ave",
+      "city": "Blanca",
+      "state": "CO",
+      "county": "Costilla",
+      "zip": "81123",
+      "kind": "land",
+      "price": 7999.0,
+      "known_fees": 249.0,
+      "total_known": 8248.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 5.4,
+      "lat": 37.3159764,
+      "lng": -105.49718,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-01T18:46:30.000000Z",
+      "source_published": "2026-12-01T18:42:52.000000Z",
+      "image_url": "assets/listings/3cb78f961780a2b49b02.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27398",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "70327370",
+      "zoning": "Не указано",
+      "road_note": "Не подтверждён",
+      "utility_note": "Не подтверждены",
+      "taxes_note": null,
+      "source_categories": [
+        "residential-buildable-land",
+        "recreational-and-hunting-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "seller_claim",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "unknown",
+      "flags": [],
+      "evidence_quote": "Whether you are after a weekend recreation escape, a place to park the RV under big skies, or the future homesite you",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 7999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27398"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f158756569-1796150663.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/3cb78f961780a2b49b02.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27398",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f158756569-1796150663.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Горный",
+      "screening_issue": null,
+      "climate_note": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "DEN",
+          "name": "Denver International Airport",
+          "straight_km": 292,
+          "drive_km_estimate": 365,
+          "drive_hours_estimate": 4.9,
+          "flight_min_eur": 681,
+          "flight_origin": "LON",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 680,
+          "drive_km_estimate": 850,
+          "drive_hours_estimate": 11.3,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 731,
+          "drive_km_estimate": 913,
+          "drive_hours_estimate": 12.2,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1326,
+      "score_parts": {
+        "Цена /25": 16,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 3,
+        "Дорога /10": 5
+      },
+      "score": 24
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:04Z",
+      "last_verified": "2026-12-02T01:08:04Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27397",
+      "source_id": "27397",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27397",
+      "title": "10 Acres for Sale in Montello, Nevada",
+      "address": "",
+      "city": "Montello",
+      "state": "NV",
+      "county": "Elko",
+      "zip": "89830",
+      "kind": "land",
+      "price": 13999.0,
+      "known_fees": 199.0,
+      "total_known": 14198.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 10.0,
+      "lat": 41.32931,
+      "lng": -114.22304,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-01T17:51:37.000000Z",
+      "source_published": "2026-12-01T17:44:41.000000Z",
+      "image_url": "assets/listings/202cdf77176950c3eae2.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27397",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "010-37C-004",
+      "zoning": "OS, Open Space",
+      "road_note": "Dirt Road",
+      "utility_note": "Off grid, no utilities on site",
+      "taxes_note": "28.38",
+      "source_categories": [
+        "owner-finance-deals",
+        "recreational-and-hunting-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "Build it one season at a time Right away: Bring a tent or a camper.",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 13999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27397"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f08d3dd2d5-1796147411.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/202cdf77176950c3eae2.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27397",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0f08d3dd2d5-1796147411.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много удалённых лотов. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 197,
+          "drive_km_estimate": 247,
+          "drive_hours_estimate": 3.3,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 589,
+          "drive_km_estimate": 736,
+          "drive_hours_estimate": 9.8,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SFO",
+          "name": "San Francisco International Airport",
+          "straight_km": 812,
+          "drive_km_estimate": 1015,
+          "drive_hours_estimate": 13.5,
+          "flight_min_eur": 646,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1745,
+      "score_parts": {
+        "Цена /25": 6,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 5,
+        "Дорога /10": 7
+      },
+      "score": 18
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:06Z",
+      "last_verified": "2026-12-02T01:08:06Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27394",
+      "source_id": "27394",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27394",
+      "title": "0.14 Acres for Sale in Sun Valley, Arizona",
+      "address": "",
+      "city": "Sun Valley",
+      "state": "AZ",
+      "county": "Navajo",
+      "zip": "86025",
+      "kind": "land",
+      "price": 3000.0,
+      "known_fees": 249.0,
+      "total_known": 3249.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.14,
+      "lat": 34.992353,
+      "lng": -110.006942,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-01T04:32:30.000000Z",
+      "source_published": "2026-12-01T04:11:04.000000Z",
+      "image_url": "assets/listings/d8a69d502c6d526e5278.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27394",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "10545085",
+      "zoning": "Agricultural",
+      "road_note": "Dirt Road",
+      "utility_note": "Не подтверждены",
+      "taxes_note": "$15.48",
+      "source_categories": [
+        "residential-buildable-land",
+        "agricultural-and-farm-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "With Agricultural General zoning , this property allows camping and RV use with restrictions.",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 3000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27394"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0e4d94a161c-1796099476.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/d8a69d502c6d526e5278.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27394",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/01/6b0e4d94a161c-1796099476.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 252,
+          "drive_km_estimate": 316,
+          "drive_hours_estimate": 4.2,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 481,
+          "drive_km_estimate": 601,
+          "drive_hours_estimate": 8.0,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 667,
+          "drive_km_estimate": 834,
+          "drive_hours_estimate": 11.1,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1799,
+      "score_parts": {
+        "Цена /25": 25,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 6
+      },
+      "score": 37
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:09Z",
+      "last_verified": "2026-12-02T01:08:09Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "restriction_risk",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27271",
+      "source_id": "27271",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/2-35-acres-for-sale-in-yucca-arizona-27271",
+      "title": "10458 Apex Road",
+      "address": "10458 Apex Road",
+      "city": "Yucca",
+      "state": "AZ",
+      "county": "Mohave",
+      "zip": "86438",
+      "kind": "land",
+      "price": 7999.0,
+      "known_fees": 0.0,
+      "total_known": 7999.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 2.35,
+      "lat": 34.923139,
+      "lng": -114.126056,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-02T00:00:11.000000Z",
+      "source_published": "2026-11-24T20:17:34.000000Z",
+      "image_url": "assets/listings/512cc149974865e1b780.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/2-35-acres-for-sale-in-yucca-arizona-27271",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "208-21-304",
+      "zoning": "Agricultural",
+      "road_note": "Dirt Road",
+      "utility_note": "Contact the county",
+      "taxes_note": "23.62",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "seller_claim",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "available",
+      "sewer": "available",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим.",
+        "Mohave IPMC 302.8 ограничивает неходовые машины и крупную разборку; проверить zoning-исключения и точную юрисдикцию."
+      ],
+      "evidence_quote": "35 acres near Kingman, between Las Vegas and Phoenix: big skies, mountains all around, and room for a home, a manufactured home",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 7999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/2-35-acres-for-sale-in-yucca-arizona-27271"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b05f1cf458b5-1795551695.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/512cc149974865e1b780.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/2-35-acres-for-sale-in-yucca-arizona-27271",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b05f1cf458b5-1795551695.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "legal_source": "https://www.mohave.gov/departments/development-services/building-division/documents/building-ordinance-2021-03/",
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 159,
+          "drive_km_estimate": 199,
+          "drive_hours_estimate": 2.6,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 256,
+          "drive_km_estimate": 320,
+          "drive_hours_estimate": 4.3,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SAN",
+          "name": "San Diego International Airport",
+          "straight_km": 373,
+          "drive_km_estimate": 467,
+          "drive_hours_estimate": 6.2,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2090,
+      "score_parts": {
+        "Цена /25": 17,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 2,
+        "Сезон /10": 6,
+        "Дорога /10": 7
+      },
+      "score": 32
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:10Z",
+      "last_verified": "2026-12-02T01:08:10Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27260",
+      "source_id": "27260",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/california/0-3-acres-for-sale-in-whitethorn-california-27260",
+      "title": "3070 Toth Road",
+      "address": "3070 Toth Road",
+      "city": "Whitethorn",
+      "state": "CA",
+      "county": "Humboldt",
+      "zip": "95589",
+      "kind": "land",
+      "price": 4500.0,
+      "known_fees": 0.0,
+      "total_known": 4500.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.3,
+      "lat": 40.03659,
+      "lng": -124.058205,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-02T00:00:11.000000Z",
+      "source_published": "2026-11-24T15:23:54.000000Z",
+      "image_url": "assets/listings/adb7fc568675c71e9071.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/california/0-3-acres-for-sale-in-whitethorn-california-27260",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "110-021-048-000",
+      "zoning": "Residential",
+      "road_note": "Paved Road",
+      "utility_note": "Не подтверждены",
+      "taxes_note": "500",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим.",
+        "Оценить уклон, разворот и стоимость ровной площадки."
+      ],
+      "evidence_quote": "35 tax reserve, and $833.",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 4500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/california/0-3-acres-for-sale-in-whitethorn-california-27260"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b05c82b8571b-1795541035.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/adb7fc568675c71e9071.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/california/0-3-acres-for-sale-in-whitethorn-california-27260",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b05c82b8571b-1795541035.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Тихоокеанский",
+      "screening_issue": null,
+      "climate_note": "Недорогие предложения сосредоточены в пустыне и глубине штата. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "SFO",
+          "name": "San Francisco International Airport",
+          "straight_km": 306,
+          "drive_km_estimate": 382,
+          "drive_hours_estimate": 5.1,
+          "flight_min_eur": 646,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PDX",
+          "name": "Portland International Airport",
+          "straight_km": 629,
+          "drive_km_estimate": 786,
+          "drive_hours_estimate": 10.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SEA",
+          "name": "Seattle–Tacoma International Airport",
+          "straight_km": 836,
+          "drive_km_estimate": 1045,
+          "drive_hours_estimate": 13.9,
+          "flight_min_eur": 437,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2570,
+      "score_parts": {
+        "Цена /25": 22,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 5
+      },
+      "score": 33
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-02T01:05:23+00:00",
+      "last_seen": "2026-12-02T01:08:12Z",
+      "last_verified": "2026-12-02T01:08:12Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27258",
+      "source_id": "27258",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/0-22-acres-for-sale-in-interlachen-florida-27258",
+      "title": "821 Del Monaco Avenue",
+      "address": "821 Del Monaco Avenue",
+      "city": "Interlachen",
+      "state": "FL",
+      "county": "Putnam",
+      "zip": "32148",
+      "kind": "land",
+      "price": 8500.0,
+      "known_fees": 0.0,
+      "total_known": 8500.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.22,
+      "lat": 29.699312,
+      "lng": -81.852875,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-02T00:00:11.000000Z",
+      "source_published": "2026-11-24T13:14:23.000000Z",
+      "image_url": "assets/listings/c7c89ac79cf801a6c983.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/0-22-acres-for-sale-in-interlachen-florida-27258",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "24-09-24-4075-0320-0040",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "City utilities available",
+      "taxes_note": "101",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "available",
+      "water": "none",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "To reserve: your $199 down + one $289 fee that covers your contract and county recording.",
+      "price_history": [
+        {
+          "date": "2026-12-02T01:05:23+00:00",
+          "price": 8500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-22-acres-for-sale-in-interlachen-florida-27258"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b058e1ead028-1795526174.jpg",
+      "photo_preserved_at": "2026-12-02T01:05:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/c7c89ac79cf801a6c983.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-22-acres-for-sale-in-interlachen-florida-27258",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/24/6b058e1ead028-1795526174.jpg",
+          "date": "2026-12-02T01:05:23+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 151,
+          "drive_km_estimate": 188,
+          "drive_hours_estimate": 2.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MIA",
+          "name": "Miami International Airport",
+          "straight_km": 460,
+          "drive_km_estimate": 576,
+          "drive_hours_estimate": 7.7,
+          "flight_min_eur": 494,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 501,
+          "drive_km_estimate": 626,
+          "drive_hours_estimate": 8.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1961,
+      "score_parts": {
+        "Цена /25": 16,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 7,
+        "Дорога /10": 8
+      },
+      "score": 32
     }
   ]
 }
