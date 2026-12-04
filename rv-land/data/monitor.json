@@ -1,20 +1,11 @@
 {
   "schedule": "Ежедневно 00:37 UTC: 03:37 летом / 02:37 зимой по Вильнюсу. GitHub Actions может запускаться с задержкой.",
-  "last_run": "2026-12-03T01:07:19+00:00",
+  "last_run": "2026-12-04T01:20:18+00:00",
   "status": "partial",
-  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/47008818440",
-  "summary": "6 новых; 1 изменений цены/статуса/фото; 24 страниц проверено; ошибок 59.",
+  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/47242534370",
+  "summary": "6 новых; 3 изменений цены/статуса/фото; 27 страниц проверено; ошибок 59.",
   "scope": "LandCentury: новые страницы всех 50 штатов и ротация старых записей. LandSearch и старые MLS — отдельная исследовательская проверка, не автоматический live-статус.",
   "events": [
-    {
-      "date": "2026-09-14T01:14:48+00:00",
-      "status": "ok",
-      "scanned_pages": 113,
-      "read_details": 120,
-      "added": 5,
-      "changed": 10,
-      "errors": 0
-    },
     {
       "date": "2026-09-15T01:10:36+00:00",
       "status": "ok",
@@ -815,6 +806,15 @@
       "added": 6,
       "changed": 1,
       "errors": 59
+    },
+    {
+      "date": "2026-12-04T01:20:18+00:00",
+      "status": "partial",
+      "scanned_pages": 109,
+      "read_details": 27,
+      "added": 6,
+      "changed": 3,
+      "errors": 59
     }
   ],
   "source_errors": [
@@ -900,6 +900,12 @@
     }
   ],
   "rejected": [
+    {
+      "url": "https://www.landcentury.com/land-for-sale/oregon/land-for-sale-27444",
+      "reason": "known_fees_exceed_budget",
+      "price": 15000.0,
+      "state": "OR"
+    },
     {
       "url": "https://www.landcentury.com/land-for-sale/arizona/1-04-acres-for-sale-in-concho-arizona-27290",
       "reason": "known_fees_exceed_budget",
@@ -998,8 +1004,8 @@
     }
   ],
   "photo_preservation": {
-    "missing": 1,
-    "saved": 8,
-    "cached": 1175
+    "cached": 1179,
+    "saved": 10,
+    "missing": 1
   }
 }
