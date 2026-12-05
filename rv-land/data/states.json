@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:20:18+00:00",
+  "updated_at": "2026-12-05T00:50:15+00:00",
   "states": [
     {
       "code": "AL",
@@ -115,8 +115,8 @@
         "DEN"
       ],
       "analysis": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями.",
-      "total": 99,
-      "photo_candidates": 92,
+      "total": 100,
+      "photo_candidates": 93,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [

@@ -1,20 +1,11 @@
 {
   "schedule": "Ежедневно 00:37 UTC: 03:37 летом / 02:37 зимой по Вильнюсу. GitHub Actions может запускаться с задержкой.",
-  "last_run": "2026-12-04T01:20:18+00:00",
+  "last_run": "2026-12-05T00:50:15+00:00",
   "status": "partial",
-  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/47242534370",
-  "summary": "6 новых; 3 изменений цены/статуса/фото; 27 страниц проверено; ошибок 59.",
+  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/47457192936",
+  "summary": "1 новых; 2 изменений цены/статуса/фото; 21 страниц проверено; ошибок 59.",
   "scope": "LandCentury: новые страницы всех 50 штатов и ротация старых записей. LandSearch и старые MLS — отдельная исследовательская проверка, не автоматический live-статус.",
   "events": [
-    {
-      "date": "2026-09-15T01:10:36+00:00",
-      "status": "ok",
-      "scanned_pages": 113,
-      "read_details": 120,
-      "added": 4,
-      "changed": 0,
-      "errors": 0
-    },
     {
       "date": "2026-09-16T01:10:09+00:00",
       "status": "partial",
@@ -815,6 +806,15 @@
       "added": 6,
       "changed": 3,
       "errors": 59
+    },
+    {
+      "date": "2026-12-05T00:50:15+00:00",
+      "status": "partial",
+      "scanned_pages": 109,
+      "read_details": 21,
+      "added": 1,
+      "changed": 2,
+      "errors": 59
     }
   ],
   "source_errors": [
@@ -1004,8 +1004,8 @@
     }
   ],
   "photo_preservation": {
-    "cached": 1179,
-    "saved": 10,
-    "missing": 1
+    "missing": 1,
+    "saved": 4,
+    "cached": 1186
   }
 }

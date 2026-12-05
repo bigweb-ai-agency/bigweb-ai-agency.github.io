@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T01:20:18+00:00",
+  "updated_at": "2026-12-05T00:50:15+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -6108,27 +6108,27 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-11-02T00:55:20Z",
-      "last_verified": "2026-11-02T00:55:20Z",
+      "last_seen": "2026-12-05T00:52:44Z",
+      "last_verified": "2026-12-05T00:52:44Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26067",
-      "source_id": "26067",
+      "source_id": "27446",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/25-acres-for-sale-in-sun-valley-arizona-26067",
-      "title": "Castus Blsm",
-      "address": "Castus Blsm",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27446",
+      "title": "2.5 Acres for Sale in Sun Valley, Arizona",
+      "address": "",
       "city": "Sun Valley",
       "state": "AZ",
       "county": "Navajo",
       "zip": "86025",
       "kind": "land",
       "price": 6000.0,
-      "known_fees": 0.0,
-      "total_known": 6000.0,
+      "known_fees": 249.0,
+      "total_known": 6249.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 2.5,
       "lat": 35.052769,
@@ -6136,16 +6136,16 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-28T19:17:14.000000Z",
-      "source_published": "2026-08-28T19:11:21.000000Z",
-      "image_url": "assets/listings/2f38e22c660cf62e70b4.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/25-acres-for-sale-in-sun-valley-arizona-26067",
+      "source_updated": "2026-12-04T05:05:22.000000Z",
+      "source_published": "2026-12-04T04:54:33.000000Z",
+      "image_url": "assets/listings/04ae7837a9ac3e42d62b.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27446",
       "image_credit": "Seller / LandCentury",
       "parcel": "10566141",
-      "zoning": "Не указано",
-      "road_note": "Не подтверждён",
+      "zoning": "Agricultural",
+      "road_note": "Dirt Road",
       "utility_note": "Не подтверждены",
-      "taxes_note": null,
+      "taxes_note": "14.40",
       "source_categories": [
         "residential-buildable-land",
         "agricultural-and-farm-land",
@@ -6161,11 +6161,11 @@
       "water": "unknown",
       "sewer": "unknown",
       "no_hoa": "seller_claim",
-      "road_access": "unknown",
+      "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": "5-acre property near Sun Valley, Arizona offers Agricultural zoning, camping and RV use allowed for up to 30 days per year, and",
+      "evidence_quote": "5-acre property in Apache County, near Sun Valley, Arizona , offers Agricultural General zoning, permitted camping and RV use for up to",
       "price_history": [
         {
           "date": "2026-09-13T22:25:02+00:00",
@@ -6176,7 +6176,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arizona/25-acres-for-sale-in-sun-valley-arizona-26067"
+        "https://www.landcentury.com/land-for-sale/arizona/25-acres-for-sale-in-sun-valley-arizona-26067",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27446"
       ],
       "region": "Юго-запад",
       "screening_issue": null,
@@ -6223,14 +6224,20 @@
         "Дорога /10": 6
       },
       "score": 32,
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/28/6a91dea4c5488-1787944612.jpg",
-      "photo_preserved_at": "2026-11-02T00:49:57+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b1249b5562d0-1796360629.jpg",
+      "photo_preserved_at": "2026-12-05T00:50:15+00:00",
       "photo_history": [
         {
           "path": "assets/listings/2f38e22c660cf62e70b4.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arizona/25-acres-for-sale-in-sun-valley-arizona-26067",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/28/6a91dea4c5488-1787944612.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/04ae7837a9ac3e42d62b.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27446",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b1249b5562d0-1796360629.jpg",
+          "date": "2026-12-05T00:50:15+00:00"
         }
       ]
     },
@@ -19359,8 +19366,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-18T01:17:19Z",
-      "last_verified": "2026-10-18T01:17:19Z",
+      "last_seen": "2026-12-05T00:54:30Z",
+      "last_verified": "2026-12-05T00:54:30Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -19387,7 +19394,7 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-01T17:33:17.000000Z",
+      "source_updated": "2026-11-23T20:28:28.000000Z",
       "source_published": "2026-06-13T05:10:01.000000Z",
       "image_url": "assets/listings/27e1143619675fd5628b.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/illinois/011-acres-for-sale-in-moline-illinois-25170",
@@ -19478,7 +19485,7 @@
       },
       "score": 25,
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/06/13/6a2ce692bbd4d-1781327506.jpg",
-      "photo_preserved_at": "2026-10-18T01:12:05+00:00",
+      "photo_preserved_at": "2026-12-05T00:50:15+00:00",
       "photo_history": [
         {
           "path": "assets/listings/27e1143619675fd5628b.jpg",
@@ -84578,23 +84585,23 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T23:25:47+00:00",
-      "last_seen": "2026-10-26T01:17:44Z",
-      "last_verified": "2026-10-26T01:17:44Z",
+      "last_seen": "2026-12-05T00:52:42Z",
+      "last_verified": "2026-12-05T00:52:42Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26056",
-      "source_id": "26056",
+      "source_id": "27447",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/14-acres-for-sale-in-sun-valley-arizona-26056",
-      "title": "US HWY-40, RT-77",
-      "address": "US HWY-40, RT-77",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27447",
+      "title": "0.14 Acres for Sale in Sun Valley, Arizona",
+      "address": "",
       "city": "Sun Valley",
       "state": "AZ",
       "county": "Navajo",
-      "zip": "86029",
+      "zip": "86025",
       "kind": "land",
       "price": 3000.0,
       "known_fees": 249.0,
@@ -84606,16 +84613,16 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-28T04:23:26.000000Z",
-      "source_published": "2026-08-28T04:18:10.000000Z",
-      "image_url": "assets/listings/ef13d882c51477fa44c0.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/14-acres-for-sale-in-sun-valley-arizona-26056",
+      "source_updated": "2026-12-04T05:26:13.000000Z",
+      "source_published": "2026-12-04T05:23:03.000000Z",
+      "image_url": "assets/listings/434e45f561635ea83f24.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27447",
       "image_credit": "Seller / LandCentury",
       "parcel": "10545086",
-      "zoning": "Не указано",
-      "road_note": "Не подтверждён",
+      "zoning": "Recreational",
+      "road_note": "Dirt Road",
       "utility_note": "Не подтверждены",
-      "taxes_note": null,
+      "taxes_note": "$15.48",
       "source_categories": [
         "residential-buildable-land",
         "agricultural-and-farm-land",
@@ -84631,7 +84638,7 @@
       "water": "unknown",
       "sewer": "unknown",
       "no_hoa": "seller_claim",
-      "road_access": "unknown",
+      "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
@@ -84644,14 +84651,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/28/6a910c5abaf59-1787890778.jpg",
-      "photo_preserved_at": "2026-10-26T01:12:58+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b124ebc4c7a2-1796361916.jpg",
+      "photo_preserved_at": "2026-12-05T00:50:15+00:00",
       "photo_history": [
         {
           "path": "assets/listings/ef13d882c51477fa44c0.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arizona/14-acres-for-sale-in-sun-valley-arizona-26056",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/28/6a910c5abaf59-1787890778.jpg",
           "date": "2026-09-13T23:25:47+00:00"
+        },
+        {
+          "path": "assets/listings/434e45f561635ea83f24.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27447",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b124ebc4c7a2-1796361916.jpg",
+          "date": "2026-12-05T00:50:15+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -84701,7 +84714,8 @@
       "score": 37,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arizona/14-acres-for-sale-in-sun-valley-arizona-26056"
+        "https://www.landcentury.com/land-for-sale/arizona/14-acres-for-sale-in-sun-valley-arizona-26056",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27447"
       ]
     },
     {
@@ -156454,6 +156468,132 @@
         }
       ],
       "msp_straight_km": 1327,
+      "score_parts": {
+        "Цена /25": 17,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 3,
+        "Дорога /10": 5
+      },
+      "score": 25
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-05T00:50:15+00:00",
+      "last_seen": "2026-12-05T00:52:45Z",
+      "last_verified": "2026-12-05T00:52:45Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27445",
+      "source_id": "27445",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27445",
+      "title": "Chinook Ave",
+      "address": "Chinook Ave",
+      "city": "San Acacio",
+      "state": "CO",
+      "county": "Costilla",
+      "zip": "81151",
+      "kind": "land",
+      "price": 7880.0,
+      "known_fees": 0.0,
+      "total_known": 7880.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 5.0,
+      "lat": 37.24145,
+      "lng": -105.5116,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-04T02:52:51.000000Z",
+      "source_published": "2026-12-04T02:43:10.000000Z",
+      "image_url": "assets/listings/bbee93dadbba3ee32428.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27445",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "70403953",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "Не подтверждены",
+      "taxes_note": "$72.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [],
+      "evidence_quote": ") Camping (Short-Term): Up to 2 weeks every 3 months, either all at once or spread out Camping (Long-Term): RV camping permits",
+      "price_history": [
+        {
+          "date": "2026-12-05T00:50:15+00:00",
+          "price": 7880.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27445"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b122979b4a25-1796352377.jpg",
+      "photo_preserved_at": "2026-12-05T00:50:15+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/bbee93dadbba3ee32428.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27445",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b122979b4a25-1796352377.jpg",
+          "date": "2026-12-05T00:50:15+00:00"
+        }
+      ],
+      "region": "Горный",
+      "screening_issue": null,
+      "climate_note": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "DEN",
+          "name": "Denver International Airport",
+          "straight_km": 300,
+          "drive_km_estimate": 375,
+          "drive_hours_estimate": 5.0,
+          "flight_min_eur": 681,
+          "flight_origin": "LON",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 684,
+          "drive_km_estimate": 855,
+          "drive_hours_estimate": 11.4,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 725,
+          "drive_km_estimate": 906,
+          "drive_hours_estimate": 12.1,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1333,
       "score_parts": {
         "Цена /25": 17,
         "Помещение /25": 0,
