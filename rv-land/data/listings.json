@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T00:50:15+00:00",
+  "updated_at": "2026-12-06T00:51:51+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -19498,10 +19498,10 @@
     },
     {
       "price_currency": "USD",
-      "price_basis": "asking_cash",
+      "price_basis": "auction_start",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-18T01:17:21Z",
-      "last_verified": "2026-10-18T01:17:21Z",
+      "last_seen": "2026-12-06T00:56:19Z",
+      "last_verified": "2026-12-06T00:56:19Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -19518,17 +19518,17 @@
       "county": "St. Clair",
       "zip": "62204",
       "kind": "land",
-      "price": 4999.0,
-      "known_fees": 100.0,
-      "total_known": 5099.0,
-      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "price": 200.0,
+      "known_fees": 0.0,
+      "total_known": null,
+      "price_evidence": "Начальная ставка аукциона по источнику; итоговая цена покупки и обязательные аукционные сборы неизвестны.",
       "acres": 0.1,
       "lat": 38.6276,
       "lng": -90.0939,
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-17T20:30:14.000000Z",
+      "source_updated": "2026-12-02T20:38:43.000000Z",
       "source_published": "2026-05-07T17:41:09.000000Z",
       "image_url": "assets/listings/2b65c29c2c9d687a0193.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/illinois/010-acres-for-sale-in-east-saint-louis-illinois-24726",
@@ -19555,11 +19555,17 @@
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": "*Applicable fees may apply including but not limited to $18/ month loan servicing fee.",
+      "evidence_quote": "Please talk to a surveyor if you wish to verify the size of the property, the property may not be the size",
       "price_history": [
         {
           "date": "2026-09-13T22:25:02+00:00",
           "price": 4999.0,
+          "source": "https://www.landcentury.com/land-for-sale/illinois/010-acres-for-sale-in-east-saint-louis-illinois-24726"
+        },
+        {
+          "date": "2026-12-06T00:51:51+00:00",
+          "price": 200.0,
+          "price_basis": "auction_start",
           "source": "https://www.landcentury.com/land-for-sale/illinois/010-acres-for-sale-in-east-saint-louis-illinois-24726"
         }
       ],
@@ -19569,7 +19575,7 @@
         "https://www.landcentury.com/land-for-sale/illinois/010-acres-for-sale-in-east-saint-louis-illinois-24726"
       ],
       "region": "Средний Запад",
-      "screening_issue": null,
+      "screening_issue": "not_fixed_cash_price",
       "climate_note": "Полезный рынок небольших зданий, гаражей и городских лотов. Климатическая оценка региона, не замер на участке.",
       "gateways": [
         {
@@ -19605,16 +19611,16 @@
       ],
       "msp_straight_km": 742,
       "score_parts": {
-        "Цена /25": 22,
+        "Цена /25": 0,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 2,
         "Сезон /10": 4,
         "Дорога /10": 10
       },
-      "score": 38,
+      "score": 16,
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/07/69fccf0c080ee-1778175756.jpg",
-      "photo_preserved_at": "2026-10-18T01:12:05+00:00",
+      "photo_preserved_at": "2026-12-06T00:51:51+00:00",
       "photo_history": [
         {
           "path": "assets/listings/2b65c29c2c9d687a0193.jpg",
@@ -19622,7 +19628,8 @@
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/07/69fccf0c080ee-1778175756.jpg",
           "date": "2026-09-13T23:05:59+00:00"
         }
-      ]
+      ],
+      "previous_price": 4999.0
     },
     {
       "price_currency": "USD",
@@ -84851,19 +84858,19 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T23:25:47+00:00",
-      "last_seen": "2026-10-26T01:17:46Z",
-      "last_verified": "2026-10-26T01:17:46Z",
+      "last_seen": "2026-12-06T00:54:27Z",
+      "last_verified": "2026-12-06T00:54:27Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26039",
-      "source_id": "26039",
+      "source_id": "27453",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arkansas/43-acres-for-sale-in-horseshoe-bend-arkansas-26039",
-      "title": "101 S Pine Ridge Dr",
-      "address": "101 S Pine Ridge Dr",
+      "url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27453",
+      "title": "102 Bens Circle",
+      "address": "102 Bens Circle",
       "city": "Horseshoe Bend",
       "state": "AR",
       "county": "Izard",
@@ -84879,19 +84886,18 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-27T00:41:43.000000Z",
-      "source_published": "2026-08-27T00:32:41.000000Z",
-      "image_url": "assets/listings/a079f337924df6cb445d.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/43-acres-for-sale-in-horseshoe-bend-arkansas-26039",
+      "source_updated": "2026-12-05T17:56:05.000000Z",
+      "source_published": "2026-12-05T17:52:44.000000Z",
+      "image_url": "assets/listings/e3c431af8f4c0ebfa497.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27453",
       "image_credit": "Seller / LandCentury",
       "parcel": "80000696000",
-      "zoning": "Не указано",
-      "road_note": "Не подтверждён",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
       "utility_note": "Не подтверждены",
-      "taxes_note": null,
+      "taxes_note": "4.87",
       "source_categories": [
         "residential-buildable-land",
-        "agricultural-and-farm-land",
         "owner-finance-deals",
         "vacant-land"
       ],
@@ -84917,14 +84923,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/27/6a8f87a9a9a28-1787791273.jpg",
-      "photo_preserved_at": "2026-10-26T01:12:58+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/05/6b144fa4d00d2-1796493220.jpg",
+      "photo_preserved_at": "2026-12-06T00:51:51+00:00",
       "photo_history": [
         {
           "path": "assets/listings/a079f337924df6cb445d.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arkansas/43-acres-for-sale-in-horseshoe-bend-arkansas-26039",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/27/6a8f87a9a9a28-1787791273.jpg",
           "date": "2026-09-13T23:25:47+00:00"
+        },
+        {
+          "path": "assets/listings/e3c431af8f4c0ebfa497.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27453",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/05/6b144fa4d00d2-1796493220.jpg",
+          "date": "2026-12-06T00:51:51+00:00"
         }
       ],
       "region": "Юг",
@@ -84974,7 +84986,8 @@
       "score": 34,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arkansas/43-acres-for-sale-in-horseshoe-bend-arkansas-26039"
+        "https://www.landcentury.com/land-for-sale/arkansas/43-acres-for-sale-in-horseshoe-bend-arkansas-26039",
+        "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27453"
       ]
     },
     {
