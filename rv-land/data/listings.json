@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T00:53:12+00:00",
+  "updated_at": "2026-12-08T00:49:31+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -7289,17 +7289,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-11-03T00:53:36Z",
-      "last_verified": "2026-11-03T00:53:36Z",
+      "last_seen": "2026-12-08T00:52:03Z",
+      "last_verified": "2026-12-08T00:52:03Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26172",
-      "source_id": "26172",
+      "source_id": "27487",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arkansas/046-acres-for-sale-in-horseshoe-bend-arkansas-26172",
+      "url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27487",
       "title": "1404 Pioneer Lake Road",
       "address": "1404 Pioneer Lake Road",
       "city": "Horseshoe Bend",
@@ -7317,10 +7317,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-25T08:34:21.000000Z",
-      "source_published": "2026-09-08T18:34:11.000000Z",
-      "image_url": "assets/listings/c90652bf2317b1772d3b.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/046-acres-for-sale-in-horseshoe-bend-arkansas-26172",
+      "source_updated": "2026-12-07T23:09:55.000000Z",
+      "source_published": "2026-12-07T22:59:13.000000Z",
+      "image_url": "assets/listings/4ca3eb823993d0edc7d8.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27487",
       "image_credit": "Seller / LandCentury",
       "parcel": "800-08534-000",
       "zoning": "Residential",
@@ -7344,7 +7344,7 @@
       "no_hoa": "unknown",
       "road_access": "seller_claim",
       "flags": [
-        "В источнике есть указание на затопление: проверить FEMA и отметку площадки."
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки."
       ],
       "evidence_quote": "46-Acre Lot: Ample space for a substantial home, extensive outdoor living areas with covered porches capturing lake views, beautiful landscaping, and detached",
       "price_history": [
@@ -7357,7 +7357,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arkansas/046-acres-for-sale-in-horseshoe-bend-arkansas-26172"
+        "https://www.landcentury.com/land-for-sale/arkansas/046-acres-for-sale-in-horseshoe-bend-arkansas-26172",
+        "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27487"
       ],
       "region": "Юг",
       "screening_issue": null,
@@ -7404,14 +7405,20 @@
         "Дорога /10": 5
       },
       "score": 32,
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/09/08/6aa0554c86823-1788892492.jpg",
-      "photo_preserved_at": "2026-11-03T00:47:59+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b173ad8272f2-1796684504.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
       "photo_history": [
         {
           "path": "assets/listings/c90652bf2317b1772d3b.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arkansas/046-acres-for-sale-in-horseshoe-bend-arkansas-26172",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/09/08/6aa0554c86823-1788892492.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/4ca3eb823993d0edc7d8.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27487",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b173ad8272f2-1796684504.jpg",
+          "date": "2026-12-08T00:49:31+00:00"
         }
       ]
     },
@@ -145314,8 +145321,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-19T00:49:41+00:00",
-      "last_seen": "2026-12-07T00:55:41Z",
-      "last_verified": "2026-12-07T00:55:41Z",
+      "last_seen": "2026-12-08T00:52:09Z",
+      "last_verified": "2026-12-08T00:52:09Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -145324,9 +145331,9 @@
       ],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27181",
-      "source_id": "27457",
+      "source_id": "27473",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27457",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473",
       "title": "39 N3528",
       "address": "39 N3528",
       "city": "Concho",
@@ -145335,8 +145342,8 @@
       "zip": "85924",
       "kind": "land",
       "price": 8000.0,
-      "known_fees": 200.0,
-      "total_known": 8200.0,
+      "known_fees": 0.0,
+      "total_known": 8000.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 1.0,
       "lat": 34.335079,
@@ -145344,10 +145351,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-06T01:09:06.000000Z",
-      "source_published": "2026-12-06T01:05:18.000000Z",
+      "source_updated": "2026-12-07T15:11:42.000000Z",
+      "source_published": "2026-12-07T15:07:29.000000Z",
       "image_url": "assets/listings/fe3f2c4c1a35f1b3fe27.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27457",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473",
       "image_credit": "Seller / LandCentury",
       "parcel": "107-31-357",
       "zoning": "Agricultural",
@@ -145363,7 +145370,7 @@
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
-      "rv_storage": "unknown",
+      "rv_storage": "seller_claim",
       "rv_occupancy": "unknown",
       "existing_garage": false,
       "garage_size": null,
@@ -145372,8 +145379,10 @@
       "sewer": "none",
       "no_hoa": "unknown",
       "road_access": "seller_claim",
-      "flags": [],
-      "evidence_quote": "- Flat and Camp Ready: The ground is level and usable, perfect for a tent, a camper, or a simple seasonal setup.",
+      "flags": [
+        "Оценить уклон, разворот и стоимость ровной площадки."
+      ],
+      "evidence_quote": "Why This Property Stands Out: - 1 full acre (43,560 sq ft) — plenty of space to build your dream home, park",
       "price_history": [
         {
           "date": "2026-11-19T00:49:41+00:00",
@@ -145401,8 +145410,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b5260d943-1796519206.jpg",
-      "photo_preserved_at": "2026-12-07T00:53:12+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b16cc35d9358-1796656181.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
       "photo_history": [
         {
           "path": "assets/listings/6f44fae6616d31b85b7b.jpg",
@@ -145466,14 +145475,14 @@
       ],
       "msp_straight_km": 1824,
       "score_parts": {
-        "Цена /25": 16,
+        "Цена /25": 17,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 0,
         "Сезон /10": 6,
         "Дорога /10": 6
       },
-      "score": 28,
+      "score": 29,
       "verification_history": [
         {
           "date": "2026-11-19T03:12:59+00:00",
@@ -145487,7 +145496,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27181",
         "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27387",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27457"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27457",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473"
       ],
       "previous_price": 8250.0
     },
@@ -156904,6 +156914,508 @@
         "Дорога /10": 6
       },
       "score": 33
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-08T00:49:31+00:00",
+      "last_seen": "2026-12-08T00:52:05Z",
+      "last_verified": "2026-12-08T00:52:05Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27482",
+      "source_id": "27482",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27482",
+      "title": "10 Acres for Sale in Montello, Nevada",
+      "address": "",
+      "city": "Montello",
+      "state": "NV",
+      "county": "Elko",
+      "zip": "89830",
+      "kind": "land",
+      "price": 11999.0,
+      "known_fees": 199.0,
+      "total_known": 12198.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 10.0,
+      "lat": 41.28049,
+      "lng": -114.09173,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-07T20:01:04.000000Z",
+      "source_published": "2026-12-07T19:59:24.000000Z",
+      "image_url": "assets/listings/6128df41f212baa32310.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27482",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "010-80B-029A",
+      "zoning": "Open Space",
+      "road_note": "Не подтверждён",
+      "utility_note": "No utilities",
+      "taxes_note": "28.38",
+      "source_categories": [
+        "owner-finance-deals",
+        "recreational-and-hunting-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "seller_claim",
+      "road_access": "unknown",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "No reservations.",
+      "price_history": [
+        {
+          "date": "2026-12-08T00:49:31+00:00",
+          "price": 11999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27482"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b17104a05cf9-1796673610.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/6128df41f212baa32310.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27482",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b17104a05cf9-1796673610.jpg",
+          "date": "2026-12-08T00:49:31+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много удалённых лотов. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 185,
+          "drive_km_estimate": 232,
+          "drive_hours_estimate": 3.1,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 585,
+          "drive_km_estimate": 731,
+          "drive_hours_estimate": 9.8,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DEN",
+          "name": "Denver International Airport",
+          "straight_km": 811,
+          "drive_km_estimate": 1013,
+          "drive_hours_estimate": 13.5,
+          "flight_min_eur": 681,
+          "flight_origin": "LON",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1736,
+      "score_parts": {
+        "Цена /25": 10,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 5,
+        "Дорога /10": 7
+      },
+      "score": 22
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-08T00:49:31+00:00",
+      "last_seen": "2026-12-08T00:52:06Z",
+      "last_verified": "2026-12-08T00:52:06Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27478",
+      "source_id": "27478",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27478",
+      "title": "Nightingale Avenue",
+      "address": "Nightingale Avenue",
+      "city": "Sebring",
+      "state": "FL",
+      "county": "Highlands",
+      "zip": "33872",
+      "kind": "land",
+      "price": 11200.0,
+      "known_fees": 349.0,
+      "total_known": 11549.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.23,
+      "lat": 27.492598,
+      "lng": -81.500003,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-07T19:49:42.000000Z",
+      "source_published": "2026-12-07T19:00:18.000000Z",
+      "image_url": "assets/listings/df052220341800077c54.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27478",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "C-35-34-28-021-0010-0090",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "110",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "23 acres, 80' x 125', level and wooded • Zoning: R1 Single Family (mobile homes not allowed) • No HOA • Not",
+      "price_history": [
+        {
+          "date": "2026-12-08T00:49:31+00:00",
+          "price": 11200.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27478"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b1702acb35a8-1796670124.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/df052220341800077c54.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27478",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b1702acb35a8-1796670124.jpg",
+          "date": "2026-12-08T00:49:31+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 106,
+          "drive_km_estimate": 132,
+          "drive_hours_estimate": 1.8,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MIA",
+          "name": "Miami International Airport",
+          "straight_km": 224,
+          "drive_km_estimate": 280,
+          "drive_hours_estimate": 3.7,
+          "flight_min_eur": 494,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 738,
+          "drive_km_estimate": 923,
+          "drive_hours_estimate": 12.3,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2196,
+      "score_parts": {
+        "Цена /25": 11,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 8
+      },
+      "score": 26
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-08T00:49:31+00:00",
+      "last_seen": "2026-12-08T00:52:08Z",
+      "last_verified": "2026-12-08T00:52:08Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27475",
+      "source_id": "27475",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/alabama/0-62-acres-for-sale-in-andalusia-alabama-27475",
+      "title": "6th Ave",
+      "address": "6th Ave",
+      "city": "Andalusia",
+      "state": "AL",
+      "county": "Covington",
+      "zip": "36420",
+      "kind": "land",
+      "price": 12900.0,
+      "known_fees": 299.0,
+      "total_known": 13199.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.62,
+      "lat": 31.3144018,
+      "lng": -86.4771046,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-08T00:17:21.000000Z",
+      "source_published": "2026-12-07T17:25:25.000000Z",
+      "image_url": "assets/listings/27aa24d63a5bad7b57a9.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/alabama/0-62-acres-for-sale-in-andalusia-alabama-27475",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "23-13-04-17-2-004-024.001",
+      "zoning": "R-1 (Single-Family Residential) - Designed to preserve low-density, quiet residential neighborhoods consisting strictly of standalone single-family houses.",
+      "road_note": "Paved Road",
+      "utility_note": "Public Water, Public Sewer",
+      "taxes_note": "77.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-08T00:49:31+00:00",
+          "price": 12900.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/alabama/0-62-acres-for-sale-in-andalusia-alabama-27475"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b16edce6b161-1796664782.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/27aa24d63a5bad7b57a9.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/alabama/0-62-acres-for-sale-in-andalusia-alabama-27475",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b16edce6b161-1796664782.jpg",
+          "date": "2026-12-08T00:49:31+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Длинный рабочий сезон; влажность, грозы и локальное затопление. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 322,
+          "drive_km_estimate": 402,
+          "drive_hours_estimate": 5.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "BNA",
+          "name": "Nashville International Airport",
+          "straight_km": 535,
+          "drive_km_estimate": 669,
+          "drive_hours_estimate": 8.9,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 593,
+          "drive_km_estimate": 741,
+          "drive_hours_estimate": 9.9,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1619,
+      "score_parts": {
+        "Цена /25": 8,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 8,
+        "Дорога /10": 5
+      },
+      "score": 21
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-08T00:49:31+00:00",
+      "last_seen": "2026-12-08T00:52:10Z",
+      "last_verified": "2026-12-08T00:52:10Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27472",
+      "source_id": "27472",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27472",
+      "title": "Elm St",
+      "address": "Elm St",
+      "city": "Terlingua",
+      "state": "TX",
+      "county": "Brewster",
+      "zip": "79830",
+      "kind": "land",
+      "price": 10500.0,
+      "known_fees": 300.0,
+      "total_known": 10800.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 5.0,
+      "lat": 29.603779,
+      "lng": -103.547563,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-07T10:38:27.000000Z",
+      "source_published": "2026-12-07T10:30:19.000000Z",
+      "image_url": "assets/listings/f5e340af5ad7f702d616.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27472",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "15846",
+      "zoning": "Rural",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "229.90",
+      "source_categories": [
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "00 Service Fee, $11.",
+      "price_history": [
+        {
+          "date": "2026-12-08T00:49:31+00:00",
+          "price": 10500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27472"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b168be9109e5-1796639721.jpg",
+      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/f5e340af5ad7f702d616.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27472",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b168be9109e5-1796639721.jpg",
+          "date": "2026-12-08T00:49:31+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли на западе, обычно далеко от DFW/IAH. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "straight_km": 719,
+          "drive_km_estimate": 898,
+          "drive_hours_estimate": 12.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "IAH",
+          "name": "George Bush Intercontinental Airport",
+          "straight_km": 793,
+          "drive_km_estimate": 991,
+          "drive_hours_estimate": 13.2,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 907,
+          "drive_km_estimate": 1134,
+          "drive_hours_estimate": 15.1,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1925,
+      "score_parts": {
+        "Цена /25": 12,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 0
+      },
+      "score": 19
     }
   ]
 }
