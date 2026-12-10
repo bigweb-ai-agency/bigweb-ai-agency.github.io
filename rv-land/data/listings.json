@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T00:51:23+00:00",
+  "updated_at": "2026-12-10T00:59:25+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -136578,9 +136578,9 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-09T00:51:17+00:00",
-      "last_seen": "2026-11-09T03:18:24+00:00",
-      "last_verified": "2026-11-09T03:18:24+00:00",
-      "photo_kind": "Фото асфальтовой дороги из объявления; не подтверждает открытый въезд через упомянутые 5th/6th Street.",
+      "last_seen": "2026-12-10T01:02:16Z",
+      "last_verified": "2026-12-10T01:02:16Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [
@@ -136591,7 +136591,7 @@
       "id": "lc-27067",
       "source_id": "27067",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/florida/d745evp456rogress6af07ded4fd576af07ded4fd59",
+      "url": "https://www.landcentury.com/land-for-sale/florida/0-48-acres-for-sale-in-defuniak-springs-florida-27067",
       "title": "Spring Lake Dr",
       "address": "Spring Lake Dr",
       "city": "DeFuniak Springs",
@@ -136599,9 +136599,9 @@
       "county": "Walton",
       "zip": "32433",
       "kind": "land",
-      "price": 14900.0,
-      "known_fees": 249,
-      "total_known": 15149,
+      "price": 12000.0,
+      "known_fees": 249.0,
+      "total_known": 12249.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 0.48,
       "lat": 30.759285,
@@ -136609,14 +136609,14 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-08T13:49:33.000000Z",
+      "source_updated": "2026-12-09T13:45:05.000000Z",
       "source_published": "2026-11-08T13:49:33.000000Z",
       "image_url": "assets/listings/0af4bf5ab133a6928710.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/d745evp456rogress6af07ded4fd576af07ded4fd59",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/0-48-acres-for-sale-in-defuniak-springs-florida-27067",
       "image_credit": "Seller / LandCentury",
       "parcel": "17-3n-18-10022-007-001a",
-      "zoning": "AG, unincorporated Walton, по продавцу",
-      "road_note": "5th и 6th Street описаны как неоткрытые county paper streets. Для расчистки/грейдирования требуется ROW Opening Permit; физический въезд не доказан.",
+      "zoning": "Agricultural General (AG) - Unincorporated Walton County",
+      "road_note": "Dirt Road",
       "utility_note": "Septic Needed, Well Needed",
       "taxes_note": "39.00",
       "source_categories": [
@@ -136625,20 +136625,19 @@
         "recreational-and-hunting-land",
         "mobile-home-and-rv-land"
       ],
-      "garage_note": "Незастроенная земля; существующий гараж или мастерская не заявлены.",
+      "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
-      "rv_occupancy": "seller_conditional",
+      "rv_occupancy": "seller_no",
       "existing_garage": false,
       "garage_size": null,
       "electricity": "unknown",
-      "water": "none",
-      "sewer": "none",
+      "water": "unknown",
+      "sewer": "unknown",
       "no_hoa": "seller_claim",
-      "road_access": "problem",
+      "road_access": "seller_claim",
       "flags": [
         "Продавец указывает ограничение на RV; хранение и ремонт проверить отдельно.",
-        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим.",
-        "Минимум покупки $15,149 выше бюджета; paper streets не подтверждают доступ. .48 ac ниже заявленного .5 ac порога временного RV без building permit."
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
       "evidence_quote": "RV living: Temporary/recreational use only.",
       "price_history": [
@@ -136647,11 +136646,17 @@
           "price": 14900.0,
           "price_basis": "asking_cash",
           "source": "https://www.landcentury.com/land-for-sale/florida/d745evp456rogress6af07ded4fd576af07ded4fd59"
+        },
+        {
+          "date": "2026-12-10T00:59:25+00:00",
+          "price": 12000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-48-acres-for-sale-in-defuniak-springs-florida-27067"
         }
       ],
       "status_history": [],
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/08/6af07f7f4360f-1794146175.jpg",
-      "photo_preserved_at": "2026-11-09T00:51:17+00:00",
+      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
       "photo_history": [
         {
           "path": "assets/listings/0af4bf5ab133a6928710.jpg",
@@ -136697,14 +136702,14 @@
       ],
       "msp_straight_km": 1690,
       "score_parts": {
-        "Цена /25": 5,
+        "Цена /25": 10,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 0,
         "Сезон /10": 7,
         "Дорога /10": 4
       },
-      "score": 16,
+      "score": 20,
       "verification_history": [
         {
           "date": "2026-11-09T03:18:24+00:00",
@@ -136721,8 +136726,10 @@
       },
       "legacy": false,
       "alternate_urls": [
+        "https://www.landcentury.com/land-for-sale/florida/0-48-acres-for-sale-in-defuniak-springs-florida-27067",
         "https://www.landcentury.com/land-for-sale/florida/d745evp456rogress6af07ded4fd576af07ded4fd59"
-      ]
+      ],
+      "previous_price": 14900.0
     },
     {
       "price_currency": "USD",
@@ -148874,17 +148881,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-24T00:47:56+00:00",
-      "last_seen": "2026-12-04T01:22:54Z",
-      "last_verified": "2026-12-04T01:22:54Z",
+      "last_seen": "2026-12-10T01:02:04Z",
+      "last_verified": "2026-12-10T01:02:04Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27254",
-      "source_id": "27443",
+      "source_id": "27458",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27443",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
       "title": "Buckskin Dr",
       "address": "Buckskin Dr",
       "city": "Concho",
@@ -148893,8 +148900,8 @@
       "zip": "85924",
       "kind": "land",
       "price": 8250.0,
-      "known_fees": 250.0,
-      "total_known": 8500.0,
+      "known_fees": 200.0,
+      "total_known": 8450.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 1.07,
       "lat": 34.422608,
@@ -148902,10 +148909,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-04T00:50:17.000000Z",
-      "source_published": "2026-12-04T00:39:31.000000Z",
-      "image_url": "assets/listings/e03b9c324fb2ce3ab531.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27443",
+      "source_updated": "2026-12-10T00:00:12.000000Z",
+      "source_published": "2026-12-06T01:12:43.000000Z",
+      "image_url": "assets/listings/f2881edf3e123595b4b6.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
       "image_credit": "Seller / LandCentury",
       "parcel": "201-40-081B",
       "zoning": "Agricultural",
@@ -148927,7 +148934,7 @@
       "no_hoa": "unknown",
       "road_access": "seller_claim",
       "flags": [],
-      "evidence_quote": "A Genuinely Giftable Purchase: This is the rare purchase that serves both sides of the season.",
+      "evidence_quote": null,
       "price_history": [
         {
           "date": "2026-11-24T00:47:56+00:00",
@@ -148943,8 +148950,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/04/6b120d0272542-1796345090.jpg",
-      "photo_preserved_at": "2026-12-04T01:20:18+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b6f264ce1-1796519666.jpg",
+      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
       "photo_history": [
         {
           "path": "assets/listings/fd9d45e929e4b347759a.jpg",
@@ -148957,6 +148964,12 @@
           "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27380",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/30/6b0d75ee67a2e-1796044270.jpg",
           "date": "2026-12-01T01:08:58+00:00"
+        },
+        {
+          "path": "assets/listings/f2881edf3e123595b4b6.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b6f264ce1-1796519666.jpg",
+          "date": "2026-12-10T00:59:25+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -149009,7 +149022,8 @@
       "alternate_urls": [
         "https://www.landcentury.com/land-for-sale/arizona/1-07-acres-for-sale-in-concho-arizona-27254",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27380",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27443"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27443",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458"
       ]
     },
     {
@@ -157947,6 +157961,384 @@
         "Дорога /10": 0
       },
       "score": 13
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-10T00:59:25+00:00",
+      "last_seen": "2026-12-10T01:01:58Z",
+      "last_verified": "2026-12-10T01:01:58Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27512",
+      "source_id": "27512",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27512",
+      "title": "411 Lakeland Drive",
+      "address": "411 Lakeland Drive",
+      "city": "Horseshoe Bend",
+      "state": "AR",
+      "county": "Izard",
+      "zip": "72512",
+      "kind": "land",
+      "price": 3895.0,
+      "known_fees": 250.0,
+      "total_known": 4145.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.36,
+      "lat": 36.223321,
+      "lng": -91.721997,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-10T00:39:54.000000Z",
+      "source_published": "2026-12-10T00:36:31.000000Z",
+      "image_url": "assets/listings/0d092d00229830dc1e0d.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27512",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "800-06272-000",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "City utilities available",
+      "taxes_note": "60.56",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-10T00:59:25+00:00",
+          "price": 3895.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27512"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/10/6b19f49d7f8f7-1796863133.jpg",
+      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/0d092d00229830dc1e0d.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27512",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/10/6b19f49d7f8f7-1796863133.jpg",
+          "date": "2026-12-10T00:59:25+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Один из полезных рынков земли в бюджете. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "STL",
+          "name": "St. Louis Lambert International Airport",
+          "straight_km": 305,
+          "drive_km_estimate": 381,
+          "drive_hours_estimate": 5.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "BNA",
+          "name": "Nashville International Airport",
+          "straight_km": 453,
+          "drive_km_estimate": 566,
+          "drive_hours_estimate": 7.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "straight_km": 611,
+          "drive_km_estimate": 764,
+          "drive_hours_estimate": 10.2,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 971,
+      "score_parts": {
+        "Цена /25": 23,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 8,
+        "Дорога /10": 5
+      },
+      "score": 36
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-10T00:59:25+00:00",
+      "last_seen": "2026-12-10T01:02:00Z",
+      "last_verified": "2026-12-10T01:02:00Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27511",
+      "source_id": "27511",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27511",
+      "title": "1006 North Twin Lakes Drive",
+      "address": "1006 North Twin Lakes Drive",
+      "city": "Horseshoe Bend",
+      "state": "AR",
+      "county": "Izard",
+      "zip": "72512",
+      "kind": "land",
+      "price": 4140.0,
+      "known_fees": 250.0,
+      "total_known": 4390.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.32,
+      "lat": 36.2312805,
+      "lng": -91.7682464,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-10T00:22:06.000000Z",
+      "source_published": "2026-12-10T00:11:02.000000Z",
+      "image_url": "assets/listings/7a793818303280d4ea60.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27511",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "800-08293-000",
+      "zoning": "Residential",
+      "road_note": "Paved Road",
+      "utility_note": "City utilities available",
+      "taxes_note": "53.72",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-10T00:59:25+00:00",
+          "price": 4140.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27511"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/10/6b19eec67ba9b-1796861638.jpg",
+      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/7a793818303280d4ea60.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27511",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/10/6b19eec67ba9b-1796861638.jpg",
+          "date": "2026-12-10T00:59:25+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Один из полезных рынков земли в бюджете. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "STL",
+          "name": "St. Louis Lambert International Airport",
+          "straight_km": 306,
+          "drive_km_estimate": 382,
+          "drive_hours_estimate": 5.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "BNA",
+          "name": "Nashville International Airport",
+          "straight_km": 457,
+          "drive_km_estimate": 571,
+          "drive_hours_estimate": 7.6,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "straight_km": 608,
+          "drive_km_estimate": 760,
+          "drive_hours_estimate": 10.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 970,
+      "score_parts": {
+        "Цена /25": 23,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 8,
+        "Дорога /10": 5
+      },
+      "score": 36
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-10T00:59:25+00:00",
+      "last_seen": "2026-12-10T01:02:01Z",
+      "last_verified": "2026-12-10T01:02:01Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27508",
+      "source_id": "27508",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/georgia/0-52-acres-for-sale-in-sparta-georgia-27508",
+      "title": "Island Creek Dr. W",
+      "address": "Island Creek Dr. W",
+      "city": "Sparta",
+      "state": "GA",
+      "county": "Hancock",
+      "zip": "31087",
+      "kind": "land",
+      "price": 7000.0,
+      "known_fees": 299.0,
+      "total_known": 7299.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.52,
+      "lat": 33.2042753,
+      "lng": -83.2112343,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-09T19:33:13.000000Z",
+      "source_published": "2026-12-09T19:33:13.000000Z",
+      "image_url": "assets/listings/565f4097276c216a9fb5.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/georgia/0-52-acres-for-sale-in-sparta-georgia-27508",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "013b 011",
+      "zoning": "Residentia",
+      "road_note": "Paved Road",
+      "utility_note": "Septic Needed, Public Water",
+      "taxes_note": "88.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "mobile-home-and-rv-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "available",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "Milledgeville: A nearby destination for shopping, dining, essential services, and everyday conveniences.",
+      "price_history": [
+        {
+          "date": "2026-12-10T00:59:25+00:00",
+          "price": 7000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/georgia/0-52-acres-for-sale-in-sparta-georgia-27508"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/09/6b19adbf47241-1796844991.jpg",
+      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/565f4097276c216a9fb5.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/georgia/0-52-acres-for-sale-in-sparta-georgia-27508",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/09/6b19adbf47241-1796844991.jpg",
+          "date": "2026-12-10T00:59:25+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Хороший компромисс сезона и международного аэропорта. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 123,
+          "drive_km_estimate": 153,
+          "drive_hours_estimate": 2.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "CLT",
+          "name": "Charlotte Douglas International Airport",
+          "straight_km": 306,
+          "drive_km_estimate": 382,
+          "drive_hours_estimate": 5.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "BNA",
+          "name": "Nashville International Airport",
+          "straight_km": 454,
+          "drive_km_estimate": 567,
+          "drive_hours_estimate": 7.6,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1557,
+      "score_parts": {
+        "Цена /25": 18,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 8,
+        "Дорога /10": 8
+      },
+      "score": 35
     }
   ]
 }
