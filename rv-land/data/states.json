@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:59:25+00:00",
+  "updated_at": "2026-12-11T00:58:24+00:00",
   "states": [
     {
       "code": "AL",
@@ -53,8 +53,8 @@
         "PHX"
       ],
       "analysis": "Много дешёвой земли. Пустынная жара, отсутствие воды и электричества; север штата холодный. Ремонт в Mohave требует отдельной проверки правил.",
-      "total": 163,
-      "photo_candidates": 150,
+      "total": 164,
+      "photo_candidates": 151,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -115,8 +115,8 @@
         "DEN"
       ],
       "analysis": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями.",
-      "total": 101,
-      "photo_candidates": 94,
+      "total": 102,
+      "photo_candidates": 95,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -178,8 +178,8 @@
         "MCO"
       ],
       "analysis": "Дешёвый перелёт и мягкая зима. Многие лоты без подъезда/коммуникаций, wetland, HOA или ураганный риск; летняя работа жаркая.",
-      "total": 70,
-      "photo_candidates": 61,
+      "total": 71,
+      "photo_candidates": 62,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
