@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T00:58:24+00:00",
+  "updated_at": "2026-12-12T00:58:28+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -146539,8 +146539,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-20T00:49:35+00:00",
-      "last_seen": "2026-12-07T00:55:40Z",
-      "last_verified": "2026-12-07T00:55:40Z",
+      "last_seen": "2026-12-12T01:01:02Z",
+      "last_verified": "2026-12-12T01:01:02Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -146549,9 +146549,9 @@
       ],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27200",
-      "source_id": "27459",
+      "source_id": "27532",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27459",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532",
       "title": "36 N7912",
       "address": "36 N7912",
       "city": "Petrified Forest National Park",
@@ -146569,10 +146569,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-06T01:24:23.000000Z",
-      "source_published": "2026-12-06T01:20:37.000000Z",
+      "source_updated": "2026-12-11T15:09:41.000000Z",
+      "source_published": "2026-12-11T15:06:15.000000Z",
       "image_url": "assets/listings/3617d3661b53165519c6.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27459",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532",
       "image_credit": "Seller / LandCentury",
       "parcel": "211-34-117",
       "zoning": "Agricultural",
@@ -146580,11 +146580,9 @@
       "utility_note": "No utilities",
       "taxes_note": null,
       "source_categories": [
-        "residential-buildable-land",
         "agricultural-and-farm-land",
         "owner-finance-deals",
         "recreational-and-hunting-land",
-        "mobile-home-and-rv-land",
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
@@ -146614,8 +146612,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b8d011587-1796520144.jpg",
-      "photo_preserved_at": "2026-12-07T00:53:12+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1c11bd28d94-1797001661.jpg",
+      "photo_preserved_at": "2026-12-12T00:58:28+00:00",
       "photo_history": [
         {
           "path": "assets/listings/f3eb967efd8bd03cb770.jpg",
@@ -146699,7 +146697,8 @@
       "alternate_urls": [
         "https://www.landcentury.com/land-for-sale/arizona/1-16-acres-for-sale-in-petrified-forest-national-park-arizona-27200",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27390",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27459"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27459",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532"
       ],
       "previous_price": 4725.0
     },
@@ -158715,6 +158714,260 @@
         "Дорога /10": 8
       },
       "score": 30
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-12T00:58:28+00:00",
+      "last_seen": "2026-12-12T01:01:00Z",
+      "last_verified": "2026-12-12T01:01:00Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27535",
+      "source_id": "27535",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27535",
+      "title": "Usina Ave",
+      "address": "Usina Ave",
+      "city": "Interlachen",
+      "state": "FL",
+      "county": "Putnam",
+      "zip": "32148",
+      "kind": "land",
+      "price": 8500.0,
+      "known_fees": 300.0,
+      "total_known": 8800.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.22,
+      "lat": 29.680387,
+      "lng": -81.852415,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-11T17:01:14.000000Z",
+      "source_published": "2026-12-11T16:59:08.000000Z",
+      "image_url": "assets/listings/4c1783fe1e7becdbb820.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27535",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "25-09-24-4075-0890-0060",
+      "zoning": "R-2",
+      "road_note": "Dirt Road",
+      "utility_note": "Electricity",
+      "taxes_note": "108",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "available",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-12T00:58:28+00:00",
+          "price": 8500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27535"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1c32f112067-1797010161.jpg",
+      "photo_preserved_at": "2026-12-12T00:58:28+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/4c1783fe1e7becdbb820.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27535",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1c32f112067-1797010161.jpg",
+          "date": "2026-12-12T00:58:28+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 149,
+          "drive_km_estimate": 186,
+          "drive_hours_estimate": 2.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MIA",
+          "name": "Miami International Airport",
+          "straight_km": 458,
+          "drive_km_estimate": 573,
+          "drive_hours_estimate": 7.6,
+          "flight_min_eur": 494,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 503,
+          "drive_km_estimate": 629,
+          "drive_hours_estimate": 8.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1963,
+      "score_parts": {
+        "Цена /25": 15,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 7,
+        "Дорога /10": 8
+      },
+      "score": 31
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-12T00:58:28+00:00",
+      "last_seen": "2026-12-12T01:01:03Z",
+      "last_verified": "2026-12-12T01:01:03Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27527",
+      "source_id": "27527",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27527",
+      "title": "Leslie Rd",
+      "address": "Leslie Rd",
+      "city": "San Acacio",
+      "state": "CO",
+      "county": "Costilla",
+      "zip": "81151",
+      "kind": "land",
+      "price": 7500.0,
+      "known_fees": 0.0,
+      "total_known": 7500.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 5.0,
+      "lat": 37.164333,
+      "lng": -105.664528,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-11T13:47:50.000000Z",
+      "source_published": "2026-12-11T13:31:23.000000Z",
+      "image_url": "assets/listings/abbe33413ebb5ea41247.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27527",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "71556980",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "$72",
+      "source_categories": [
+        "residential-buildable-land",
+        "agricultural-and-farm-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "If you enjoy spending time outdoors, you're only four miles from the Rio Grande and public lands at the San Luis State",
+      "price_history": [
+        {
+          "date": "2026-12-12T00:58:28+00:00",
+          "price": 7500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27527"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1bfd25480a1-1796996389.jpg",
+      "photo_preserved_at": "2026-12-12T00:58:28+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/abbe33413ebb5ea41247.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27527",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1bfd25480a1-1796996389.jpg",
+          "date": "2026-12-12T00:58:28+00:00"
+        }
+      ],
+      "region": "Горный",
+      "screening_issue": null,
+      "climate_note": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "DEN",
+          "name": "Denver International Airport",
+          "straight_km": 312,
+          "drive_km_estimate": 390,
+          "drive_hours_estimate": 5.2,
+          "flight_min_eur": 681,
+          "flight_origin": "LON",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 678,
+          "drive_km_estimate": 848,
+          "drive_hours_estimate": 11.3,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 709,
+          "drive_km_estimate": 886,
+          "drive_hours_estimate": 11.8,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1349,
+      "score_parts": {
+        "Цена /25": 18,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 3,
+        "Дорога /10": 5
+      },
+      "score": 26
     }
   ]
 }

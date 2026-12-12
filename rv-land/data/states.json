@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:58:24+00:00",
+  "updated_at": "2026-12-12T00:58:28+00:00",
   "states": [
     {
       "code": "AL",
@@ -115,8 +115,8 @@
         "DEN"
       ],
       "analysis": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями.",
-      "total": 102,
-      "photo_candidates": 95,
+      "total": 103,
+      "photo_candidates": 96,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -178,8 +178,8 @@
         "MCO"
       ],
       "analysis": "Дешёвый перелёт и мягкая зима. Многие лоты без подъезда/коммуникаций, wetland, HOA или ураганный риск; летняя работа жаркая.",
-      "total": 71,
-      "photo_candidates": 62,
+      "total": 72,
+      "photo_candidates": 63,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
