@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-13T01:01:56+00:00",
+  "updated_at": "2026-12-14T01:02:23+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -148926,17 +148926,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-24T00:47:56+00:00",
-      "last_seen": "2026-12-10T01:02:04Z",
-      "last_verified": "2026-12-10T01:02:04Z",
+      "last_seen": "2026-12-14T01:05:01Z",
+      "last_verified": "2026-12-14T01:05:01Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27254",
-      "source_id": "27458",
+      "source_id": "27562",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27562",
       "title": "Buckskin Dr",
       "address": "Buckskin Dr",
       "city": "Concho",
@@ -148954,10 +148954,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-10T00:00:12.000000Z",
-      "source_published": "2026-12-06T01:12:43.000000Z",
+      "source_updated": "2026-12-13T15:06:59.000000Z",
+      "source_published": "2026-12-13T15:02:35.000000Z",
       "image_url": "assets/listings/f2881edf3e123595b4b6.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27562",
       "image_credit": "Seller / LandCentury",
       "parcel": "201-40-081B",
       "zoning": "Agricultural",
@@ -148995,8 +148995,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b6f264ce1-1796519666.jpg",
-      "photo_preserved_at": "2026-12-10T00:59:25+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/13/6b1eb3fa9b874-1797174266.jpg",
+      "photo_preserved_at": "2026-12-14T01:02:23+00:00",
       "photo_history": [
         {
           "path": "assets/listings/fd9d45e929e4b347759a.jpg",
@@ -149068,7 +149068,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-07-acres-for-sale-in-concho-arizona-27254",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27380",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27443",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27458",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27562"
       ]
     },
     {
@@ -159012,6 +159013,135 @@
         "Коммуникации /10": 0,
         "Сезон /10": 3,
         "Дорога /10": 5
+      },
+      "score": 26
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-14T01:02:23+00:00",
+      "last_seen": "2026-12-14T01:05:00Z",
+      "last_verified": "2026-12-14T01:05:00Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27563",
+      "source_id": "27563",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27563",
+      "title": "2087 Kaibab Drive",
+      "address": "2087 Kaibab Drive",
+      "city": "Williams",
+      "state": "AZ",
+      "county": "Coconino",
+      "zip": "86046",
+      "kind": "land",
+      "price": 9450.0,
+      "known_fees": 0.0,
+      "total_known": 9450.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 1.03,
+      "lat": 35.627306,
+      "lng": -112.0585,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-13T22:08:18.000000Z",
+      "source_published": "2026-12-13T21:55:11.000000Z",
+      "image_url": "assets/listings/c4fa9a41f39fafd2f9bf.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27563",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "50157003",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "$24",
+      "source_categories": [
+        "residential-buildable-land",
+        "agricultural-and-farm-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_claim",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "This 1-acre parcel in Coconino County features flat, open ground balanced with light trees, offering a practical layout for an off-grid homestead,",
+      "price_history": [
+        {
+          "date": "2026-12-14T01:02:23+00:00",
+          "price": 9450.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27563"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/13/6b1f160c2f1c4-1797199372.jpg",
+      "photo_preserved_at": "2026-12-14T01:02:23+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/c4fa9a41f39fafd2f9bf.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27563",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/13/6b1f160c2f1c4-1797199372.jpg",
+          "date": "2026-12-14T01:02:23+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 244,
+          "drive_km_estimate": 305,
+          "drive_hours_estimate": 4.1,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 283,
+          "drive_km_estimate": 354,
+          "drive_hours_estimate": 4.7,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SAN",
+          "name": "San Diego International Airport",
+          "straight_km": 571,
+          "drive_km_estimate": 714,
+          "drive_hours_estimate": 9.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1894,
+      "score_parts": {
+        "Цена /25": 14,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 6
       },
       "score": 26
     }
