@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:47:25+00:00",
+  "updated_at": "2026-12-18T00:46:53+00:00",
   "states": [
     {
       "code": "AL",
@@ -53,8 +53,8 @@
         "PHX"
       ],
       "analysis": "Много дешёвой земли. Пустынная жара, отсутствие воды и электричества; север штата холодный. Ремонт в Mohave требует отдельной проверки правил.",
-      "total": 169,
-      "photo_candidates": 156,
+      "total": 170,
+      "photo_candidates": 157,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -115,8 +115,8 @@
         "DEN"
       ],
       "analysis": "San Luis Valley даёт много дешёвых лотов, но это высокогорье с морозом, ветром и дорогими коммуникациями.",
-      "total": 106,
-      "photo_candidates": 99,
+      "total": 108,
+      "photo_candidates": 101,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -491,8 +491,8 @@
         "IAH"
       ],
       "analysis": "Недорогая земля и длинный сезон. Проверять паводки, дорогу, электричество и муниципальные ограничения на неходовые машины.",
-      "total": 17,
-      "photo_candidates": 17,
+      "total": 18,
+      "photo_candidates": 18,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -638,8 +638,8 @@
         "PHX"
       ],
       "analysis": "Много доступной земли, однако высота и мороз неоднородны. Без дороги, электричества и ясного RV zoning база теряет смысл.",
-      "total": 41,
-      "photo_candidates": 40,
+      "total": 43,
+      "photo_candidates": 42,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -786,8 +786,8 @@
         "IAD"
       ],
       "analysis": "Хорошие EU-шлюзы и городские лоты. Проверять township zoning, гараж как самостоятельное использование и обязанности по аварийному зданию.",
-      "total": 21,
-      "photo_candidates": 21,
+      "total": 22,
+      "photo_candidates": 22,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
