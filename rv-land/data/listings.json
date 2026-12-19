@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T00:46:53+00:00",
+  "updated_at": "2026-12-19T00:46:07+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -24840,27 +24840,27 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-20T01:14:06Z",
-      "last_verified": "2026-10-20T01:14:06Z",
+      "last_seen": "2026-12-19T00:48:43Z",
+      "last_verified": "2026-12-19T00:48:43Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-24852",
-      "source_id": "24852",
+      "source_id": "27626",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/nevada/113-acres-for-sale-in-elko-nevada-24852",
-      "title": "Blue Ridge St",
-      "address": "Blue Ridge St",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27626",
+      "title": "1.13 Acres for Sale in Elko, Nevada",
+      "address": "",
       "city": "Elko",
       "state": "NV",
       "county": "Elko",
       "zip": "89801",
       "kind": "land",
-      "price": 5999.0,
+      "price": 4999.0,
       "known_fees": 0.0,
-      "total_known": 5999.0,
+      "total_known": 4999.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 1.13,
       "lat": 40.75995,
@@ -24868,28 +24868,27 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-05-16T19:03:26.000000Z",
-      "source_published": "2026-05-16T19:01:14.000000Z",
+      "source_updated": "2026-12-18T23:44:42.000000Z",
+      "source_published": "2026-12-18T23:42:28.000000Z",
       "image_url": "assets/listings/b7483a02a956158b9fd1.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/113-acres-for-sale-in-elko-nevada-24852",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27626",
       "image_credit": "Seller / LandCentury",
-      "parcel": "066020007",
+      "parcel": "066-020-007",
       "zoning": "Residential",
       "road_note": "Dirt Road",
-      "utility_note": "No utilities",
-      "taxes_note": "20",
+      "utility_note": "Не подтверждены",
+      "taxes_note": "15",
       "source_categories": [
-        "residential-buildable-land",
-        "owner-finance-deals"
+        "residential-buildable-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
       "rv_occupancy": "unknown",
       "existing_garage": false,
       "garage_size": null,
-      "electricity": "none",
-      "water": "none",
-      "sewer": "none",
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
       "no_hoa": "unknown",
       "road_access": "seller_claim",
       "flags": [],
@@ -24899,12 +24898,19 @@
           "date": "2026-09-13T22:25:02+00:00",
           "price": 5999.0,
           "source": "https://www.landcentury.com/land-for-sale/nevada/113-acres-for-sale-in-elko-nevada-24852"
+        },
+        {
+          "date": "2026-12-19T00:46:07+00:00",
+          "price": 4999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27626"
         }
       ],
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/nevada/113-acres-for-sale-in-elko-nevada-24852"
+        "https://www.landcentury.com/land-for-sale/nevada/113-acres-for-sale-in-elko-nevada-24852",
+        "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27626"
       ],
       "region": "Юго-запад",
       "screening_issue": null,
@@ -24943,16 +24949,16 @@
       ],
       "msp_straight_km": 1893,
       "score_parts": {
-        "Цена /25": 20,
+        "Цена /25": 22,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 0,
         "Сезон /10": 5,
         "Дорога /10": 5
       },
-      "score": 30,
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/16/6a08bf19d2deb-1778958105.jpg",
-      "photo_preserved_at": "2026-10-20T01:08:30+00:00",
+      "score": 32,
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b25c508182d1-1797637384.jpg",
+      "photo_preserved_at": "2026-12-19T00:46:07+00:00",
       "photo_history": [
         {
           "path": "assets/listings/b7483a02a956158b9fd1.jpg",
@@ -24960,7 +24966,8 @@
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/05/16/6a08bf19d2deb-1778958105.jpg",
           "date": "2026-09-13T23:05:59+00:00"
         }
-      ]
+      ],
+      "previous_price": 5999.0
     },
     {
       "price_currency": "USD",
@@ -86938,17 +86945,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T23:25:47+00:00",
-      "last_seen": "2026-10-29T01:01:16Z",
-      "last_verified": "2026-10-29T01:01:16Z",
+      "last_seen": "2026-12-19T00:48:41Z",
+      "last_verified": "2026-12-19T00:48:41Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25854",
-      "source_id": "25854",
+      "source_id": "27627",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/125-acres-for-sale-in-concho-arizona-25854",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27627",
       "title": "N3510",
       "address": "N3510",
       "city": "Concho",
@@ -86966,21 +86973,20 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-26T02:28:24.000000Z",
-      "source_published": "2026-08-13T03:25:05.000000Z",
-      "image_url": "assets/listings/e19abf05cfe7ba008f88.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/125-acres-for-sale-in-concho-arizona-25854",
+      "source_updated": "2026-12-18T23:58:11.000000Z",
+      "source_published": "2026-12-18T23:50:37.000000Z",
+      "image_url": "assets/listings/c1cf2373337f939cac48.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27627",
       "image_credit": "Seller / LandCentury",
       "parcel": "10733404",
-      "zoning": "Не указано",
-      "road_note": "Не подтверждён",
+      "zoning": "Agricultural",
+      "road_note": "Dirt Road",
       "utility_note": "Не подтверждены",
-      "taxes_note": null,
+      "taxes_note": "6.34",
       "source_categories": [
         "residential-buildable-land",
         "agricultural-and-farm-land",
         "owner-finance-deals",
-        "mobile-home-and-rv-land",
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
@@ -86992,7 +86998,7 @@
       "water": "unknown",
       "sewer": "unknown",
       "no_hoa": "seller_claim",
-      "road_access": "unknown",
+      "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
@@ -87005,14 +87011,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/13/6a7d395f4ac23-1786591583.jpg",
-      "photo_preserved_at": "2026-10-29T00:55:32+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b25c75647caa-1797637974.jpg",
+      "photo_preserved_at": "2026-12-19T00:46:07+00:00",
       "photo_history": [
         {
           "path": "assets/listings/e19abf05cfe7ba008f88.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arizona/125-acres-for-sale-in-concho-arizona-25854",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/08/13/6a7d395f4ac23-1786591583.jpg",
           "date": "2026-09-13T23:25:47+00:00"
+        },
+        {
+          "path": "assets/listings/c1cf2373337f939cac48.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27627",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b25c75647caa-1797637974.jpg",
+          "date": "2026-12-19T00:46:07+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -87062,7 +87074,8 @@
       "score": 30,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arizona/125-acres-for-sale-in-concho-arizona-25854"
+        "https://www.landcentury.com/land-for-sale/arizona/125-acres-for-sale-in-concho-arizona-25854",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27627"
       ]
     },
     {
@@ -145429,8 +145442,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-19T00:49:41+00:00",
-      "last_seen": "2026-12-08T00:52:09Z",
-      "last_verified": "2026-12-08T00:52:09Z",
+      "last_seen": "2026-12-19T00:48:46Z",
+      "last_verified": "2026-12-19T00:48:46Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -145439,9 +145452,9 @@
       ],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27181",
-      "source_id": "27473",
+      "source_id": "27621",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27621",
       "title": "39 N3528",
       "address": "39 N3528",
       "city": "Concho",
@@ -145459,10 +145472,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-07T15:11:42.000000Z",
-      "source_published": "2026-12-07T15:07:29.000000Z",
+      "source_updated": "2026-12-18T15:20:56.000000Z",
+      "source_published": "2026-12-18T15:14:40.000000Z",
       "image_url": "assets/listings/fe3f2c4c1a35f1b3fe27.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27621",
       "image_credit": "Seller / LandCentury",
       "parcel": "107-31-357",
       "zoning": "Agricultural",
@@ -145518,8 +145531,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/07/6b16cc35d9358-1796656181.jpg",
-      "photo_preserved_at": "2026-12-08T00:49:31+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b254e539870d-1797606995.jpg",
+      "photo_preserved_at": "2026-12-19T00:46:07+00:00",
       "photo_history": [
         {
           "path": "assets/listings/6f44fae6616d31b85b7b.jpg",
@@ -145605,7 +145618,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-acres-for-sale-in-concho-arizona-27312",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27387",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27457",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27473",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27621"
       ],
       "previous_price": 8250.0
     },
@@ -161824,6 +161838,264 @@
         "Дорога /10": 2
       },
       "score": 24
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-19T00:46:07+00:00",
+      "last_seen": "2026-12-19T00:48:44Z",
+      "last_verified": "2026-12-19T00:48:44Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27624",
+      "source_id": "27624",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27624",
+      "title": "31482 Sundown Drive",
+      "address": "31482 Sundown Drive",
+      "city": "Seligman",
+      "state": "AZ",
+      "county": "Yavapai",
+      "zip": "86337",
+      "kind": "land",
+      "price": 8900.0,
+      "known_fees": 0.0,
+      "total_known": 8900.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 2.02,
+      "lat": 35.317784,
+      "lng": -113.036318,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-18T19:12:00.000000Z",
+      "source_published": "2026-12-18T18:51:49.000000Z",
+      "image_url": "assets/listings/37f08edfe4f314bef097.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27624",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "30119475",
+      "zoning": "RS-3 - Residential and Services",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "$60",
+      "source_categories": [
+        "residential-buildable-land",
+        "agricultural-and-farm-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "The land features a balanced mixture of light tree cover and open ground, providing clear areas for an RV or establishing a",
+      "price_history": [
+        {
+          "date": "2026-12-19T00:46:07+00:00",
+          "price": 8900.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27624"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b2583c342cb3-1797620675.jpg",
+      "photo_preserved_at": "2026-12-19T00:46:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/37f08edfe4f314bef097.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27624",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b2583c342cb3-1797620675.jpg",
+          "date": "2026-12-19T00:46:07+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 209,
+          "drive_km_estimate": 261,
+          "drive_hours_estimate": 3.5,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 230,
+          "drive_km_estimate": 287,
+          "drive_hours_estimate": 3.8,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SAN",
+          "name": "San Diego International Airport",
+          "straight_km": 479,
+          "drive_km_estimate": 598,
+          "drive_hours_estimate": 8.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1985,
+      "score_parts": {
+        "Цена /25": 15,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 6
+      },
+      "score": 27
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-19T00:46:07+00:00",
+      "last_seen": "2026-12-19T00:48:47Z",
+      "last_verified": "2026-12-19T00:48:47Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27616",
+      "source_id": "27616",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27616",
+      "title": "NW 22nd Ter,",
+      "address": "NW 22nd Ter,",
+      "city": "Jasper",
+      "state": "FL",
+      "county": "Hamilton",
+      "zip": "32053",
+      "kind": "land",
+      "price": 7500.0,
+      "known_fees": 299.0,
+      "total_known": 7799.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.62,
+      "lat": 30.5075271,
+      "lng": -83.2372487,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-18T16:07:20.000000Z",
+      "source_published": "2026-12-18T02:43:48.000000Z",
+      "image_url": "assets/listings/c37dff1fda71a7253579.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27616",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "4572-000",
+      "zoning": "ESA-2 (Environmentally Sensitive Areas) – Coterminous with Future Land Use",
+      "road_note": "Dirt Road",
+      "utility_note": "Septic Needed, Well Needed",
+      "taxes_note": "63.33",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Упоминаются заболоченные земли; пригодность площадки требует проверки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "31 🏡 Perfect For ✅ Cabin ✅ Site-built home ✅ Manufactured home ✅ Mobile home ✅ Tiny home ✅ RV use (conditional)",
+      "price_history": [
+        {
+          "date": "2026-12-19T00:46:07+00:00",
+          "price": 7500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27616"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b249f62bef61-1797562210.jpg",
+      "photo_preserved_at": "2026-12-19T00:46:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/c37dff1fda71a7253579.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27616",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b249f62bef61-1797562210.jpg",
+          "date": "2026-12-19T00:46:07+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 297,
+          "drive_km_estimate": 371,
+          "drive_hours_estimate": 5.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 366,
+          "drive_km_estimate": 457,
+          "drive_hours_estimate": 6.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "CLT",
+          "name": "Charlotte Douglas International Airport",
+          "straight_km": 565,
+          "drive_km_estimate": 707,
+          "drive_hours_estimate": 9.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1821,
+      "score_parts": {
+        "Цена /25": 17,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 5
+      },
+      "score": 29
     }
   ]
 }
