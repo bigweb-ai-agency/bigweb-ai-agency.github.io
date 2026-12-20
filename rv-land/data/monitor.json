@@ -1,20 +1,11 @@
 {
   "schedule": "Ежедневно 00:37 UTC: 03:37 летом / 02:37 зимой по Вильнюсу. GitHub Actions может запускаться с задержкой.",
-  "last_run": "2026-12-19T00:46:07+00:00",
+  "last_run": "2026-12-20T00:46:52+00:00",
   "status": "partial",
-  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/50420437269",
-  "summary": "2 новых; 2 изменений цены/статуса/фото; 22 страниц проверено; ошибок 60.",
+  "run_url": "https://github.com/bigweb-ai-agency/bigweb-ai-agency.github.io/actions/runs/50561171091",
+  "summary": "1 новых; 8 изменений цены/статуса/фото; 27 страниц проверено; ошибок 59.",
   "scope": "LandCentury: новые страницы всех 50 штатов и ротация старых записей. LandSearch и старые MLS — отдельная исследовательская проверка, не автоматический live-статус.",
   "events": [
-    {
-      "date": "2026-09-28T01:19:20+00:00",
-      "status": "partial",
-      "scanned_pages": 115,
-      "read_details": 111,
-      "added": 1,
-      "changed": 0,
-      "errors": 9
-    },
     {
       "date": "2026-09-29T01:16:11+00:00",
       "status": "partial",
@@ -815,6 +806,15 @@
       "added": 2,
       "changed": 2,
       "errors": 60
+    },
+    {
+      "date": "2026-12-20T00:46:52+00:00",
+      "status": "partial",
+      "scanned_pages": 109,
+      "read_details": 27,
+      "added": 1,
+      "changed": 8,
+      "errors": 59
     }
   ],
   "source_errors": [
@@ -901,6 +901,12 @@
   ],
   "rejected": [
     {
+      "url": "https://www.landcentury.com/land-for-sale/california/10-acres-for-sale-in-lucerne-valley-california-27645",
+      "reason": "vehicle_access_problem",
+      "price": 12000.0,
+      "state": "CA"
+    },
+    {
       "url": "https://www.landcentury.com/land-for-sale/california/0-24-acres-for-sale-in-california-city-california-27609",
       "reason": "coordinates_outside_us",
       "price": 4900.0,
@@ -973,12 +979,6 @@
       "state": "OR"
     },
     {
-      "url": "https://www.landcentury.com/land-for-sale/california/40-acres-for-sale-in-newberry-springs-ca-26184",
-      "reason": "vehicle_access_problem",
-      "price": 13500.0,
-      "state": "CA"
-    },
-    {
       "url": "https://www.landcentury.com/land-for-sale/utah/111-acres-for-sale-in-beryl-utah-25317",
       "reason": "coordinates_outside_us",
       "price": 4497.0,
@@ -1004,8 +1004,8 @@
     }
   ],
   "photo_preservation": {
-    "saved": 5,
     "missing": 1,
-    "cached": 1227
+    "saved": 10,
+    "cached": 1223
   }
 }

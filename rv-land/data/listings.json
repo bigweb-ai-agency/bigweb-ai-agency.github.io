@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T00:46:07+00:00",
+  "updated_at": "2026-12-20T00:46:52+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -10174,17 +10174,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-16T01:11:04Z",
-      "last_verified": "2026-10-16T01:11:04Z",
+      "last_seen": "2026-12-20T00:49:47Z",
+      "last_verified": "2026-12-20T00:49:47Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25545",
-      "source_id": "25545",
+      "source_id": "27628",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/california/236-acres-for-sale-in-california-city-california-25545",
+      "url": "https://www.landcentury.com/land-for-sale/california/2-36-acres-for-sale-in-california-city-california-27628",
       "title": "Electra Dr",
       "address": "Electra Dr",
       "city": "California City",
@@ -10202,10 +10202,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-22T22:03:37.000000Z",
-      "source_published": "2026-07-16T20:03:20.000000Z",
-      "image_url": "assets/listings/d61f6054d79063981f78.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/california/236-acres-for-sale-in-california-city-california-25545",
+      "source_updated": "2026-12-19T13:20:13.000000Z",
+      "source_published": "2026-12-19T13:20:13.000000Z",
+      "image_url": "assets/listings/0df68bfdf4894f8de094.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/california/2-36-acres-for-sale-in-california-city-california-27628",
       "image_credit": "Seller / LandCentury",
       "parcel": "268-022-02-00-8",
       "zoning": "Residential",
@@ -10214,7 +10214,8 @@
       "taxes_note": "22.95",
       "source_categories": [
         "residential-buildable-land",
-        "agricultural-and-farm-land"
+        "owner-finance-deals",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -10238,6 +10239,7 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
+        "https://www.landcentury.com/land-for-sale/california/2-36-acres-for-sale-in-california-city-california-27628",
         "https://www.landcentury.com/land-for-sale/california/236-acres-for-sale-in-california-city-california-25545"
       ],
       "region": "Тихоокеанский",
@@ -10285,14 +10287,20 @@
         "Дорога /10": 8
       },
       "score": 36,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89fbd9e6d7a-1787427801.jpg",
-      "photo_preserved_at": "2026-10-16T01:05:28+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26857bc96f6-1797686651.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/d61f6054d79063981f78.jpg",
           "source": "https://www.landcentury.com/land-for-sale/california/236-acres-for-sale-in-california-city-california-25545",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89fbd9e6d7a-1787427801.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/0df68bfdf4894f8de094.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/california/2-36-acres-for-sale-in-california-city-california-27628",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26857bc96f6-1797686651.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -10300,17 +10308,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-09T01:25:40Z",
-      "last_verified": "2026-10-09T01:25:40Z",
+      "last_seen": "2026-12-20T00:49:35Z",
+      "last_verified": "2026-12-20T00:49:35Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25489",
-      "source_id": "25489",
+      "source_id": "27648",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/california/235-acres-for-sale-in-california-city-california-25489",
+      "url": "https://www.landcentury.com/land-for-sale/california/2-35-acres-for-sale-in-california-city-california-27648",
       "title": "Eileen Blvd",
       "address": "Eileen Blvd",
       "city": "California City",
@@ -10328,10 +10336,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-22T19:56:26.000000Z",
-      "source_published": "2026-07-13T14:23:17.000000Z",
-      "image_url": "assets/listings/656d20c7af34a531686d.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/california/235-acres-for-sale-in-california-city-california-25489",
+      "source_updated": "2026-12-19T13:20:26.000000Z",
+      "source_published": "2026-12-19T13:20:26.000000Z",
+      "image_url": "assets/listings/a39952c751e47c940993.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/california/2-35-acres-for-sale-in-california-city-california-27648",
       "image_credit": "Seller / LandCentury",
       "parcel": "275-161-01-00-1",
       "zoning": "Residential",
@@ -10340,7 +10348,7 @@
       "taxes_note": "24.16",
       "source_categories": [
         "residential-buildable-land",
-        "agricultural-and-farm-land"
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -10366,6 +10374,7 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
+        "https://www.landcentury.com/land-for-sale/california/2-35-acres-for-sale-in-california-city-california-27648",
         "https://www.landcentury.com/land-for-sale/california/235-acres-for-sale-in-california-city-california-25489"
       ],
       "region": "Тихоокеанский",
@@ -10413,14 +10422,20 @@
         "Дорога /10": 8
       },
       "score": 37,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89fc6960ab7-1787427945.jpg",
-      "photo_preserved_at": "2026-10-09T01:21:02+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b2685e85f2e2-1797686760.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/656d20c7af34a531686d.jpg",
           "source": "https://www.landcentury.com/land-for-sale/california/235-acres-for-sale-in-california-city-california-25489",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89fc6960ab7-1787427945.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/a39952c751e47c940993.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/california/2-35-acres-for-sale-in-california-city-california-27648",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b2685e85f2e2-1797686760.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ],
       "verification_history": [
@@ -10847,17 +10862,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-09T01:25:47Z",
-      "last_verified": "2026-10-09T01:25:47Z",
+      "last_seen": "2026-12-20T00:49:41Z",
+      "last_verified": "2026-12-20T00:49:41Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25585",
-      "source_id": "25585",
+      "source_id": "27641",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/california/125-acres-for-sale-in-california-city-california-25585",
+      "url": "https://www.landcentury.com/land-for-sale/california/1-25-acres-for-sale-in-california-city-california-27641",
       "title": "Unknown Road",
       "address": "Unknown Road",
       "city": "California City",
@@ -10875,10 +10890,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-22T15:06:30.000000Z",
-      "source_published": "2026-07-21T17:31:14.000000Z",
-      "image_url": "assets/listings/fbcee3e1f7244c9f43c6.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/california/125-acres-for-sale-in-california-city-california-25585",
+      "source_updated": "2026-12-19T13:20:23.000000Z",
+      "source_published": "2026-12-19T13:20:23.000000Z",
+      "image_url": "assets/listings/314ad76df53214ad441b.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/california/1-25-acres-for-sale-in-california-city-california-27641",
       "image_credit": "Seller / LandCentury",
       "parcel": "228-321-31-00-1",
       "zoning": "Residential",
@@ -10887,7 +10902,7 @@
       "taxes_note": "10.00",
       "source_categories": [
         "residential-buildable-land",
-        "agricultural-and-farm-land"
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -10900,7 +10915,7 @@
       "no_hoa": "seller_claim",
       "road_access": "seller_claim",
       "flags": [
-        "В источнике есть указание на затопление: проверить FEMA и отметку площадки.",
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
       "evidence_quote": null,
@@ -10914,6 +10929,7 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
+        "https://www.landcentury.com/land-for-sale/california/1-25-acres-for-sale-in-california-city-california-27641",
         "https://www.landcentury.com/land-for-sale/california/125-acres-for-sale-in-california-city-california-25585"
       ],
       "region": "Тихоокеанский",
@@ -10961,14 +10977,20 @@
         "Дорога /10": 8
       },
       "score": 39,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89ba365caaf-1787410998.jpg",
-      "photo_preserved_at": "2026-10-09T01:21:02+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b268646014c2-1797686854.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/fbcee3e1f7244c9f43c6.jpg",
           "source": "https://www.landcentury.com/land-for-sale/california/125-acres-for-sale-in-california-city-california-25585",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89ba365caaf-1787410998.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/314ad76df53214ad441b.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/california/1-25-acres-for-sale-in-california-city-california-27641",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b268646014c2-1797686854.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -30006,17 +30028,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-11T02:27:27Z",
-      "last_verified": "2026-10-11T02:27:27Z",
+      "last_seen": "2026-12-20T00:49:43Z",
+      "last_verified": "2026-12-20T00:49:43Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25708",
-      "source_id": "25708",
+      "source_id": "27642",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-25708",
+      "url": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-27642",
       "title": "Dry Creek Rd",
       "address": "Dry Creek Rd",
       "city": "Jordan Valley",
@@ -30034,10 +30056,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-10T22:37:05.000000Z",
-      "source_published": "2026-07-30T03:29:04.000000Z",
-      "image_url": "assets/listings/ddbd1b1acb6425d31ac9.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-25708",
+      "source_updated": "2026-12-19T13:20:23.000000Z",
+      "source_published": "2026-12-19T13:20:23.000000Z",
+      "image_url": "assets/listings/44db68f42e3feffd0704.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-27642",
       "image_credit": "Seller / LandCentury",
       "parcel": "32S41E3100300",
       "zoning": "Agricultural",
@@ -30046,7 +30068,8 @@
       "taxes_note": "6.33",
       "source_categories": [
         "agricultural-and-farm-land",
-        "recreational-and-hunting-land"
+        "recreational-and-hunting-land",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -30072,7 +30095,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-25708"
+        "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-25708",
+        "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-27642"
       ],
       "region": "Тихоокеанский",
       "screening_issue": null,
@@ -30119,14 +30143,20 @@
         "Дорога /10": 2
       },
       "score": 23,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89d67a9c094-1787418234.jpg",
-      "photo_preserved_at": "2026-10-11T02:22:22+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26854e6a332-1797686606.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/ddbd1b1acb6425d31ac9.jpg",
           "source": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-25708",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89d67a9c094-1787418234.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/44db68f42e3feffd0704.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/oregon/10-acres-for-sale-in-jordan-valley-oregon-27642",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26854e6a332-1797686606.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -34017,8 +34047,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-11T02:27:57Z",
-      "last_verified": "2026-10-11T02:27:57Z",
+      "last_seen": "2026-12-20T00:50:57Z",
+      "last_verified": "2026-12-20T00:50:57Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -34045,9 +34075,9 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-03T03:09:25.000000Z",
+      "source_updated": "2026-12-19T13:20:22.000000Z",
       "source_published": "2026-08-13T19:41:45.000000Z",
-      "image_url": "assets/listings/b32f0462120f4a355b8a.jpg",
+      "image_url": "assets/listings/2eb298a676671fab57b1.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/texas/10-acres-for-sale-in-scotts-crossing-texas-25870",
       "image_credit": "Seller / LandCentury",
       "parcel": "105657",
@@ -34056,8 +34086,8 @@
       "utility_note": "Please, contract county",
       "taxes_note": "75.00",
       "source_categories": [
-        "agricultural-and-farm-land",
-        "recreational-and-hunting-land"
+        "recreational-and-hunting-land",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -34130,14 +34160,20 @@
         "Дорога /10": 0
       },
       "score": 30,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/26/6a8f246cc20ad-1787765868.jpg",
-      "photo_preserved_at": "2026-10-11T02:22:22+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/12/6b1d2facbe962-1797074860.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/b32f0462120f4a355b8a.jpg",
           "source": "https://www.landcentury.com/land-for-sale/texas/10-acres-for-sale-in-scotts-crossing-texas-25870",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/26/6a8f246cc20ad-1787765868.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/2eb298a676671fab57b1.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/texas/10-acres-for-sale-in-scotts-crossing-texas-25870",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/12/6b1d2facbe962-1797074860.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -36015,17 +36051,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-12T01:33:03Z",
-      "last_verified": "2026-10-12T01:33:03Z",
+      "last_seen": "2026-12-20T00:49:46Z",
+      "last_verified": "2026-12-20T00:49:46Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25244",
-      "source_id": "25244",
+      "source_id": "27632",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-25244",
+      "url": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-27632",
       "title": "Near Little Pigeon Road",
       "address": "Near Little Pigeon Road",
       "city": "Grouse Creek",
@@ -36043,10 +36079,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-02T00:00:03.000000Z",
-      "source_published": "2026-06-22T14:49:34.000000Z",
-      "image_url": "assets/listings/a3dcc976613d189459c8.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-25244",
+      "source_updated": "2026-12-19T13:20:18.000000Z",
+      "source_published": "2026-12-19T13:20:18.000000Z",
+      "image_url": "assets/listings/8225327d4984f67de81c.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-27632",
       "image_credit": "Seller / LandCentury",
       "parcel": "01-055-0017",
       "zoning": "Recreational",
@@ -36054,8 +36090,8 @@
       "utility_note": "No utilities",
       "taxes_note": "21.32",
       "source_categories": [
-        "agricultural-and-farm-land",
-        "recreational-and-hunting-land"
+        "recreational-and-hunting-land",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -36081,7 +36117,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-25244"
+        "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-25244",
+        "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-27632"
       ],
       "region": "Горный",
       "screening_issue": null,
@@ -36128,14 +36165,20 @@
         "Дорога /10": 7
       },
       "score": 27,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89122f54735-1787367983.jpg",
-      "photo_preserved_at": "2026-10-12T01:27:42+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26858cf14ee-1797686668.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/a3dcc976613d189459c8.jpg",
           "source": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-25244",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89122f54735-1787367983.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/8225327d4984f67de81c.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/utah/20-acres-for-sale-in-grouse-creek-utah-27632",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26858cf14ee-1797686668.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -36143,17 +36186,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-12T01:33:05Z",
-      "last_verified": "2026-10-12T01:33:05Z",
+      "last_seen": "2026-12-20T00:49:44Z",
+      "last_verified": "2026-12-20T00:49:44Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25243",
-      "source_id": "25243",
+      "source_id": "27634",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25243",
+      "url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27634",
       "title": "Near Little Pigeon Road",
       "address": "Near Little Pigeon Road",
       "city": "Lucin",
@@ -36171,10 +36214,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-02T00:00:03.000000Z",
-      "source_published": "2026-06-22T14:07:25.000000Z",
-      "image_url": "assets/listings/a3dcc976613d189459c8.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25243",
+      "source_updated": "2026-12-19T13:20:19.000000Z",
+      "source_published": "2026-12-19T13:20:19.000000Z",
+      "image_url": "assets/listings/8225327d4984f67de81c.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27634",
       "image_credit": "Seller / LandCentury",
       "parcel": "01-055-0012",
       "zoning": "Recreational",
@@ -36182,8 +36225,8 @@
       "utility_note": "No utilities",
       "taxes_note": "42.64",
       "source_categories": [
-        "agricultural-and-farm-land",
-        "recreational-and-hunting-land"
+        "recreational-and-hunting-land",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -36209,7 +36252,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25243"
+        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25243",
+        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27634"
       ],
       "region": "Горный",
       "screening_issue": null,
@@ -36256,14 +36300,20 @@
         "Дорога /10": 7
       },
       "score": 15,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a891458d3572-1787368536.jpg",
-      "photo_preserved_at": "2026-10-12T01:27:42+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b268532d2baf-1797686578.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/a3dcc976613d189459c8.jpg",
           "source": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25243",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a891458d3572-1787368536.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/8225327d4984f67de81c.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27634",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b268532d2baf-1797686578.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -36271,17 +36321,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-10-12T01:33:06Z",
-      "last_verified": "2026-10-12T01:33:06Z",
+      "last_seen": "2026-12-20T00:49:40Z",
+      "last_verified": "2026-12-20T00:49:40Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25242",
-      "source_id": "25242",
+      "source_id": "27644",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25242",
+      "url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27644",
       "title": "Grouse Creek",
       "address": "Grouse Creek",
       "city": "Lucin",
@@ -36299,10 +36349,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-08-23T00:22:00.000000Z",
-      "source_published": "2026-06-22T13:48:57.000000Z",
-      "image_url": "assets/listings/f8b4806a05ccae1db77f.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25242",
+      "source_updated": "2026-12-19T13:20:24.000000Z",
+      "source_published": "2026-12-19T13:20:24.000000Z",
+      "image_url": "assets/listings/aec9ff7b467a94a69578.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27644",
       "image_credit": "Seller / LandCentury",
       "parcel": "01-055-0010",
       "zoning": "Recreational",
@@ -36310,8 +36360,8 @@
       "utility_note": "No utilities",
       "taxes_note": "42.46",
       "source_categories": [
-        "agricultural-and-farm-land",
-        "recreational-and-hunting-land"
+        "recreational-and-hunting-land",
+        "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
@@ -36337,7 +36387,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25242"
+        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25242",
+        "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27644"
       ],
       "region": "Горный",
       "screening_issue": null,
@@ -36384,14 +36435,20 @@
         "Дорога /10": 7
       },
       "score": 15,
-      "image_remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89f8c850235-1787427016.jpg",
-      "photo_preserved_at": "2026-10-12T01:27:42+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26866d29df5-1797686893.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/f8b4806a05ccae1db77f.jpg",
           "source": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-25242",
           "remote_url": "https://storage.portalstation.com/uploads/2026/08/22/6a89f8c850235-1787427016.jpg",
           "date": "2026-09-13T23:05:59+00:00"
+        },
+        {
+          "path": "assets/listings/aec9ff7b467a94a69578.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/utah/40-acres-for-sale-in-lucin-utah-27644",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26866d29df5-1797686893.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
         }
       ]
     },
@@ -146633,8 +146690,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-20T00:49:35+00:00",
-      "last_seen": "2026-12-12T01:01:02Z",
-      "last_verified": "2026-12-12T01:01:02Z",
+      "last_seen": "2026-12-20T00:49:34Z",
+      "last_verified": "2026-12-20T00:49:34Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -146643,9 +146700,9 @@
       ],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27200",
-      "source_id": "27532",
+      "source_id": "27650",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27650",
       "title": "36 N7912",
       "address": "36 N7912",
       "city": "Petrified Forest National Park",
@@ -146663,10 +146720,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-11T15:09:41.000000Z",
-      "source_published": "2026-12-11T15:06:15.000000Z",
+      "source_updated": "2026-12-19T15:16:29.000000Z",
+      "source_published": "2026-12-19T15:11:25.000000Z",
       "image_url": "assets/listings/3617d3661b53165519c6.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27650",
       "image_credit": "Seller / LandCentury",
       "parcel": "211-34-117",
       "zoning": "Agricultural",
@@ -146706,8 +146763,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/11/6b1c11bd28d94-1797001661.jpg",
-      "photo_preserved_at": "2026-12-12T00:58:28+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b269ef002931-1797693168.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
       "photo_history": [
         {
           "path": "assets/listings/f3eb967efd8bd03cb770.jpg",
@@ -146792,7 +146849,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-16-acres-for-sale-in-petrified-forest-national-park-arizona-27200",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27390",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27459",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27532",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27650"
       ],
       "previous_price": 4725.0
     },
@@ -162096,6 +162154,131 @@
         "Дорога /10": 5
       },
       "score": 29
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-20T00:46:52+00:00",
+      "last_seen": "2026-12-20T00:49:38Z",
+      "last_verified": "2026-12-20T00:49:38Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27646",
+      "source_id": "27646",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/texas/20-acres-for-sale-in-mile-high-texas-27646",
+      "title": "Near Van Horn",
+      "address": "Near Van Horn",
+      "city": "Mile High",
+      "state": "TX",
+      "county": "Hudspeth",
+      "zip": "79855",
+      "kind": "land",
+      "price": 7500.0,
+      "known_fees": 0.0,
+      "total_known": 7500.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 20.0,
+      "lat": 30.8746,
+      "lng": -104.9801,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-19T13:20:25.000000Z",
+      "source_published": "2026-12-19T13:20:25.000000Z",
+      "image_url": "assets/listings/2eb298a676671fab57b1.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/texas/20-acres-for-sale-in-mile-high-texas-27646",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "68821",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "Please, contract county",
+      "taxes_note": "150.00",
+      "source_categories": [
+        "recreational-and-hunting-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "📌 Legal Description • E2 of the NW4 of the SE4 of Section 9, Block 67, TSP 10, T&PRR Survey, Hudspeth County,",
+      "price_history": [
+        {
+          "date": "2026-12-20T00:46:52+00:00",
+          "price": 7500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/texas/20-acres-for-sale-in-mile-high-texas-27646"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26858570a53-1797686661.jpg",
+      "photo_preserved_at": "2026-12-20T00:46:52+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/2eb298a676671fab57b1.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/texas/20-acres-for-sale-in-mile-high-texas-27646",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/19/6b26858570a53-1797686661.jpg",
+          "date": "2026-12-20T00:46:52+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли на западе, обычно далеко от DFW/IAH. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 720,
+          "drive_km_estimate": 900,
+          "drive_hours_estimate": 12.0,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "straight_km": 783,
+          "drive_km_estimate": 978,
+          "drive_hours_estimate": 13.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "IAH",
+          "name": "George Bush Intercontinental Airport",
+          "straight_km": 929,
+          "drive_km_estimate": 1161,
+          "drive_hours_estimate": 15.5,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1864,
+      "score_parts": {
+        "Цена /25": 18,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 0
+      },
+      "score": 25
     }
   ]
 }
