@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:46:52+00:00",
+  "updated_at": "2026-12-21T00:57:01+00:00",
   "states": [
     {
       "code": "AL",
@@ -53,8 +53,8 @@
         "PHX"
       ],
       "analysis": "Много дешёвой земли. Пустынная жара, отсутствие воды и электричества; север штата холодный. Ремонт в Mohave требует отдельной проверки правил.",
-      "total": 171,
-      "photo_candidates": 158,
+      "total": 172,
+      "photo_candidates": 159,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -74,8 +74,8 @@
         "STL"
       ],
       "analysis": "Один из полезных рынков земли в бюджете. Осторожно с курортными subdivision, POA, оврагами и обещанием RV без документов.",
-      "total": 81,
-      "photo_candidates": 74,
+      "total": 83,
+      "photo_candidates": 76,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -178,8 +178,8 @@
         "MCO"
       ],
       "analysis": "Дешёвый перелёт и мягкая зима. Многие лоты без подъезда/коммуникаций, wetland, HOA или ураганный риск; летняя работа жаркая.",
-      "total": 75,
-      "photo_candidates": 66,
+      "total": 77,
+      "photo_candidates": 68,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -260,8 +260,8 @@
         "STL"
       ],
       "analysis": "Полезный рынок небольших зданий, гаражей и городских лотов. ORD удобен из Европы; зима, налоги, обязанности по аварийным домам.",
-      "total": 22,
-      "photo_candidates": 15,
+      "total": 23,
+      "photo_candidates": 16,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -890,8 +890,8 @@
         "IAH"
       ],
       "analysis": "Много дешёвой земли на западе, обычно далеко от DFW/IAH. Жара, вода, электричество и подъезд определяют полную стоимость.",
-      "total": 66,
-      "photo_candidates": 63,
+      "total": 67,
+      "photo_candidates": 64,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
