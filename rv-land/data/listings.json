@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T00:57:01+00:00",
+  "updated_at": "2026-12-22T00:47:51+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -90248,8 +90248,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-15T01:10:36+00:00",
-      "last_seen": "2026-10-19T01:18:03Z",
-      "last_verified": "2026-10-19T01:18:03Z",
+      "last_seen": "2026-12-22T00:51:59Z",
+      "last_verified": "2026-12-22T00:51:59Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -90276,7 +90276,7 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-14T22:54:18.000000Z",
+      "source_updated": "2026-11-17T22:13:58.000000Z",
       "source_published": "2026-09-14T22:50:33.000000Z",
       "image_url": "assets/listings/50075910f7e791a276ce.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/texas/046-acres-for-sale-in-el-paso-texas-26247",
@@ -90313,7 +90313,7 @@
       ],
       "status_history": [],
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/09/14/6aa87abc4c976-1789426364.jpg",
-      "photo_preserved_at": "2026-10-19T01:13:11+00:00",
+      "photo_preserved_at": "2026-12-22T00:47:51+00:00",
       "photo_history": [
         {
           "path": "assets/listings/50075910f7e791a276ce.jpg",
@@ -111168,8 +111168,8 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-10-19T01:13:11+00:00",
-      "last_seen": "2026-10-19T01:16:00Z",
-      "last_verified": "2026-10-19T01:16:00Z",
+      "last_seen": "2026-12-22T00:51:57Z",
+      "last_verified": "2026-12-22T00:51:57Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
@@ -111196,7 +111196,7 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-18T04:05:02.000000Z",
+      "source_updated": "2026-11-05T16:32:45.000000Z",
       "source_published": "2026-10-18T03:59:54.000000Z",
       "image_url": "assets/listings/f45c4f53de467dc9915a.jpg",
       "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/104-acres-for-sale-in-concho-arizona-26621",
@@ -111234,7 +111234,7 @@
       ],
       "status_history": [],
       "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/18/6ad44558b1ace-1792296280.jpg",
-      "photo_preserved_at": "2026-10-19T01:13:11+00:00",
+      "photo_preserved_at": "2026-12-22T00:47:51+00:00",
       "photo_history": [
         {
           "path": "assets/listings/f45c4f53de467dc9915a.jpg",
@@ -111287,7 +111287,11 @@
         "Сезон /10": 6,
         "Дорога /10": 6
       },
-      "score": 30
+      "score": 30,
+      "legacy": false,
+      "alternate_urls": [
+        "https://www.landcentury.com/land-for-sale/arizona/104-acres-for-sale-in-concho-arizona-26621"
+      ]
     },
     {
       "price_currency": "USD",
@@ -163209,6 +163213,260 @@
         "Дорога /10": 5
       },
       "score": 32
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-22T00:47:51+00:00",
+      "last_seen": "2026-12-22T00:50:22Z",
+      "last_verified": "2026-12-22T00:50:22Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27663",
+      "source_id": "27663",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/0-688-acres-for-sale-in-keystone-heights-florida-27663",
+      "title": "7124 Smith St",
+      "address": "7124 Smith St",
+      "city": "Keystone Heights",
+      "state": "FL",
+      "county": "Clay",
+      "zip": "32656",
+      "kind": "land",
+      "price": 9800.0,
+      "known_fees": 299.0,
+      "total_known": 10099.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.688,
+      "lat": 29.7910927,
+      "lng": -82.0077451,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-21T19:34:46.000000Z",
+      "source_published": "2026-12-21T19:34:46.000000Z",
+      "image_url": "assets/listings/f4c5174acc6c332c725e.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/0-688-acres-for-sale-in-keystone-heights-florida-27663",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "16-08-23-004502-000-00",
+      "zoning": "RB / RF (Single-Family Residential / Rural Fringe) – Builds under RA Zoning Regulations",
+      "road_note": "Dirt Road",
+      "utility_note": "Well Needed, Septic Needed",
+      "taxes_note": "102.75",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_claim",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Упоминаются заболоченные земли; пригодность площадки требует проверки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "00 Keystone Heights/South Clay Mobility Fee (June 2026) Price: $9,800 cash 🏡 Perfect For ✅ Building a single-family site-built home ✅ Building",
+      "price_history": [
+        {
+          "date": "2026-12-22T00:47:51+00:00",
+          "price": 9800.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-688-acres-for-sale-in-keystone-heights-florida-27663"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/21/6b2980fe09ba5-1797882110.jpg",
+      "photo_preserved_at": "2026-12-22T00:47:51+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/f4c5174acc6c332c725e.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-688-acres-for-sale-in-keystone-heights-florida-27663",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/21/6b2980fe09ba5-1797882110.jpg",
+          "date": "2026-12-22T00:47:51+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 166,
+          "drive_km_estimate": 207,
+          "drive_hours_estimate": 2.8,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MIA",
+          "name": "Miami International Airport",
+          "straight_km": 475,
+          "drive_km_estimate": 594,
+          "drive_hours_estimate": 7.9,
+          "flight_min_eur": 494,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 485,
+          "drive_km_estimate": 606,
+          "drive_hours_estimate": 8.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1945,
+      "score_parts": {
+        "Цена /25": 13,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 7
+      },
+      "score": 27
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-22T00:47:51+00:00",
+      "last_seen": "2026-12-22T00:50:25Z",
+      "last_verified": "2026-12-22T00:50:25Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27615",
+      "source_id": "27615",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27615",
+      "title": "133 Rhine Street",
+      "address": "133 Rhine Street",
+      "city": "Interlachen",
+      "state": "FL",
+      "county": "Putnam",
+      "zip": "32148",
+      "kind": "land",
+      "price": 8650.0,
+      "known_fees": 250.0,
+      "total_known": 8900.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.23,
+      "lat": 29.61502,
+      "lng": -81.94834,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-22T00:00:16.000000Z",
+      "source_published": "2026-12-17T21:57:56.000000Z",
+      "image_url": "assets/listings/a7de895f975d661cdd2a.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27615",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "24-10-23-4074-0600-0180",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "City utilities available",
+      "taxes_note": "66.24",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "available",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "Gainesville is approximately 33 minutes away, giving you access to additional shopping and services.",
+      "price_history": [
+        {
+          "date": "2026-12-22T00:47:51+00:00",
+          "price": 8650.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27615"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b2552cb9906f-1797608139.jpg",
+      "photo_preserved_at": "2026-12-22T00:47:51+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/a7de895f975d661cdd2a.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/land-for-sale-27615",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/18/6b2552cb9906f-1797608139.jpg",
+          "date": "2026-12-22T00:47:51+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 146,
+          "drive_km_estimate": 182,
+          "drive_hours_estimate": 2.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "MIA",
+          "name": "Miami International Airport",
+          "straight_km": 455,
+          "drive_km_estimate": 569,
+          "drive_hours_estimate": 7.6,
+          "flight_min_eur": 494,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 505,
+          "drive_km_estimate": 631,
+          "drive_hours_estimate": 8.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1965,
+      "score_parts": {
+        "Цена /25": 15,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 7,
+        "Дорога /10": 8
+      },
+      "score": 31
     }
   ]
 }
