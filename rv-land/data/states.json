@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:47:51+00:00",
+  "updated_at": "2026-12-23T00:48:38+00:00",
   "states": [
     {
       "code": "AL",
@@ -53,8 +53,8 @@
         "PHX"
       ],
       "analysis": "Много дешёвой земли. Пустынная жара, отсутствие воды и электричества; север штата холодный. Ремонт в Mohave требует отдельной проверки правил.",
-      "total": 172,
-      "photo_candidates": 159,
+      "total": 173,
+      "photo_candidates": 160,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -178,8 +178,8 @@
         "MCO"
       ],
       "analysis": "Дешёвый перелёт и мягкая зима. Многие лоты без подъезда/коммуникаций, wetland, HOA или ураганный риск; летняя работа жаркая.",
-      "total": 79,
-      "photo_candidates": 70,
+      "total": 81,
+      "photo_candidates": 72,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -638,8 +638,8 @@
         "PHX"
       ],
       "analysis": "Много доступной земли, однако высота и мороз неоднородны. Без дороги, электричества и ясного RV zoning база теряет смысл.",
-      "total": 43,
-      "photo_candidates": 42,
+      "total": 44,
+      "photo_candidates": 43,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
