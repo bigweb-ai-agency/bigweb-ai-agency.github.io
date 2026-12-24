@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:48:38+00:00",
+  "updated_at": "2026-12-24T00:48:17+00:00",
   "states": [
     {
       "code": "AL",
@@ -786,8 +786,8 @@
         "IAD"
       ],
       "analysis": "Хорошие EU-шлюзы и городские лоты. Проверять township zoning, гараж как самостоятельное использование и обязанности по аварийному зданию.",
-      "total": 22,
-      "photo_candidates": 22,
+      "total": 23,
+      "photo_candidates": 23,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -890,8 +890,8 @@
         "IAH"
       ],
       "analysis": "Много дешёвой земли на западе, обычно далеко от DFW/IAH. Жара, вода, электричество и подъезд определяют полную стоимость.",
-      "total": 67,
-      "photo_candidates": 64,
+      "total": 68,
+      "photo_candidates": 65,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [

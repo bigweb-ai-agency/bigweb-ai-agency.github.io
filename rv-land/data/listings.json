@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T00:48:38+00:00",
+  "updated_at": "2026-12-24T00:48:17+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -6921,17 +6921,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T22:25:02+00:00",
-      "last_seen": "2026-11-02T00:55:24Z",
-      "last_verified": "2026-11-02T00:55:24Z",
+      "last_seen": "2026-12-24T00:50:47Z",
+      "last_verified": "2026-12-24T00:50:47Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26224",
-      "source_id": "26224",
+      "source_id": "27744",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arkansas/061-acres-for-sale-in-horseshoe-bend-arkansas-26224",
+      "url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27744",
       "title": "2910 Crescent Drive",
       "address": "2910 Crescent Drive",
       "city": "Horseshoe Bend",
@@ -6949,10 +6949,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-09-13T16:55:16.000000Z",
-      "source_published": "2026-09-13T16:51:58.000000Z",
+      "source_updated": "2026-12-23T18:19:12.000000Z",
+      "source_published": "2026-12-23T18:10:54.000000Z",
       "image_url": "assets/listings/8d809fe10b60544bc1c4.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/061-acres-for-sale-in-horseshoe-bend-arkansas-26224",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27744",
       "image_credit": "Seller / LandCentury",
       "parcel": "800-11220-000",
       "zoning": "Residential",
@@ -6988,7 +6988,8 @@
       "status_history": [],
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/arkansas/061-acres-for-sale-in-horseshoe-bend-arkansas-26224"
+        "https://www.landcentury.com/land-for-sale/arkansas/061-acres-for-sale-in-horseshoe-bend-arkansas-26224",
+        "https://www.landcentury.com/land-for-sale/arkansas/land-for-sale-27744"
       ],
       "region": "Юг",
       "screening_issue": null,
@@ -7035,8 +7036,8 @@
         "Дорога /10": 5
       },
       "score": 27,
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/09/13/6aa6d4db0bde8-1789318363.jpg",
-      "photo_preserved_at": "2026-11-02T00:49:57+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c0ef9652df-1798049529.jpg",
+      "photo_preserved_at": "2026-12-24T00:48:17+00:00",
       "photo_history": [
         {
           "path": "assets/listings/8d809fe10b60544bc1c4.jpg",
@@ -87152,17 +87153,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-09-13T23:25:47+00:00",
-      "last_seen": "2026-12-01T01:11:29Z",
-      "last_verified": "2026-12-01T01:11:29Z",
+      "last_seen": "2026-12-24T00:50:45Z",
+      "last_verified": "2026-12-24T00:50:45Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-25848",
-      "source_id": "27383",
+      "source_id": "27745",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27383",
+      "url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27745",
       "title": "Galena Drive",
       "address": "Galena Drive",
       "city": "Alamosa",
@@ -87180,10 +87181,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-30T14:13:22.000000Z",
-      "source_published": "2026-11-30T14:07:50.000000Z",
+      "source_updated": "2026-12-23T18:47:57.000000Z",
+      "source_published": "2026-12-23T18:43:05.000000Z",
       "image_url": "assets/listings/ab9fe2a0e5da46eae20d.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27383",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27745",
       "image_credit": "Seller / LandCentury",
       "parcel": "541710208007",
       "zoning": "Rural",
@@ -87219,8 +87220,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/30/6b0d83d5a4ca2-1796047829.jpg",
-      "photo_preserved_at": "2026-12-01T01:08:58+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c169e69ec1-1798051486.jpg",
+      "photo_preserved_at": "2026-12-24T00:48:17+00:00",
       "photo_history": [
         {
           "path": "assets/listings/e7780500d6f01e3c6437.jpg",
@@ -87284,7 +87285,8 @@
       "alternate_urls": [
         "https://www.landcentury.com/land-for-sale/colorado/1-27-acres-for-sale-in-alamosa-colorado-27106",
         "https://www.landcentury.com/land-for-sale/colorado/127-acres-for-sale-in-alamosa-colorado-25848",
-        "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27383"
+        "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27383",
+        "https://www.landcentury.com/land-for-sale/colorado/land-for-sale-27745"
       ],
       "verification_history": [
         {
@@ -148953,17 +148955,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-24T00:47:56+00:00",
-      "last_seen": "2026-12-03T01:09:58Z",
-      "last_verified": "2026-12-03T01:09:58Z",
+      "last_seen": "2026-12-24T00:50:48Z",
+      "last_verified": "2026-12-24T00:50:48Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27255",
-      "source_id": "27413",
+      "source_id": "27743",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27413",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27743",
       "title": "5357 Wickberg Road",
       "address": "5357 Wickberg Road",
       "city": "Snowflake",
@@ -148981,18 +148983,17 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-02T17:42:13.000000Z",
-      "source_published": "2026-12-02T17:38:17.000000Z",
-      "image_url": "assets/listings/5861c1d7494e7ba076ea.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27413",
+      "source_updated": "2026-12-23T18:08:16.000000Z",
+      "source_published": "2026-12-23T18:01:52.000000Z",
+      "image_url": "assets/listings/36c0b066b6a26aadb4d7.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27743",
       "image_credit": "Seller / LandCentury",
       "parcel": "303-12-024",
-      "zoning": "Rural",
+      "zoning": "Agricultural",
       "road_note": "Dirt Road",
       "utility_note": "Electricity available, septic and well required",
       "taxes_note": "9.42/year",
       "source_categories": [
-        "residential-buildable-land",
         "agricultural-and-farm-land",
         "owner-finance-deals",
         "mobile-home-and-rv-land",
@@ -149019,14 +149020,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/02/6b1057ca030e8-1796233162.jpg",
-      "photo_preserved_at": "2026-12-03T01:07:19+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c0ce88c37c-1798049000.jpg",
+      "photo_preserved_at": "2026-12-24T00:48:17+00:00",
       "photo_history": [
         {
           "path": "assets/listings/5861c1d7494e7ba076ea.jpg",
           "source": "https://www.landcentury.com/land-for-sale/arizona/1-27-acres-for-sale-in-snowflake-arizona-27255",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/23/6b0486030822d-1795458563.jpg",
           "date": "2026-11-24T00:47:56+00:00"
+        },
+        {
+          "path": "assets/listings/36c0b066b6a26aadb4d7.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27743",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c0ce88c37c-1798049000.jpg",
+          "date": "2026-12-24T00:48:17+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -149077,7 +149084,8 @@
       "legacy": false,
       "alternate_urls": [
         "https://www.landcentury.com/land-for-sale/arizona/1-27-acres-for-sale-in-snowflake-arizona-27255",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27413"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27413",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27743"
       ]
     },
     {
@@ -163975,6 +163983,258 @@
         "Дорога /10": 3
       },
       "score": 20
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-24T00:48:17+00:00",
+      "last_seen": "2026-12-24T00:50:44Z",
+      "last_verified": "2026-12-24T00:50:44Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27746",
+      "source_id": "27746",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27746",
+      "title": "McGuyers Road",
+      "address": "McGuyers Road",
+      "city": "Fort Hancock",
+      "state": "TX",
+      "county": "Hudspeth",
+      "zip": "79839",
+      "kind": "land",
+      "price": 12000.0,
+      "known_fees": 0.0,
+      "total_known": 12000.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 20.53,
+      "lat": 31.4694,
+      "lng": -105.791211,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-23T21:09:21.000000Z",
+      "source_published": "2026-12-23T21:02:58.000000Z",
+      "image_url": "assets/listings/4960bc856c607b3bdb8d.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27746",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "62752",
+      "zoning": "Rural",
+      "road_note": "Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "175.92",
+      "source_categories": [
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "none",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "The travel camper and a utility trailer are included for free to the buyer of the land, both as-is.",
+      "price_history": [
+        {
+          "date": "2026-12-24T00:48:17+00:00",
+          "price": 12000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27746"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c37b258499-1798059954.jpg",
+      "photo_preserved_at": "2026-12-24T00:48:17+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/4960bc856c607b3bdb8d.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/texas/land-for-sale-27746",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/23/6b2c37b258499-1798059954.jpg",
+          "date": "2026-12-24T00:48:17+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли на западе, обычно далеко от DFW/IAH. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 623,
+          "drive_km_estimate": 778,
+          "drive_hours_estimate": 10.4,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "straight_km": 839,
+          "drive_km_estimate": 1048,
+          "drive_hours_estimate": 14.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DEN",
+          "name": "Denver International Airport",
+          "straight_km": 938,
+          "drive_km_estimate": 1173,
+          "drive_hours_estimate": 15.6,
+          "flight_min_eur": 681,
+          "flight_origin": "LON",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1848,
+      "score_parts": {
+        "Цена /25": 10,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 0
+      },
+      "score": 17
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-24T00:48:17+00:00",
+      "last_seen": "2026-12-24T00:50:56Z",
+      "last_verified": "2026-12-24T00:50:56Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27293",
+      "source_id": "27293",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/pennsylvania/2-1-acres-for-sale-in-mount-pleasant-pennsylvania-27293",
+      "title": "Forsythia Ln.",
+      "address": "Forsythia Ln.",
+      "city": "Mount Pleasant",
+      "state": "PA",
+      "county": "Westmoreland",
+      "zip": "15666",
+      "kind": "land",
+      "price": 13900.0,
+      "known_fees": 499.0,
+      "total_known": 14399.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 2.1,
+      "lat": 40.1631775,
+      "lng": -79.4837072,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-23T13:23:40.000000Z",
+      "source_published": "2026-11-25T19:42:02.000000Z",
+      "image_url": "assets/listings/0d12b105d2c33b2924d9.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/pennsylvania/2-1-acres-for-sale-in-mount-pleasant-pennsylvania-27293",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "53-16-00-0-087",
+      "zoning": "No Zoning (Unzoned - Mount Pleasant Township)",
+      "road_note": "Paved Road",
+      "utility_note": "Well Needed, Septic Needed",
+      "taxes_note": "113.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "00 per year Deed Type: Warranty Deed 🏡 Perfect For ✔️ Custom home ✔️ Mobile or manufactured home ✔️ Tiny home ✔️",
+      "price_history": [
+        {
+          "date": "2026-12-24T00:48:17+00:00",
+          "price": 13900.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/pennsylvania/2-1-acres-for-sale-in-mount-pleasant-pennsylvania-27293"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/25/6b073af454d94-1795635956.jpg",
+      "photo_preserved_at": "2026-12-24T00:48:17+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/0d12b105d2c33b2924d9.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/pennsylvania/2-1-acres-for-sale-in-mount-pleasant-pennsylvania-27293",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/11/25/6b073af454d94-1795635956.jpg",
+          "date": "2026-12-24T00:48:17+00:00"
+        }
+      ],
+      "region": "Северо-восток",
+      "screening_issue": null,
+      "climate_note": "Хорошие EU-шлюзы и городские лоты. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "IAD",
+          "name": "Washington Dulles International Airport",
+          "straight_km": 220,
+          "drive_km_estimate": 276,
+          "drive_hours_estimate": 3.7,
+          "flight_min_eur": 381,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHL",
+          "name": "Philadelphia International Airport",
+          "straight_km": 363,
+          "drive_km_estimate": 453,
+          "drive_hours_estimate": 6.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "DTW",
+          "name": "Detroit Metropolitan Wayne County Airport",
+          "straight_km": 396,
+          "drive_km_estimate": 495,
+          "drive_hours_estimate": 6.6,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1240,
+      "score_parts": {
+        "Цена /25": 6,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 4,
+        "Дорога /10": 6
+      },
+      "score": 16
     }
   ]
 }
