@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:48:17+00:00",
+  "updated_at": "2026-12-25T00:49:07+00:00",
   "states": [
     {
       "code": "AL",
@@ -53,8 +53,8 @@
         "PHX"
       ],
       "analysis": "Много дешёвой земли. Пустынная жара, отсутствие воды и электричества; север штата холодный. Ремонт в Mohave требует отдельной проверки правил.",
-      "total": 173,
-      "photo_candidates": 160,
+      "total": 175,
+      "photo_candidates": 162,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -346,8 +346,8 @@
         "IAD"
       ],
       "analysis": "Интересны участки вне курортных поселений; уклон, подъезд и ограничения на RV могут оказаться важнее цены.",
-      "total": 15,
-      "photo_candidates": 14,
+      "total": 16,
+      "photo_candidates": 15,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [
@@ -764,8 +764,8 @@
         "SFO"
       ],
       "analysis": "Дешёвая земля часто в Klamath/Lake County, а не в мягком прибрежном климате. Холод, огонь и автономные коммуникации.",
-      "total": 33,
-      "photo_candidates": 32,
+      "total": 34,
+      "photo_candidates": 33,
       "shortfall": 0,
       "coverage": "10+ кандидатов",
       "sources": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T00:48:17+00:00",
+  "updated_at": "2026-12-25T00:49:07+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -2847,8 +2847,8 @@
           "straight_km": 691,
           "drive_km_estimate": 864,
           "drive_hours_estimate": 11.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -3186,8 +3186,8 @@
           "straight_km": 307,
           "drive_km_estimate": 384,
           "drive_hours_estimate": 5.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -20056,8 +20056,8 @@
           "straight_km": 74,
           "drive_km_estimate": 92,
           "drive_hours_estimate": 1.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -20205,8 +20205,8 @@
           "straight_km": 696,
           "drive_km_estimate": 870,
           "drive_hours_estimate": 11.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -20590,8 +20590,8 @@
           "straight_km": 697,
           "drive_km_estimate": 872,
           "drive_hours_estimate": 11.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -20717,8 +20717,8 @@
           "straight_km": 735,
           "drive_km_estimate": 919,
           "drive_hours_estimate": 12.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -28649,8 +28649,8 @@
           "straight_km": 496,
           "drive_km_estimate": 620,
           "drive_hours_estimate": 8.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -29055,8 +29055,8 @@
           "straight_km": 449,
           "drive_km_estimate": 562,
           "drive_hours_estimate": 7.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -29318,8 +29318,8 @@
           "straight_km": 452,
           "drive_km_estimate": 565,
           "drive_hours_estimate": 7.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -29565,8 +29565,8 @@
           "straight_km": 417,
           "drive_km_estimate": 522,
           "drive_hours_estimate": 7.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -29691,8 +29691,8 @@
           "straight_km": 417,
           "drive_km_estimate": 522,
           "drive_hours_estimate": 7.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -32492,8 +32492,8 @@
           "straight_km": 283,
           "drive_km_estimate": 354,
           "drive_hours_estimate": 4.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -32615,8 +32615,8 @@
           "straight_km": 331,
           "drive_km_estimate": 413,
           "drive_hours_estimate": 5.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -32760,8 +32760,8 @@
           "straight_km": 334,
           "drive_km_estimate": 418,
           "drive_hours_estimate": 5.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -32885,8 +32885,8 @@
           "straight_km": 303,
           "drive_km_estimate": 378,
           "drive_hours_estimate": 5.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -33011,8 +33011,8 @@
           "straight_km": 261,
           "drive_km_estimate": 326,
           "drive_hours_estimate": 4.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -37448,8 +37448,8 @@
           "straight_km": 183,
           "drive_km_estimate": 228,
           "drive_hours_estimate": 3.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -38437,8 +38437,8 @@
           "straight_km": 207,
           "drive_km_estimate": 258,
           "drive_hours_estimate": 3.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -38559,8 +38559,8 @@
           "straight_km": 207,
           "drive_km_estimate": 258,
           "drive_hours_estimate": 3.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -38683,8 +38683,8 @@
           "straight_km": 205,
           "drive_km_estimate": 256,
           "drive_hours_estimate": 3.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -38817,8 +38817,8 @@
           "straight_km": 380,
           "drive_km_estimate": 475,
           "drive_hours_estimate": 6.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -39081,8 +39081,8 @@
           "straight_km": 421,
           "drive_km_estimate": 526,
           "drive_hours_estimate": 7.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46331,8 +46331,8 @@
           "straight_km": 182,
           "drive_km_estimate": 227,
           "drive_hours_estimate": 3.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46453,8 +46453,8 @@
           "straight_km": 92,
           "drive_km_estimate": 115,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46577,8 +46577,8 @@
           "straight_km": 92,
           "drive_km_estimate": 115,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46701,8 +46701,8 @@
           "straight_km": 92,
           "drive_km_estimate": 115,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46825,8 +46825,8 @@
           "straight_km": 92,
           "drive_km_estimate": 115,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -46949,8 +46949,8 @@
           "straight_km": 92,
           "drive_km_estimate": 115,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -47081,8 +47081,8 @@
           "straight_km": 126,
           "drive_km_estimate": 157,
           "drive_hours_estimate": 2.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -47193,8 +47193,8 @@
           "straight_km": 87,
           "drive_km_estimate": 109,
           "drive_hours_estimate": 1.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -47315,8 +47315,8 @@
           "straight_km": 91,
           "drive_km_estimate": 114,
           "drive_hours_estimate": 1.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -53068,8 +53068,8 @@
           "straight_km": 199,
           "drive_km_estimate": 249,
           "drive_hours_estimate": 3.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -53474,8 +53474,8 @@
           "straight_km": 365,
           "drive_km_estimate": 456,
           "drive_hours_estimate": 6.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -53606,8 +53606,8 @@
           "straight_km": 456,
           "drive_km_estimate": 570,
           "drive_hours_estimate": 7.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -54227,8 +54227,8 @@
           "straight_km": 456,
           "drive_km_estimate": 570,
           "drive_hours_estimate": 7.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -54593,8 +54593,8 @@
           "straight_km": 359,
           "drive_km_estimate": 449,
           "drive_hours_estimate": 6.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -54837,8 +54837,8 @@
           "straight_km": 456,
           "drive_km_estimate": 570,
           "drive_hours_estimate": 7.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -54953,8 +54953,8 @@
           "straight_km": 477,
           "drive_km_estimate": 596,
           "drive_hours_estimate": 7.9,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -55088,8 +55088,8 @@
           "straight_km": 343,
           "drive_km_estimate": 429,
           "drive_hours_estimate": 5.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -55212,8 +55212,8 @@
           "straight_km": 429,
           "drive_km_estimate": 536,
           "drive_hours_estimate": 7.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -55583,8 +55583,8 @@
           "straight_km": 409,
           "drive_km_estimate": 511,
           "drive_hours_estimate": 6.8,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -55946,8 +55946,8 @@
           "straight_km": 281,
           "drive_km_estimate": 351,
           "drive_hours_estimate": 4.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -56080,8 +56080,8 @@
           "straight_km": 468,
           "drive_km_estimate": 585,
           "drive_hours_estimate": 7.8,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -57084,8 +57084,8 @@
           "straight_km": 313,
           "drive_km_estimate": 391,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57206,8 +57206,8 @@
           "straight_km": 315,
           "drive_km_estimate": 394,
           "drive_hours_estimate": 5.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57328,8 +57328,8 @@
           "straight_km": 282,
           "drive_km_estimate": 352,
           "drive_hours_estimate": 4.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57450,8 +57450,8 @@
           "straight_km": 281,
           "drive_km_estimate": 352,
           "drive_hours_estimate": 4.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57572,8 +57572,8 @@
           "straight_km": 315,
           "drive_km_estimate": 393,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57694,8 +57694,8 @@
           "straight_km": 334,
           "drive_km_estimate": 417,
           "drive_hours_estimate": 5.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57816,8 +57816,8 @@
           "straight_km": 312,
           "drive_km_estimate": 390,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -57938,8 +57938,8 @@
           "straight_km": 307,
           "drive_km_estimate": 383,
           "drive_hours_estimate": 5.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -58060,8 +58060,8 @@
           "straight_km": 315,
           "drive_km_estimate": 394,
           "drive_hours_estimate": 5.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -58426,8 +58426,8 @@
           "straight_km": 283,
           "drive_km_estimate": 354,
           "drive_hours_estimate": 4.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -58548,8 +58548,8 @@
           "straight_km": 313,
           "drive_km_estimate": 392,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -58670,8 +58670,8 @@
           "straight_km": 312,
           "drive_km_estimate": 389,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -60031,8 +60031,8 @@
           "straight_km": 422,
           "drive_km_estimate": 527,
           "drive_hours_estimate": 7.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -60153,8 +60153,8 @@
           "straight_km": 360,
           "drive_km_estimate": 451,
           "drive_hours_estimate": 6.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62038,8 +62038,8 @@
           "straight_km": 376,
           "drive_km_estimate": 470,
           "drive_hours_estimate": 6.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62150,8 +62150,8 @@
           "straight_km": 85,
           "drive_km_estimate": 106,
           "drive_hours_estimate": 1.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62394,8 +62394,8 @@
           "straight_km": 85,
           "drive_km_estimate": 106,
           "drive_hours_estimate": 1.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62516,8 +62516,8 @@
           "straight_km": 84,
           "drive_km_estimate": 105,
           "drive_hours_estimate": 1.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62638,8 +62638,8 @@
           "straight_km": 113,
           "drive_km_estimate": 141,
           "drive_hours_estimate": 1.9,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -62762,8 +62762,8 @@
           "straight_km": 206,
           "drive_km_estimate": 257,
           "drive_hours_estimate": 3.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63010,8 +63010,8 @@
           "straight_km": 271,
           "drive_km_estimate": 338,
           "drive_hours_estimate": 4.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63134,8 +63134,8 @@
           "straight_km": 207,
           "drive_km_estimate": 259,
           "drive_hours_estimate": 3.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63514,8 +63514,8 @@
           "straight_km": 185,
           "drive_km_estimate": 231,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63646,8 +63646,8 @@
           "straight_km": 336,
           "drive_km_estimate": 420,
           "drive_hours_estimate": 5.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63758,8 +63758,8 @@
           "straight_km": 184,
           "drive_km_estimate": 230,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -63880,8 +63880,8 @@
           "straight_km": 185,
           "drive_km_estimate": 231,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64012,8 +64012,8 @@
           "straight_km": 454,
           "drive_km_estimate": 568,
           "drive_hours_estimate": 7.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64124,8 +64124,8 @@
           "straight_km": 185,
           "drive_km_estimate": 231,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64248,8 +64248,8 @@
           "straight_km": 185,
           "drive_km_estimate": 231,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64372,8 +64372,8 @@
           "straight_km": 186,
           "drive_km_estimate": 233,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64496,8 +64496,8 @@
           "straight_km": 184,
           "drive_km_estimate": 230,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64618,8 +64618,8 @@
           "straight_km": 184,
           "drive_km_estimate": 230,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64740,8 +64740,8 @@
           "straight_km": 184,
           "drive_km_estimate": 230,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -64864,8 +64864,8 @@
           "straight_km": 243,
           "drive_km_estimate": 303,
           "drive_hours_estimate": 4.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -65013,8 +65013,8 @@
           "straight_km": 186,
           "drive_km_estimate": 233,
           "drive_hours_estimate": 3.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -66383,8 +66383,8 @@
           "straight_km": 429,
           "drive_km_estimate": 536,
           "drive_hours_estimate": 7.1,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -82674,8 +82674,8 @@
           "straight_km": 199,
           "drive_km_estimate": 249,
           "drive_hours_estimate": 3.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -82796,8 +82796,8 @@
           "straight_km": 199,
           "drive_km_estimate": 249,
           "drive_hours_estimate": 3.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -83152,8 +83152,8 @@
           "straight_km": 360,
           "drive_km_estimate": 450,
           "drive_hours_estimate": 6.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -90904,8 +90904,8 @@
           "straight_km": 214,
           "drive_km_estimate": 267,
           "drive_hours_estimate": 3.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -91426,8 +91426,8 @@
           "straight_km": 735,
           "drive_km_estimate": 918,
           "drive_hours_estimate": 12.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -92649,8 +92649,8 @@
           "straight_km": 735,
           "drive_km_estimate": 919,
           "drive_hours_estimate": 12.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -95619,8 +95619,8 @@
           "straight_km": 565,
           "drive_km_estimate": 707,
           "drive_hours_estimate": 9.4,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -96835,8 +96835,8 @@
           "straight_km": 192,
           "drive_km_estimate": 240,
           "drive_hours_estimate": 3.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -103718,8 +103718,8 @@
           "straight_km": 615,
           "drive_km_estimate": 769,
           "drive_hours_estimate": 10.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -104485,8 +104485,8 @@
           "straight_km": 219,
           "drive_km_estimate": 274,
           "drive_hours_estimate": 3.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -104617,8 +104617,8 @@
           "straight_km": 233,
           "drive_km_estimate": 292,
           "drive_hours_estimate": 3.9,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -107269,8 +107269,8 @@
           "straight_km": 447,
           "drive_km_estimate": 559,
           "drive_hours_estimate": 7.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -108371,8 +108371,8 @@
           "straight_km": 329,
           "drive_km_estimate": 411,
           "drive_hours_estimate": 5.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -114832,8 +114832,8 @@
           "straight_km": 329,
           "drive_km_estimate": 412,
           "drive_hours_estimate": 5.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -115197,8 +115197,8 @@
           "straight_km": 223,
           "drive_km_estimate": 278,
           "drive_hours_estimate": 3.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -115473,8 +115473,8 @@
           "straight_km": 534,
           "drive_km_estimate": 667,
           "drive_hours_estimate": 8.9,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -118389,8 +118389,8 @@
           "straight_km": 271,
           "drive_km_estimate": 338,
           "drive_hours_estimate": 4.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -119539,8 +119539,8 @@
           "straight_km": 494,
           "drive_km_estimate": 617,
           "drive_hours_estimate": 8.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -128273,8 +128273,8 @@
           "straight_km": 736,
           "drive_km_estimate": 920,
           "drive_hours_estimate": 12.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -128406,8 +128406,8 @@
           "straight_km": 314,
           "drive_km_estimate": 392,
           "drive_hours_estimate": 5.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -128513,8 +128513,8 @@
           "straight_km": 120,
           "drive_km_estimate": 150,
           "drive_hours_estimate": 2.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -141012,8 +141012,8 @@
           "straight_km": 451,
           "drive_km_estimate": 564,
           "drive_hours_estimate": 7.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -141294,8 +141294,8 @@
           "straight_km": 273,
           "drive_km_estimate": 341,
           "drive_hours_estimate": 4.5,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -149718,8 +149718,8 @@
           "straight_km": 417,
           "drive_km_estimate": 522,
           "drive_hours_estimate": 7.0,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -151164,8 +151164,8 @@
           "straight_km": 454,
           "drive_km_estimate": 568,
           "drive_hours_estimate": 7.6,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -151799,8 +151799,8 @@
           "straight_km": 735,
           "drive_km_estimate": 918,
           "drive_hours_estimate": 12.2,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -160940,8 +160940,8 @@
           "straight_km": 497,
           "drive_km_estimate": 622,
           "drive_hours_estimate": 8.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -161067,8 +161067,8 @@
           "straight_km": 497,
           "drive_km_estimate": 622,
           "drive_hours_estimate": 8.3,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
@@ -161548,8 +161548,8 @@
           "straight_km": 222,
           "drive_km_estimate": 277,
           "drive_hours_estimate": 3.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -164200,8 +164200,8 @@
           "straight_km": 220,
           "drive_km_estimate": 276,
           "drive_hours_estimate": 3.7,
-          "flight_min_eur": 381,
-          "flight_origin": "CPH",
+          "flight_min_eur": 432,
+          "flight_origin": "LON",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         },
         {
@@ -164235,6 +164235,520 @@
         "Дорога /10": 6
       },
       "score": 16
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-25T00:49:07+00:00",
+      "last_seen": "2026-12-25T00:51:35Z",
+      "last_verified": "2026-12-25T00:51:35Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27750",
+      "source_id": "27750",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/kentucky/0-26-acres-for-sale-in-sturgis-kentucky-27750",
+      "title": "905 N Lee St",
+      "address": "905 N Lee St",
+      "city": "Sturgis",
+      "state": "KY",
+      "county": "Union",
+      "zip": "42459",
+      "kind": "land",
+      "price": 8840.0,
+      "known_fees": 399.0,
+      "total_known": 9239.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.26,
+      "lat": 37.550761,
+      "lng": -87.9884848,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-24T17:55:38.000000Z",
+      "source_published": "2026-12-24T17:55:38.000000Z",
+      "image_url": "assets/listings/61fcf53463ff41cb9ab6.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/kentucky/0-26-acres-for-sale-in-sturgis-kentucky-27750",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "S1-16-05",
+      "zoning": "R-2 (Medium Density Residential) – City of Sturgis",
+      "road_note": "Paved Road",
+      "utility_note": "Public Water, Public Sewer",
+      "taxes_note": "62.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_claim",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "available",
+      "sewer": "available",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Упоминаются заболоченные земли; пригодность площадки требует проверки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "Mobile homes & RVs: Mobile homes are not allowed on this property.",
+      "price_history": [
+        {
+          "date": "2026-12-25T00:49:07+00:00",
+          "price": 8840.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/kentucky/0-26-acres-for-sale-in-sturgis-kentucky-27750"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2d5e193d4e8-1798135321.jpg",
+      "photo_preserved_at": "2026-12-25T00:49:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/61fcf53463ff41cb9ab6.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/kentucky/0-26-acres-for-sale-in-sturgis-kentucky-27750",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2d5e193d4e8-1798135321.jpg",
+          "date": "2026-12-25T00:49:07+00:00"
+        }
+      ],
+      "region": "Аппалачи",
+      "screening_issue": null,
+      "climate_note": "Интересны участки вне курортных поселений; уклон, подъезд и ограничения на RV могут оказаться важнее цены. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "BNA",
+          "name": "Nashville International Airport",
+          "straight_km": 197,
+          "drive_km_estimate": 246,
+          "drive_hours_estimate": 3.3,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "STL",
+          "name": "St. Louis Lambert International Airport",
+          "straight_km": 247,
+          "drive_km_estimate": 309,
+          "drive_hours_estimate": 4.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ORD",
+          "name": "Chicago O'Hare International Airport",
+          "straight_km": 492,
+          "drive_km_estimate": 616,
+          "drive_hours_estimate": 8.2,
+          "flight_min_eur": 384,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 925,
+      "score_parts": {
+        "Цена /25": 15,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 2,
+        "Сезон /10": 7,
+        "Дорога /10": 7
+      },
+      "score": 31
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-25T00:49:07+00:00",
+      "last_seen": "2026-12-25T00:51:36Z",
+      "last_verified": "2026-12-25T00:51:36Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "restriction_risk",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27749",
+      "source_id": "27749",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27749",
+      "title": "Gypsum Drive",
+      "address": "Gypsum Drive",
+      "city": "Meadview",
+      "state": "AZ",
+      "county": "Mohave",
+      "zip": "86444",
+      "kind": "commercial_lot",
+      "price": 10410.0,
+      "known_fees": 0.0,
+      "total_known": 10410.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 2.0,
+      "lat": 35.869836,
+      "lng": -114.204566,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-24T04:46:32.000000Z",
+      "source_published": "2026-12-24T04:39:25.000000Z",
+      "image_url": "assets/listings/8d210befd389da02ba8a.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27749",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "337-15-203 & 337-15-204",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "Не подтверждены",
+      "taxes_note": "$36.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "commercial-and-industrial-land",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим.",
+        "Mohave IPMC 302.8 ограничивает неходовые машины и крупную разборку; проверить zoning-исключения и точную юрисдикцию."
+      ],
+      "evidence_quote": ") Camping (Short-Term): RV camping is allowed for up to 2 weeks at a time, not to exceed 30 days per calendar",
+      "price_history": [
+        {
+          "date": "2026-12-25T00:49:07+00:00",
+          "price": 10410.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27749"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2ca28c4a308-1798087308.jpg",
+      "photo_preserved_at": "2026-12-25T00:49:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/8d210befd389da02ba8a.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27749",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2ca28c4a308-1798087308.jpg",
+          "date": "2026-12-25T00:49:07+00:00"
+        }
+      ],
+      "legal_source": "https://www.mohave.gov/departments/development-services/building-division/documents/building-ordinance-2021-03/",
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 88,
+          "drive_km_estimate": 111,
+          "drive_hours_estimate": 1.5,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 337,
+          "drive_km_estimate": 422,
+          "drive_hours_estimate": 5.6,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAX",
+          "name": "Los Angeles International Airport",
+          "straight_km": 439,
+          "drive_km_estimate": 549,
+          "drive_hours_estimate": 7.3,
+          "flight_min_eur": 550,
+          "flight_origin": "VNO",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2032,
+      "score_parts": {
+        "Цена /25": 13,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 8
+      },
+      "score": 27
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-25T00:49:07+00:00",
+      "last_seen": "2026-12-25T00:51:37Z",
+      "last_verified": "2026-12-25T00:51:37Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27748",
+      "source_id": "27748",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27748",
+      "title": "1.09 Acres for Sale in Concho, Arizona",
+      "address": "",
+      "city": "Concho",
+      "state": "AZ",
+      "county": "Apache",
+      "zip": "85924",
+      "kind": "land",
+      "price": 10000.0,
+      "known_fees": 250.0,
+      "total_known": 10250.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 1.09,
+      "lat": 34.447958,
+      "lng": -109.614507,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-24T01:08:52.000000Z",
+      "source_published": "2026-12-24T00:57:34.000000Z",
+      "image_url": "assets/listings/370378102613ae3cc116.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27748",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "201-28-017",
+      "zoning": "Agricultural",
+      "road_note": "Dirt Road",
+      "utility_note": "Electric poles at the edge of the property; no water or sewer",
+      "taxes_note": null,
+      "source_categories": [
+        "residential-buildable-land",
+        "agricultural-and-farm-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_conditional",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "none",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "- Camp Now, Build Later: Because camping and RV use are allowed during the financing period, you can start using the property",
+      "price_history": [
+        {
+          "date": "2026-12-25T00:49:07+00:00",
+          "price": 10000.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27748"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2c6e4927de5-1798073929.jpg",
+      "photo_preserved_at": "2026-12-25T00:49:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/370378102613ae3cc116.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27748",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2c6e4927de5-1798073929.jpg",
+          "date": "2026-12-25T00:49:07+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 248,
+          "drive_km_estimate": 310,
+          "drive_hours_estimate": 4.1,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 535,
+          "drive_km_estimate": 668,
+          "drive_hours_estimate": 8.9,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SAN",
+          "name": "San Diego International Airport",
+          "straight_km": 727,
+          "drive_km_estimate": 909,
+          "drive_hours_estimate": 12.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1815,
+      "score_parts": {
+        "Цена /25": 13,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 6
+      },
+      "score": 25
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-25T00:49:07+00:00",
+      "last_seen": "2026-12-25T00:51:57Z",
+      "last_verified": "2026-12-25T00:51:57Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-25169",
+      "source_id": "25169",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/oregon/150-acres-for-sale-in-beatty-oregon-25169",
+      "title": "Umatilla St.",
+      "address": "Umatilla St.",
+      "city": "Beatty",
+      "state": "OR",
+      "county": "Klamath",
+      "zip": "97621",
+      "kind": "land",
+      "price": 14500.0,
+      "known_fees": 0.0,
+      "total_known": 14500.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 1.5,
+      "lat": 42.47168411928364,
+      "lng": -121.3737100155229,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-24T20:50:41.000000Z",
+      "source_published": "2026-06-13T00:10:58.000000Z",
+      "image_url": "assets/listings/8d98718dc75f793dc00e.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/oregon/150-acres-for-sale-in-beatty-oregon-25169",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "3611-002D0-06000",
+      "zoning": "Residential",
+      "road_note": "Paved to Dirt Road",
+      "utility_note": "No utilities",
+      "taxes_note": "67.00",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "available",
+      "water": "none",
+      "sewer": "none",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-25T00:49:07+00:00",
+          "price": 14500.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/oregon/150-acres-for-sale-in-beatty-oregon-25169"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2d86014fa62-1798145537.jpg",
+      "photo_preserved_at": "2026-12-25T00:49:07+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/8d98718dc75f793dc00e.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/oregon/150-acres-for-sale-in-beatty-oregon-25169",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/24/6b2d86014fa62-1798145537.jpg",
+          "date": "2026-12-25T00:49:07+00:00"
+        }
+      ],
+      "region": "Тихоокеанский",
+      "screening_issue": null,
+      "climate_note": "Дешёвая земля часто в Klamath/Lake County, а не в мягком прибрежном климате. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PDX",
+          "name": "Portland International Airport",
+          "straight_km": 360,
+          "drive_km_estimate": 450,
+          "drive_hours_estimate": 6.0,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SFO",
+          "name": "San Francisco International Airport",
+          "straight_km": 546,
+          "drive_km_estimate": 683,
+          "drive_hours_estimate": 9.1,
+          "flight_min_eur": 646,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SEA",
+          "name": "Seattle–Tacoma International Airport",
+          "straight_km": 558,
+          "drive_km_estimate": 698,
+          "drive_hours_estimate": 9.3,
+          "flight_min_eur": 437,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2268,
+      "score_parts": {
+        "Цена /25": 6,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 1,
+        "Сезон /10": 4,
+        "Дорога /10": 4
+      },
+      "score": 15
     }
   ]
 }
