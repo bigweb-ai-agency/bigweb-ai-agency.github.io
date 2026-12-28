@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T00:49:56+00:00",
+  "updated_at": "2026-12-28T00:51:48+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -165880,6 +165880,136 @@
         "Дорога /10": 1
       },
       "score": 29
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-28T00:51:48+00:00",
+      "last_seen": "2026-12-28T00:54:32Z",
+      "last_verified": "2026-12-28T00:54:32Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27769",
+      "source_id": "27769",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27769",
+      "title": "NW 22nd Ave,",
+      "address": "NW 22nd Ave,",
+      "city": "Jasper",
+      "state": "FL",
+      "county": "Hamilton",
+      "zip": "31636",
+      "kind": "land",
+      "price": 8740.0,
+      "known_fees": 249.0,
+      "total_known": 8989.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 0.62,
+      "lat": 30.5021992,
+      "lng": -83.2382395,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-27T14:36:22.000000Z",
+      "source_published": "2026-12-27T14:36:22.000000Z",
+      "image_url": "assets/listings/a18a38033a6c3c50caeb.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27769",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "4546-000",
+      "zoning": "ESA-2 (Environmentally Sensitive Areas)",
+      "road_note": "Dirt Road",
+      "utility_note": "Well Needed, Septic Needed",
+      "taxes_note": "63.33",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "recreational-and-hunting-land",
+        "mobile-home-and-rv-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "seller_no",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Продавец указывает ограничение на RV; хранение и ремонт проверить отдельно.",
+        "Источник упоминает flood zone/flood risk; контекст и фактический риск требуют проверки FEMA и отметки площадки.",
+        "Упоминаются заболоченные земли; пригодность площадки требует проверки.",
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": "33 (status: paid) Flood Zone (FEMA): Area subject to inundation by the 1-percent-annual-chance flood event, with base flood elevations derived from detailed",
+      "price_history": [
+        {
+          "date": "2026-12-28T00:51:48+00:00",
+          "price": 8740.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27769"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/27/6b3122edaafdc-1798382317.jpg",
+      "photo_preserved_at": "2026-12-28T00:51:48+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/a18a38033a6c3c50caeb.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/florida/0-62-acres-for-sale-in-jasper-florida-27769",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/27/6b3122edaafdc-1798382317.jpg",
+          "date": "2026-12-28T00:51:48+00:00"
+        }
+      ],
+      "region": "Юг",
+      "screening_issue": null,
+      "climate_note": "Дешёвый перелёт и мягкая зима. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "MCO",
+          "name": "Orlando International Airport",
+          "straight_km": 297,
+          "drive_km_estimate": 371,
+          "drive_hours_estimate": 4.9,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "ATL",
+          "name": "Hartsfield Jackson Atlanta International Airport",
+          "straight_km": 366,
+          "drive_km_estimate": 458,
+          "drive_hours_estimate": 6.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "CLT",
+          "name": "Charlotte Douglas International Airport",
+          "straight_km": 566,
+          "drive_km_estimate": 708,
+          "drive_hours_estimate": 9.4,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1821,
+      "score_parts": {
+        "Цена /25": 15,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 7,
+        "Дорога /10": 5
+      },
+      "score": 27
     }
   ]
 }
