@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T00:51:48+00:00",
+  "updated_at": "2026-12-29T01:00:13+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -108650,27 +108650,27 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-10-17T01:06:42+00:00",
-      "last_seen": "2026-11-11T00:54:00Z",
-      "last_verified": "2026-11-11T00:54:00Z",
+      "last_seen": "2026-12-29T01:02:50Z",
+      "last_verified": "2026-12-29T01:02:50Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26602",
-      "source_id": "26602",
+      "source_id": "27788",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/nevada/227-acres-for-sale-in-osino-nevada-26602",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27788",
       "title": "27th St",
       "address": "27th St",
-      "city": "Osino",
+      "city": "Ryndon",
       "state": "NV",
       "county": "Elko",
       "zip": "89801",
       "kind": "land",
       "price": 7515.0,
-      "known_fees": 0.0,
-      "total_known": 7515.0,
+      "known_fees": 349.0,
+      "total_known": 7864.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 2.27,
       "lat": 41.011139,
@@ -108678,37 +108678,36 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-05T16:45:46.000000Z",
-      "source_published": "2026-10-16T13:07:15.000000Z",
-      "image_url": "assets/listings/1142eab5425003692f30.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/227-acres-for-sale-in-osino-nevada-26602",
+      "source_updated": "2026-12-29T00:27:13.000000Z",
+      "source_published": "2026-12-29T00:24:34.000000Z",
+      "image_url": "assets/listings/c1fff73f3389ff9e5103.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27788",
       "image_credit": "Seller / LandCentury",
       "parcel": "017-008-006",
-      "zoning": "Vacant - Single Family Residential (120)",
+      "zoning": "Residential",
       "road_note": "Dirt Road",
-      "utility_note": "Please, contract county",
+      "utility_note": "Не подтверждены",
       "taxes_note": "74.96",
       "source_categories": [
         "residential-buildable-land",
         "owner-finance-deals",
         "recreational-and-hunting-land",
-        "mobile-home-and-rv-land",
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
-      "rv_occupancy": "seller_claim",
+      "rv_occupancy": "unknown",
       "existing_garage": false,
       "garage_size": null,
       "electricity": "unknown",
       "water": "unknown",
       "sewer": "unknown",
-      "no_hoa": "unknown",
+      "no_hoa": "seller_claim",
       "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": "✅ Perfect for camping, RV trips, and stargazing under crystal-clear skies ✅ Use it your way — bring your RV, pitch a",
+      "evidence_quote": "27 acres of high-desert landscape with expansive views, for peace and privacy —> Bring your RV, pitch a tent, or plan a",
       "price_history": [
         {
           "date": "2026-10-17T01:06:42+00:00",
@@ -108717,14 +108716,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad22aa0d0012-1792158368.jpg",
-      "photo_preserved_at": "2026-11-11T00:48:48+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32fdec87397-1798503916.jpg",
+      "photo_preserved_at": "2026-12-29T01:00:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/1142eab5425003692f30.jpg",
           "source": "https://www.landcentury.com/land-for-sale/nevada/227-acres-for-sale-in-osino-nevada-26602",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad22aa0d0012-1792158368.jpg",
           "date": "2026-10-17T01:06:42+00:00"
+        },
+        {
+          "path": "assets/listings/c1fff73f3389ff9e5103.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27788",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32fdec87397-1798503916.jpg",
+          "date": "2026-12-29T01:00:13+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -108774,34 +108779,35 @@
       "score": 27,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/nevada/227-acres-for-sale-in-osino-nevada-26602"
+        "https://www.landcentury.com/land-for-sale/nevada/227-acres-for-sale-in-osino-nevada-26602",
+        "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27788"
       ]
     },
     {
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-10-17T01:06:42+00:00",
-      "last_seen": "2026-11-11T00:54:01Z",
-      "last_verified": "2026-11-11T00:54:01Z",
+      "last_seen": "2026-12-29T01:02:45Z",
+      "last_verified": "2026-12-29T01:02:45Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26598",
-      "source_id": "26598",
+      "source_id": "27793",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/nevada/25-acres-for-sale-in-lovelock-nevada-26598",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27793",
       "title": "12005 Yerington Way",
       "address": "12005 Yerington Way",
-      "city": "Lovelock",
+      "city": "Rye Patch",
       "state": "NV",
       "county": "Pershing",
       "zip": "89419",
       "kind": "land",
       "price": 11250.0,
-      "known_fees": 0.0,
-      "total_known": 11250.0,
+      "known_fees": 349.0,
+      "total_known": 11599.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 2.5,
       "lat": 40.452977,
@@ -108809,26 +108815,25 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-05T16:47:29.000000Z",
-      "source_published": "2026-10-16T11:56:40.000000Z",
-      "image_url": "assets/listings/1c18d9200749d4b9587f.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/25-acres-for-sale-in-lovelock-nevada-26598",
+      "source_updated": "2026-12-29T00:41:38.000000Z",
+      "source_published": "2026-12-29T00:39:42.000000Z",
+      "image_url": "assets/listings/6132b75e908cff179352.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27793",
       "image_credit": "Seller / LandCentury",
       "parcel": "010-361-01",
-      "zoning": "120 - Vacant - Single Family Residential",
+      "zoning": "Vacant - Single Family Residential",
       "road_note": "Dirt Road",
-      "utility_note": "Please, contract county",
+      "utility_note": "Power: contact Pershing Electric Utility; water: typically a well; septic: must be installed; gas: propane",
       "taxes_note": "131",
       "source_categories": [
         "residential-buildable-land",
         "owner-finance-deals",
         "recreational-and-hunting-land",
-        "mobile-home-and-rv-land",
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
       "rv_storage": "unknown",
-      "rv_occupancy": "unknown",
+      "rv_occupancy": "seller_claim",
       "existing_garage": false,
       "garage_size": null,
       "electricity": "unknown",
@@ -108839,7 +108844,7 @@
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": "Located directly along Yerington Way & Rye Patch Reservoir Rd, this property combines the accessibility buyers want with the privacy they rarely",
+      "evidence_quote": "5-Acre Homesite Near Rye Patch Reservoir, NV Picture a future home on 2.",
       "price_history": [
         {
           "date": "2026-10-17T01:06:42+00:00",
@@ -108848,14 +108853,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad21a3d7f972-1792154173.jpg",
-      "photo_preserved_at": "2026-11-11T00:48:48+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b33016cc06a3-1798504812.jpg",
+      "photo_preserved_at": "2026-12-29T01:00:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/1c18d9200749d4b9587f.jpg",
           "source": "https://www.landcentury.com/land-for-sale/nevada/25-acres-for-sale-in-lovelock-nevada-26598",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad21a3d7f972-1792154173.jpg",
           "date": "2026-10-17T01:06:42+00:00"
+        },
+        {
+          "path": "assets/listings/6132b75e908cff179352.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27793",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b33016cc06a3-1798504812.jpg",
+          "date": "2026-12-29T01:00:13+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -108905,24 +108916,25 @@
       "score": 18,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/nevada/25-acres-for-sale-in-lovelock-nevada-26598"
+        "https://www.landcentury.com/land-for-sale/nevada/25-acres-for-sale-in-lovelock-nevada-26598",
+        "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27793"
       ]
     },
     {
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-10-17T01:06:42+00:00",
-      "last_seen": "2026-11-11T00:54:02Z",
-      "last_verified": "2026-11-11T00:54:02Z",
+      "last_seen": "2026-12-29T01:02:48Z",
+      "last_verified": "2026-12-29T01:02:48Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26594",
-      "source_id": "26594",
+      "source_id": "27790",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/nevada/835-acres-for-sale-in-winnemucca-nevada-26594",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27790",
       "title": "5855 Brooke Drive",
       "address": "5855 Brooke Drive",
       "city": "Winnemucca",
@@ -108931,25 +108943,25 @@
       "zip": "89445",
       "kind": "land",
       "price": 13000.0,
-      "known_fees": 0.0,
-      "total_known": 13000.0,
+      "known_fees": 349.0,
+      "total_known": 13349.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 8.35,
-      "lat": 40.9510594,
-      "lng": -117.7035164,
+      "lat": 41.038876,
+      "lng": -117.868435,
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-10-16T12:47:20.000000Z",
-      "source_published": "2026-10-16T11:56:16.000000Z",
-      "image_url": "assets/listings/961eef2dd4e40a6e0188.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/835-acres-for-sale-in-winnemucca-nevada-26594",
+      "source_updated": "2026-12-29T00:33:02.000000Z",
+      "source_published": "2026-12-29T00:31:28.000000Z",
+      "image_url": "assets/listings/027dcd4f31256783b50f.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27790",
       "image_credit": "Seller / LandCentury",
       "parcel": "06-0583-01",
-      "zoning": "M-3-Open Land Use District",
+      "zoning": "M-3 Open Land Use District",
       "road_note": "Dirt Road",
-      "utility_note": "Please, contract county",
-      "taxes_note": "16.3",
+      "utility_note": "Power: contact NV Energy; water: drill a well (no hauling water); septic system; gas: no gas lines, use propane",
+      "taxes_note": "16.30",
       "source_categories": [
         "residential-buildable-land",
         "owner-finance-deals",
@@ -108965,12 +108977,12 @@
       "electricity": "unknown",
       "water": "unknown",
       "sewer": "unknown",
-      "no_hoa": "unknown",
+      "no_hoa": "seller_claim",
       "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": null,
+      "evidence_quote": "35 acres, with room to spread out and no close neighbors —> Bring your RV, set up a basecamp, or simply enjoy",
       "price_history": [
         {
           "date": "2026-10-17T01:06:42+00:00",
@@ -108979,14 +108991,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad219f74989c-1792154103.jpg",
-      "photo_preserved_at": "2026-11-11T00:48:48+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32ff7ebe25b-1798504318.jpg",
+      "photo_preserved_at": "2026-12-29T01:00:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/961eef2dd4e40a6e0188.jpg",
           "source": "https://www.landcentury.com/land-for-sale/nevada/835-acres-for-sale-in-winnemucca-nevada-26594",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad219f74989c-1792154103.jpg",
           "date": "2026-10-17T01:06:42+00:00"
+        },
+        {
+          "path": "assets/listings/027dcd4f31256783b50f.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27790",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32ff7ebe25b-1798504318.jpg",
+          "date": "2026-12-29T01:00:13+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -108996,9 +109014,9 @@
         {
           "code": "SLC",
           "name": "Salt Lake City International Airport",
-          "straight_km": 482,
-          "drive_km_estimate": 602,
-          "drive_hours_estimate": 8.0,
+          "straight_km": 495,
+          "drive_km_estimate": 619,
+          "drive_hours_estimate": 8.3,
           "flight_min_eur": 741,
           "flight_origin": "CPH",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
@@ -109006,9 +109024,9 @@
         {
           "code": "SFO",
           "name": "San Francisco International Airport",
-          "straight_km": 547,
-          "drive_km_estimate": 683,
-          "drive_hours_estimate": 9.1,
+          "straight_km": 543,
+          "drive_km_estimate": 678,
+          "drive_hours_estimate": 9.0,
           "flight_min_eur": 646,
           "flight_origin": "CPH",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
@@ -109016,15 +109034,15 @@
         {
           "code": "LAS",
           "name": "Harry Reid International Airport",
-          "straight_km": 585,
-          "drive_km_estimate": 731,
-          "drive_hours_estimate": 9.7,
+          "straight_km": 599,
+          "drive_km_estimate": 749,
+          "drive_hours_estimate": 10.0,
           "flight_min_eur": 753,
           "flight_origin": "CPH",
           "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
         }
       ],
-      "msp_straight_km": 2033,
+      "msp_straight_km": 2042,
       "score_parts": {
         "Цена /25": 8,
         "Помещение /25": 0,
@@ -109036,34 +109054,35 @@
       "score": 15,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/nevada/835-acres-for-sale-in-winnemucca-nevada-26594"
+        "https://www.landcentury.com/land-for-sale/nevada/835-acres-for-sale-in-winnemucca-nevada-26594",
+        "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27790"
       ]
     },
     {
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-10-17T01:06:42+00:00",
-      "last_seen": "2026-11-12T00:54:43Z",
-      "last_verified": "2026-11-12T00:54:43Z",
+      "last_seen": "2026-12-29T01:02:51Z",
+      "last_verified": "2026-12-29T01:02:51Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-26593",
-      "source_id": "26593",
+      "source_id": "27787",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/nevada/206-acres-for-sale-in-montello-nevada-26593",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27787",
       "title": "186 Fifteenth Street",
       "address": "186 Fifteenth Street",
       "city": "Montello",
       "state": "NV",
       "county": "Elko",
-      "zip": "89883",
+      "zip": "89830",
       "kind": "land",
       "price": 7155.0,
-      "known_fees": 0.0,
-      "total_known": 7155.0,
+      "known_fees": 349.0,
+      "total_known": 7504.0,
       "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
       "acres": 2.06,
       "lat": 41.082167,
@@ -109071,10 +109090,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-11-05T17:09:06.000000Z",
-      "source_published": "2026-10-16T06:11:14.000000Z",
-      "image_url": "assets/listings/15f64ef9db841575830c.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/206-acres-for-sale-in-montello-nevada-26593",
+      "source_updated": "2026-12-29T00:22:57.000000Z",
+      "source_published": "2026-12-29T00:19:36.000000Z",
+      "image_url": "assets/listings/61ad2a382b3ae6e50031.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27787",
       "image_credit": "Seller / LandCentury",
       "parcel": "011-203-028",
       "zoning": "Residential",
@@ -109082,9 +109101,7 @@
       "utility_note": "Не подтверждены",
       "taxes_note": "116.60",
       "source_categories": [
-        "residential-buildable-land",
         "owner-finance-deals",
-        "mobile-home-and-rv-land",
         "vacant-land"
       ],
       "garage_note": "Размеры и состояние не подтверждены",
@@ -109095,12 +109112,12 @@
       "electricity": "unknown",
       "water": "unknown",
       "sewer": "unknown",
-      "no_hoa": "unknown",
+      "no_hoa": "seller_claim",
       "road_access": "seller_claim",
       "flags": [
         "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
       ],
-      "evidence_quote": null,
+      "evidence_quote": "06 Acres Near Montello, NV for $150/Month Picture a weekend with no campground neighbors: just you, a tent or RV, and sweeping",
       "price_history": [
         {
           "date": "2026-10-17T01:06:42+00:00",
@@ -109109,14 +109126,20 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad1c2e9de88a-1792131817.jpg",
-      "photo_preserved_at": "2026-11-12T00:49:37+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32fcf365ab6-1798503667.jpg",
+      "photo_preserved_at": "2026-12-29T01:00:13+00:00",
       "photo_history": [
         {
           "path": "assets/listings/15f64ef9db841575830c.jpg",
           "source": "https://www.landcentury.com/land-for-sale/nevada/206-acres-for-sale-in-montello-nevada-26593",
           "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/10/16/6ad1c2e9de88a-1792131817.jpg",
           "date": "2026-10-17T01:06:42+00:00"
+        },
+        {
+          "path": "assets/listings/61ad2a382b3ae6e50031.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27787",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b32fcf365ab6-1798503667.jpg",
+          "date": "2026-12-29T01:00:13+00:00"
         }
       ],
       "region": "Юго-запад",
@@ -109156,17 +109179,18 @@
       ],
       "msp_straight_km": 1749,
       "score_parts": {
-        "Цена /25": 18,
+        "Цена /25": 17,
         "Помещение /25": 0,
         "Личный ремонт /20": 0,
         "Коммуникации /10": 0,
         "Сезон /10": 5,
         "Дорога /10": 7
       },
-      "score": 30,
+      "score": 29,
       "legacy": false,
       "alternate_urls": [
-        "https://www.landcentury.com/land-for-sale/nevada/206-acres-for-sale-in-montello-nevada-26593"
+        "https://www.landcentury.com/land-for-sale/nevada/206-acres-for-sale-in-montello-nevada-26593",
+        "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27787"
       ]
     },
     {
@@ -166010,6 +166034,131 @@
         "Дорога /10": 5
       },
       "score": 27
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2026-12-29T01:00:13+00:00",
+      "last_seen": "2026-12-29T01:02:47Z",
+      "last_verified": "2026-12-29T01:02:47Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27792",
+      "source_id": "27792",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27792",
+      "title": "Unnamed Rd",
+      "address": "Unnamed Rd",
+      "city": "Winnemucca",
+      "state": "NV",
+      "county": "Humboldt",
+      "zip": "89445",
+      "kind": "land",
+      "price": 9900.0,
+      "known_fees": 349.0,
+      "total_known": 10249.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 2.43,
+      "lat": 40.883965,
+      "lng": -117.843144,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-29T00:38:44.000000Z",
+      "source_published": "2026-12-29T00:36:50.000000Z",
+      "image_url": "assets/listings/0d0f1cbc97035d27ef4d.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27792",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "14-0231-17",
+      "zoning": "Agricultural General; 5-acre minimum",
+      "road_note": "Dirt Road",
+      "utility_note": "Power: contact NV Energy; water: drill a well; septic system; gas: propane",
+      "taxes_note": "24.47",
+      "source_categories": [
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "seller_claim",
+      "road_access": "seller_claim",
+      "flags": [
+        "Проверить действующие covenants/HOA, даже если зонирование выглядит подходящим."
+      ],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2026-12-29T01:00:13+00:00",
+          "price": 9900.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27792"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b3300cdb58f0-1798504653.jpg",
+      "photo_preserved_at": "2026-12-29T01:00:13+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/0d0f1cbc97035d27ef4d.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/nevada/land-for-sale-27792",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/29/6b3300cdb58f0-1798504653.jpg",
+          "date": "2026-12-29T01:00:13+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много удалённых лотов. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "SLC",
+          "name": "Salt Lake City International Airport",
+          "straight_km": 493,
+          "drive_km_estimate": 617,
+          "drive_hours_estimate": 8.2,
+          "flight_min_eur": 741,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SFO",
+          "name": "San Francisco International Airport",
+          "straight_km": 533,
+          "drive_km_estimate": 666,
+          "drive_hours_estimate": 8.9,
+          "flight_min_eur": 646,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 583,
+          "drive_km_estimate": 729,
+          "drive_hours_estimate": 9.7,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 2046,
+      "score_parts": {
+        "Цена /25": 13,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 5,
+        "Дорога /10": 2
+      },
+      "score": 20
     }
   ]
 }
