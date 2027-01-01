@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T00:46:50+00:00",
+  "updated_at": "2027-01-01T00:52:20+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -152899,17 +152899,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-30T00:54:38+00:00",
-      "last_seen": "2026-12-09T00:53:54Z",
-      "last_verified": "2026-12-09T00:53:54Z",
+      "last_seen": "2027-01-01T00:55:02Z",
+      "last_verified": "2027-01-01T00:55:02Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27319",
-      "source_id": "27494",
+      "source_id": "27854",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27494",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27854",
       "title": "N7912",
       "address": "N7912",
       "city": "Holbrook",
@@ -152927,10 +152927,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-08T15:13:44.000000Z",
-      "source_published": "2026-12-08T15:10:10.000000Z",
+      "source_updated": "2026-12-31T18:07:57.000000Z",
+      "source_published": "2026-12-31T18:05:20.000000Z",
       "image_url": "assets/listings/53caf5c6509226d8e027.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27494",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27854",
       "image_credit": "Seller / LandCentury",
       "parcel": "211-34-147",
       "zoning": "Agricultural",
@@ -152972,8 +152972,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/08/6b181e16a12e5-1796742678.jpg",
-      "photo_preserved_at": "2026-12-09T00:51:23+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/31/6b36999ae2514-1798740378.jpg",
+      "photo_preserved_at": "2027-01-01T00:52:20+00:00",
       "photo_history": [
         {
           "path": "assets/listings/b03cce3018f48925d553.jpg",
@@ -153045,7 +153045,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-16-acres-for-sale-in-holbrook-arizona-27319",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27388",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27460",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27494"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27494",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27854"
       ]
     },
     {
@@ -167804,6 +167805,130 @@
         "Коммуникации /10": 0,
         "Сезон /10": 7,
         "Дорога /10": 8
+      },
+      "score": 30
+    },
+    {
+      "price_currency": "USD",
+      "price_basis": "asking_cash",
+      "first_seen": "2027-01-01T00:52:20+00:00",
+      "last_seen": "2027-01-01T00:55:03Z",
+      "last_verified": "2027-01-01T00:55:03Z",
+      "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
+      "personal_repair": "unknown",
+      "commercial_repair": "unknown",
+      "notes": [],
+      "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
+      "id": "lc-27674",
+      "source_id": "27674",
+      "source": "LandCentury",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27674",
+      "title": "49 5063",
+      "address": "49 5063",
+      "city": "Concho",
+      "state": "AZ",
+      "county": "Apache",
+      "zip": "85924",
+      "kind": "land",
+      "price": 6999.0,
+      "known_fees": 249.0,
+      "total_known": 7248.0,
+      "price_evidence": "cashPrice из публичной страницы; явная cash price в описании имеет приоритет.",
+      "acres": 1.04,
+      "lat": 34.459692,
+      "lng": -109.625466,
+      "coord_precision": "listing",
+      "status": "active",
+      "status_basis": "live_public_page",
+      "source_updated": "2026-12-31T15:21:45.000000Z",
+      "source_published": "2026-12-22T18:44:37.000000Z",
+      "image_url": "assets/listings/32f3406ce4820af8be41.jpg",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27674",
+      "image_credit": "Seller / LandCentury",
+      "parcel": "201-27-005",
+      "zoning": "Residential",
+      "road_note": "Dirt Road",
+      "utility_note": "Contact the county",
+      "taxes_note": "39",
+      "source_categories": [
+        "residential-buildable-land",
+        "owner-finance-deals",
+        "vacant-land"
+      ],
+      "garage_note": "Размеры и состояние не подтверждены",
+      "rv_storage": "unknown",
+      "rv_occupancy": "unknown",
+      "existing_garage": false,
+      "garage_size": null,
+      "electricity": "unknown",
+      "water": "unknown",
+      "sewer": "unknown",
+      "no_hoa": "unknown",
+      "road_access": "seller_claim",
+      "flags": [],
+      "evidence_quote": null,
+      "price_history": [
+        {
+          "date": "2027-01-01T00:52:20+00:00",
+          "price": 6999.0,
+          "price_basis": "asking_cash",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27674"
+        }
+      ],
+      "status_history": [],
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/22/6b2ac56084f12-1797965152.jpg",
+      "photo_preserved_at": "2027-01-01T00:52:20+00:00",
+      "photo_history": [
+        {
+          "path": "assets/listings/32f3406ce4820af8be41.jpg",
+          "source": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27674",
+          "remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/22/6b2ac56084f12-1797965152.jpg",
+          "date": "2027-01-01T00:52:20+00:00"
+        }
+      ],
+      "region": "Юго-запад",
+      "screening_issue": null,
+      "climate_note": "Много дешёвой земли. Климатическая оценка региона, не замер на участке.",
+      "gateways": [
+        {
+          "code": "PHX",
+          "name": "Phoenix Sky Harbor International Airport",
+          "straight_km": 247,
+          "drive_km_estimate": 309,
+          "drive_hours_estimate": 4.1,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "LAS",
+          "name": "Harry Reid International Airport",
+          "straight_km": 533,
+          "drive_km_estimate": 666,
+          "drive_hours_estimate": 8.9,
+          "flight_min_eur": 753,
+          "flight_origin": "CPH",
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        },
+        {
+          "code": "SAN",
+          "name": "San Diego International Airport",
+          "straight_km": 726,
+          "drive_km_estimate": 908,
+          "drive_hours_estimate": 12.1,
+          "flight_min_eur": null,
+          "flight_origin": null,
+          "route_basis": "Геометрическая оценка ×1.25, 75 км/ч; не проверенный автомобильный маршрут."
+        }
+      ],
+      "msp_straight_km": 1814,
+      "score_parts": {
+        "Цена /25": 18,
+        "Помещение /25": 0,
+        "Личный ремонт /20": 0,
+        "Коммуникации /10": 0,
+        "Сезон /10": 6,
+        "Дорога /10": 6
       },
       "score": 30
     }
