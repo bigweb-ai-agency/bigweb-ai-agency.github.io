@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T00:52:20+00:00",
+  "updated_at": "2027-01-02T00:47:16+00:00",
   "listings": [
     {
       "price_currency": "USD",
@@ -150551,17 +150551,17 @@
       "price_currency": "USD",
       "price_basis": "asking_cash",
       "first_seen": "2026-11-26T00:50:31+00:00",
-      "last_seen": "2026-12-07T00:55:44Z",
-      "last_verified": "2026-12-07T00:55:44Z",
+      "last_seen": "2027-01-02T00:49:51Z",
+      "last_verified": "2027-01-02T00:49:51Z",
       "photo_kind": "Изображение из объявления; может включать схему или вид окрестностей.",
       "personal_repair": "unknown",
       "commercial_repair": "unknown",
       "notes": [],
       "closing_costs": "Не включены: title/escrow/recording, обследования и подготовка площадки.",
       "id": "lc-27286",
-      "source_id": "27455",
+      "source_id": "27862",
       "source": "LandCentury",
-      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27455",
+      "url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27862",
       "title": "64 N7908",
       "address": "64 N7908",
       "city": "Holbrook",
@@ -150579,10 +150579,10 @@
       "coord_precision": "listing",
       "status": "active",
       "status_basis": "live_public_page",
-      "source_updated": "2026-12-06T00:57:31.000000Z",
-      "source_published": "2026-12-06T00:32:16.000000Z",
+      "source_updated": "2027-01-01T18:09:27.000000Z",
+      "source_published": "2027-01-01T18:06:33.000000Z",
       "image_url": "assets/listings/31f560f3c96704d69ca0.jpg",
-      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27455",
+      "image_source_url": "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27862",
       "image_credit": "Seller / LandCentury",
       "parcel": "211-35-304",
       "zoning": "Agricultural",
@@ -150622,8 +150622,8 @@
         }
       ],
       "status_history": [],
-      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2026/12/06/6b14b20b71eb2-1796518411.jpg",
-      "photo_preserved_at": "2026-12-07T00:53:12+00:00",
+      "image_remote_url": "https://storage.portalstation.com/landcentury/uploads/images/2027/01/01/6b37eb6a080aa-1798826858.jpg",
+      "photo_preserved_at": "2027-01-02T00:47:16+00:00",
       "photo_history": [
         {
           "path": "assets/listings/264bfac920f4e39b3556.jpg",
@@ -150695,7 +150695,8 @@
         "https://www.landcentury.com/land-for-sale/arizona/1-04-acres-for-sale-in-holbrook-arizona-27286",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27385",
         "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27403",
-        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27455"
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27455",
+        "https://www.landcentury.com/land-for-sale/arizona/land-for-sale-27862"
       ]
     },
     {
